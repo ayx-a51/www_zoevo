@@ -2,7 +2,7 @@
 
 The website of **zoevo**, a habit, focus and routine tracker for Android
 ([Google Play](https://play.google.com/store/apps/details?id=io.a51.zoevo))
-and, from version 1.1.0, for iPhone and iPad (the App Store:
+and, from version 1.3.1, for iPhone and iPad (the App Store:
 <https://apps.apple.com/app/id6835465962>, which works once zoevo is live
 there).
 

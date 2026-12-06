@@ -57,7 +57,7 @@
 <!-- ================================================================ hero -->
 <section class="man-hero" aria-labelledby="man-title">
   <div class="wrap">
-    <p class="kicker"><i class="dot d-orange"></i><span class="n">Manual</span>Updated November 2026</p>
+    <p class="kicker"><i class="dot d-orange"></i><span class="n">Manual</span>Updated December 2026</p>
     <h1 id="man-title">How zoevo <em>works.</em></h1>
     <p class="lead">The ideas behind sources, goals and routines, step-by-step how-tos for everyday tasks, and answers for when something doesn’t behave the way you expect.</p>
     <nav class="tasks" aria-labelledby="tasks-title">
@@ -269,6 +269,7 @@
           <tr><th scope="row">Try, buy or restore zoevo+</th><td>Settings <span class="crumb">›</span> the zoevo+ card</td></tr>
           <tr><th scope="row">Save or restore a backup file</th><td>Settings <span class="crumb">›</span> <b class="ui">OFFLINE BACKUP</b></td></tr>
           <tr><th scope="row">Clear data or delete your account</th><td>Settings <span class="crumb">›</span> <b class="ui">DATA DELETION</b></td></tr>
+          <tr><th scope="row">Read the privacy policy or the open-source licenses</th><td>Settings <span class="crumb">›</span> the foot of the list, under zoevo’s version: <b class="ui">Privacy policy</b>, or <b class="ui">Licenses</b> from version 1.3.1</td></tr>
         </tbody>
       </table>
     </div>
@@ -508,13 +509,25 @@
       <li>The <b class="ui">Reminder:</b> switch unlocks once a planned time is set; for a daily it also has to be a Minimum goal. It’s off by default, and setting a time doesn’t turn it on.</li>
       <li>On Android, turning on a daily reminder asks for the notification permission again if zoevo doesn’t have it. On iPhone and iPad, iOS asks for it only once. While notifications are off, zoevo’s Settings screen starts with <b class="ui">Notifications are off</b>, and its <b class="ui">Open Settings</b> button takes you to zoevo’s notification settings in the Settings app.</li>
       <li>The notification shows the name and <q>It's your planned time for 'reading'.</q></li>
-      <li>There’s no reminder on days that aren’t planned, that you marked skipped or missed, that are already done (a daily at its target, a routine run at least once), or once the time has passed.</li>
-      <li>zoevo schedules reminders for the next 3 planned days and refreshes them whenever you open the app, return to it or leave it. On Android, a reminder clears itself at the end of its day.</li>
-      <li>On iPhone and iPad, iOS keeps only 64 notifications waiting, so zoevo hands it the soonest 48 reminders and tops them up at those same moments.</li>
+      <li>There’s no reminder on days that aren’t planned, that you marked skipped or missed, that are already done (a daily at its target, a routine run at least once), or once the time has passed. Locked dailies, weeklies and routines send none while they’re locked.</li>
+      <li>zoevo plans reminders two weeks ahead and updates them whenever you open the app, return to it or leave it, so they keep coming on days you don’t open zoevo.</li>
+      <li>A reminder that has come stays until its daily or routine is done, skipped or missed that day. When the day is over it goes: on Android by itself, on iPhone and iPad the next time you open zoevo.</li>
+      <li>On iPhone and iPad, iOS keeps only 64 notifications waiting, so zoevo hands it the soonest 48 reminders. It adds more when you open, return to or leave the app, after you use a reminder’s button, and when iOS gives it time in the background (Background App Refresh).</li>
+      <li>On Android, zoevo sets at most 120 daily and routine reminders at a time, the soonest first. That’s two weeks of up to 8 reminders a day, which covers the free plan. With more, fewer days are set ahead, and the next ones follow when you open, return to or leave zoevo.</li>
+      <li>On Android, after your phone restarts, reminders missed by less than 2 hours while it was off still come, a little late. Older ones don’t.</li>
     </ul>
+    <h4>Reminder buttons</h4>
+    <p>A daily or routine reminder has three buttons. On iPhone and iPad, touch and hold the notification to see them.</p>
+    <ul>
+      <li><b class="ui">+1</b> (a daily on a tally) adds one for today without opening zoevo. <b class="ui">Start</b> (a daily on a stopwatch or focus source, or a routine) opens zoevo and starts the stopwatch, the focus session or the routine. A stopwatch that’s already running keeps running.</li>
+      <li><b class="ui">Snooze 10 min</b> brings the reminder back 10 minutes later, but never past midnight.</li>
+      <li><b class="ui">Skip today</b> marks today skipped without asking. Undo it in the app like any skip.</li>
+      <li>Tapping the reminder itself opens the routine, as a tap on its tile does, or, for a daily, the main screen in run mode.</li>
+    </ul>
+    <p>A weekly or plan-the-week reminder has no buttons.</p>
     <h4>Weekly reminder</h4>
     <p>A weekly’s <b class="ui">REMINDER</b> switch sends one combined notification at 08:00 on the second-to-last day of your week (Saturday, if your week starts on Monday): <b class="ui">Weekly reminder</b>, <q>Still open this week: …</q> with up to three names. It includes Minimum weeklies with the switch on that aren’t met, skipped or missed yet.</p>
-    <div class="note"><p class="lbl">Heads-up</p><p>On Android, daily, weekly, routine and planning reminders can arrive a few minutes late: Android delivers them inexactly to save battery. Only the focus end alarm and the stopwatch goal alerts are exact.</p></div>
+    <div class="note"><p class="lbl">Heads-up</p><p>On Android 12 and later, daily, weekly, routine and planning reminders can arrive up to an hour late: Android delivers them inexactly to save battery. On Android 7 to 11 they come on the minute. The focus end alarm, the stopwatch goal alerts and a snoozed reminder are exact whenever Android allows it. On Android 12 and later that takes “Alarms &amp; reminders”; without it, they can be up to an hour late too.</p></div>
     <p class="do-it"><span class="do-lbl">How to</span><a href="#howto-reminders">Set reminders</a><a href="#howto-plan-week">Plan the coming week</a></p>
   </section>
 
@@ -625,6 +638,7 @@
     <div class="note"><p class="lbl">Heads-up</p><p>The info text next to <b class="ui">Source</b> says completing the activity adds the count. In fact every <b class="ui">+ 1</b> tap and every finished focus session is logged the moment it happens, and stays logged even if you discard the run.</p></div>
     <h4>Pause, continue or discard</h4>
     <p>Leaving a routine halfway offers <b class="ui">Pause and continue today</b> (<q>Resume from where you left off. Progress is dropped at midnight if you don't finish.</q>) or <b class="ui">Discard progress</b> (<q>Tallies, timer seconds, and focus sessions you've already counted will stay.</q>). A paused routine shows <b class="ui">Paused</b> on its tile; tap it to resume. Paused time isn’t included in the logged duration, and a discarded run isn’t logged at all.</p>
+    <p>If zoevo is closed in the middle of a run, by you or by the system, the run isn’t lost: the next time you open zoevo, its tile shows it paused, as long as you used it in the last 8 hours.</p>
     <h4>Templates</h4>
     <p>A new routine can start blank or from one of nine templates: seven daily ones (Wake-up, Pre-work, Commute, Midday, Pre-workout, Evening and Bedtime), each in S, M or L, plus Weekly review and Weekend reset, which come in a single version.</p>
     <p class="do-it"><span class="do-lbl">How to</span><a href="#howto-build-routine">Build a routine</a><a href="#howto-run-routine">Run, pause or finish a routine</a></p>
@@ -901,31 +915,31 @@
     <h4>On Android</h4>
     <div class="table-wrap">
       <table class="table">
-        <caption class="sr-only">zoevo's notifications on Android</caption>
+        <caption class="sr-only">zoevo’s notifications on Android</caption>
         <thead><tr><th scope="col">Notification</th><th scope="col">Comes from</th><th scope="col">Details</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Daily and routine reminder</th><td>The <b class="ui">Reminder:</b> switch</td><td>Channel “Daily reminders”. May arrive a few minutes late.</td></tr>
+          <tr><th scope="row">Daily and routine reminder</th><td>The <b class="ui">Reminder:</b> switch</td><td>Channel “Daily reminders”, with <b class="ui">+1</b> or <b class="ui">Start</b>, <b class="ui">Snooze 10 min</b> and <b class="ui">Skip today</b>. On Android 12 and later it may arrive up to an hour late.</td></tr>
           <tr><th scope="row">Weekly reminder</th><td>A weekly’s <b class="ui">REMINDER</b> switch</td><td>Channel “Weekly reminders”. 08:00 on the second-to-last day of your week; Minimum only.</td></tr>
           <tr><th scope="row">Plan-the-week reminder</th><td>Settings › PLAN THE WEEK</td><td>Channel “Planning wizard”. Opens the planner.</td></tr>
           <tr><th scope="row">Running focus session</th><td>Automatic</td><td>Channel “Active Timer”: the source name, a live countdown, a progress bar and <b class="ui">Pause</b> / <b class="ui">Continue</b>, which work with the app closed.</td></tr>
           <tr><th scope="row">Focus finished</th><td>Automatic</td><td>Channel “Timer Alarms”: the source name and “Time's up!”. An exact alarm when Android allows it.</td></tr>
           <tr><th scope="row">Running stopwatch</th><td>Automatic</td><td>Channel “Running timers”. See below.</td></tr>
-          <tr><th scope="row">Stopwatch goal alerts</th><td>A daily goal on a stopwatch</td><td>“Goal time reached — the timer keeps running.”, “Time cap reached — the timer is still running.” and “Stretch goal reached — the timer keeps running.” Nothing is stopped. Only for the first daily on that source, not for weeklies, and not past midnight.</td></tr>
+          <tr><th scope="row">Stopwatch goal alerts</th><td>A daily goal on a stopwatch</td><td>“Goal time reached — the timer keeps running.”, “Time cap reached — the timer is still running.” and “Stretch goal reached — the timer keeps running.” Nothing is stopped, but <b class="ui">Pause</b> stops the stopwatch. Only for the first daily on that source, not for weeklies, and not past midnight.</td></tr>
         </tbody>
       </table>
     </div>
     <h4>On iPhone and iPad</h4>
     <div class="table-wrap">
       <table class="table">
-        <caption class="sr-only">zoevo's notifications, alarms and Live Activities on iPhone and iPad</caption>
+        <caption class="sr-only">zoevo’s notifications and Live Activities on iPhone and iPad</caption>
         <thead><tr><th scope="col">What</th><th scope="col">Comes from</th><th scope="col">Details</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Daily, routine and weekly reminders</th><td>The <b class="ui">Reminder:</b> and <b class="ui">REMINDER</b> switches</td><td>Notifications, at the same times as on Android. With many reminders, zoevo sets the soonest 48 and adds more whenever you open, return to or leave the app.</td></tr>
+          <tr><th scope="row">Daily, routine and weekly reminders</th><td>The <b class="ui">Reminder:</b> and <b class="ui">REMINDER</b> switches</td><td>Notifications, at the same times as on Android. Daily and routine reminders have the same buttons; touch and hold one to see them. zoevo sets the soonest 48 and adds more when you open, return to or leave the app, and when iOS gives it time in the background.</td></tr>
           <tr><th scope="row">Plan-the-week reminder</th><td>Settings › PLAN THE WEEK</td><td>A notification. Tapping it opens the planner.</td></tr>
-          <tr><th scope="row">Running focus session</th><td>Automatic, iOS 26 and later</td><td>With alarms allowed: the source’s tile, the time left and a progress bar on the Lock Screen (and in the Dynamic Island on an iPhone that has one), with a pause and resume button that works with zoevo closed. Before iOS 26, nothing shows outside the app while it runs.</td></tr>
-          <tr><th scope="row">Focus finished</th><td>Automatic</td><td>On iOS 26 and later, with alarms allowed: an alarm that rings like the Clock app’s timer, even in Silent mode or with an iOS Focus such as Do Not Disturb on, with <b class="ui">Stop</b>. Otherwise a time-sensitive notification with zoevo’s ringing sound.</td></tr>
+          <tr><th scope="row">Running focus session</th><td>Automatic</td><td>A Live Activity on the Lock Screen (and in the Dynamic Island on an iPhone that has one), when Live Activities are on for zoevo: the source’s tile, the time left and a progress bar, with <b class="ui">Pause</b> and <b class="ui">Continue</b>, which work with zoevo closed.</td></tr>
+          <tr><th scope="row">Focus finished</th><td>Automatic</td><td>A time-sensitive notification, “Focus session finished”, with zoevo’s ringing sound. In Silent mode it makes no sound.</td></tr>
           <tr><th scope="row">Running stopwatch</th><td>Automatic</td><td>A Live Activity for each running stopwatch, on the Lock Screen (and in the Dynamic Island on an iPhone that has one), when Live Activities are on for zoevo. See below.</td></tr>
-          <tr><th scope="row">Stopwatch goal alerts</th><td>A daily goal on a stopwatch</td><td>The same alerts as on Android, as time-sensitive notifications with zoevo’s ringing sound.</td></tr>
+          <tr><th scope="row">Stopwatch goal alerts</th><td>A daily goal on a stopwatch</td><td>The same alerts as on Android, with <b class="ui">Pause</b>, as time-sensitive notifications with zoevo’s ringing sound.</td></tr>
         </tbody>
       </table>
     </div>
@@ -943,8 +957,9 @@
         <ul>
           <li>On Android, zoevo asks for notification permission at first launch, and again only when you turn on a daily reminder.</li>
           <li>On Android, if exact alarms aren’t allowed, <b class="ui">Enable Alarms &amp; Reminders</b> appears at launch: <q>Allow 'Alarms &amp; reminders' so Focus timers alert you reliably and exactly on time.</q> Tap <b class="ui">Open Settings</b>, or × to decide later.</li>
-          <li>On iPhone and iPad, zoevo first explains what its notifications are for. Tap <b class="ui">Continue</b>, and iOS asks whether to allow notifications, then, on iOS 26 and later, alarms. If you leave zoevo while one of these questions is up, it asks again when you come back.</li>
-          <li>On iPhone and iPad, while notifications are off, zoevo’s Settings screen starts with <b class="ui">Notifications are off</b>; its <b class="ui">Open Settings</b> button takes you to zoevo’s notification settings. Live Activities can be turned off for zoevo in the Settings app too; the stopwatch then simply runs in zoevo.</li>
+          <li>On iPhone and iPad, zoevo first explains what its notifications are for. Tap <b class="ui">Continue</b>, and iOS asks whether to allow notifications. If you leave zoevo while the question is up, it asks again when you come back.</li>
+          <li>On iPhone and iPad, while notifications are off, zoevo’s Settings screen starts with <b class="ui">Notifications are off</b>; its <b class="ui">Open Settings</b> button takes you to zoevo’s notification settings. Live Activities can be turned off for zoevo in the Settings app too; stopwatches and focus sessions then simply run in zoevo.</li>
+          <li>On iPhone and iPad, zoevo is listed under General › Background App Refresh in the Settings app. With it on, iOS can give zoevo time now and then to set your next reminders; with it off, zoevo sets them when you open or leave it.</li>
         </ul>
       </div>
       <div class="media">
@@ -964,27 +979,40 @@
     <h3 id="concept-widget-t">Widgets and shortcuts<a class="hash" href="#concept-widget" aria-hidden="true" tabindex="-1">#</a></h3>
     <div class="split wide">
       <div class="tx">
-        <p>On Android, zoevo’s widget is a single resizable 1×1 tile, linked to one source. On iPhone and iPad there’s a small Home Screen widget, also in StandBy on an iPhone, and three Lock Screen widgets: circular, rectangular and inline. Each one uses one source.</p>
+        <p>zoevo has three widgets, on Android, iPhone and iPad alike, all free:</p>
+        <ul>
+          <li><strong>Tiles</strong> shows four tiles, or eight when it’s wider. Each tile starts on <b class="ui">Automatic</b>: the next daily in the main screen’s order, so a daily you finish moves to the back and the next one takes its place. You can also give a tile a daily, a source or a routine of its own. The zoevo mark in the middle just opens the app.</li>
+          <li><strong>Routine</strong> shows one routine in its color, with its state for today, such as <b class="ui">Today 07:30</b>, <b class="ui">Paused · 2/4</b>, <b class="ui">Done</b> or <b class="ui">Next: Tue</b>. On <b class="ui">Automatic</b> it’s the routine you’re on, or the next one planned for today. When it’s wider, it lists the first steps and the routine’s total time.</li>
+          <li><strong>zoevo</strong> is linked to one source. On Android it’s a resizable 1×1 tile.</li>
+        </ul>
+        <p>On Android, Tiles and Routine start at 2×2; drag them wider for more. On iPhone and iPad, Tiles and Routine come in small and medium, and zoevo in small, on the Home Screen and in StandBy on an iPhone. The Lock Screen has the rectangular Routine widget and three zoevo widgets: circular, rectangular and inline.</p>
         <div class="table-wrap">
           <table class="table">
-            <caption class="sr-only">What a tap on a linked widget does, on Android, iPhone and iPad</caption>
-            <thead><tr><th scope="col">Linked to</th><th scope="col">A tap…</th></tr></thead>
+            <caption class="sr-only">What a tap on a widget’s tile does, on Android, iPhone and iPad</caption>
+            <thead><tr><th scope="col">Shows</th><th scope="col">A tap…</th></tr></thead>
             <tbody>
               <tr><th scope="row">Tally</th><td>adds 1 to today, confirmed with “water +1”</td></tr>
               <tr><th scope="row">Stopwatch</th><td>starts or stops it (“reading started”, “reading stopped”)</td></tr>
               <tr><th scope="row">Focus</th><td>opens the timer and starts a session. A running session is just brought to the front and a paused one continues; a tap never restarts a session.</td></tr>
+              <tr><th scope="row">Routine</th><td>starts it, or continues a paused run</td></tr>
             </tbody>
           </table>
         </div>
         <ul>
-          <li>A tap opens zoevo to act: tallies and stopwatches confirm with a short message, and focus shows the timer screen.</li>
-          <li>On Android, a new widget is grey and says <b class="ui">Tap to link</b>. Tapping it opens <b class="ui">Widget link</b>. Pick a source and the widget takes its icon.</li>
-          <li>On iPhone and iPad, touch and hold a Home Screen widget and tap <b class="ui">Edit Widget</b> to pick its source from your focus sessions, tallies and timers. For a Lock Screen widget, touch and hold the Lock Screen, tap <b class="ui">Customize</b>, then tap the widget. Until a source is chosen, the small and rectangular widgets say <b class="ui">Touch and hold to choose a source</b>.</li>
+          <li>A tap opens zoevo to act: tallies and stopwatches confirm with a short message, focus shows the timer screen and a routine its run. A daily’s tile acts on the daily’s source.</li>
+          <li>A running stopwatch shows its time on the Tiles widget, and on iPhone and iPad on the zoevo widget too, counting down to its daily’s target and then up the extra time, or up today’s total without a daily.</li>
+          <li>On Android, Tiles and Routine start on Automatic. To choose what they show on Android 12 and later, touch and hold the widget and open its settings: <b class="ui">Choose tiles</b> or <b class="ui">Choose a routine</b>. On Android 7 to 11 that screen opens as you place the widget.</li>
+          <li>On Android, a new 1×1 widget is grey and says <b class="ui">Tap to link</b>. Tapping it opens <b class="ui">Widget link</b>. Pick a source and the widget takes its icon.</li>
+          <li>On iPhone and iPad, touch and hold a Home Screen widget and tap <b class="ui">Edit Widget</b>: Tiles lists <b class="ui">Tile 1</b> to <b class="ui">Tile 8</b> (the small size 1 to 4), Routine offers Automatic or a routine, and zoevo your focus sessions, tallies and timers. For a Lock Screen widget, touch and hold the Lock Screen, tap <b class="ui">Customize</b>, then tap the widget. Until a source is chosen, the small and rectangular zoevo widgets say <b class="ui">Touch and hold to choose a source</b>.</li>
+          <li>With nothing to show, Tiles says why: <b class="ui">All done for today</b>, <b class="ui">Nothing planned today</b>, <b class="ui">Add a Daily in zoevo</b>, or, before zoevo has run, <b class="ui">Open zoevo to show your Dailies here</b>.</li>
           <li>Widget taps never close what you have open in zoevo: a running routine or timer stays put.</li>
-          <li>If its source is archived or deleted, the next tap opens the link screen again on Android; on iPhone and iPad the widget asks you to choose a source again.</li>
+          <li>If a daily, source or routine chosen for a tile is archived or deleted, the tile stays empty instead of showing something else, and comes back if you unarchive it. The Routine widget asks you to choose another routine. The zoevo widget opens the link screen again on Android, and asks you to choose a source again on iPhone and iPad.</li>
+          <li>The widgets turn to the next day at midnight by themselves, for two weeks without opening zoevo. A change made while zoevo is closed, such as a reminder’s <b class="ui">+1</b>, may only show once zoevo runs again.</li>
         </ul>
+        <h4>Controls on iPhone and iPad</h4>
+        <p>On iOS 18 and later, zoevo has two controls, <b class="ui">Source</b> and <b class="ui">Routine</b>. Add one to Control Center, to the Lock Screen in place of one of its two buttons, or to the Action button, and choose its source or routine as you add it. A tap opens zoevo and does what a widget tap does.</p>
         <h4>Siri and Shortcuts on iPhone and iPad</h4>
-        <p>The same three actions are shortcuts: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b> and <b class="ui">Start or stop a timer</b>, each for a source you name. Use them with Siri, in Spotlight, in the Shortcuts app or on the Action button. Each opens zoevo and does what a widget tap does.</p>
+        <p>The same actions are shortcuts: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b>, <b class="ui">Start or stop a timer</b> and <b class="ui">Start a routine</b>, each for a source or routine you name. Use them with Siri, in Spotlight, in the Shortcuts app or on the Action button. Each opens zoevo and does what a widget tap does.</p>
       </div>
       <div class="media">
         <div class="wpanel">
@@ -1068,6 +1096,7 @@
     <p>If a trial or subscription ends while you’re over the free limits, the <strong>newest</strong> items beyond the limit, by creation date, are locked. Nothing is deleted.</p>
     <ul>
       <li>They look normal but carry an orange lock badge. They can’t be run, edited or planned, and they’re read-only on the Timeline.</li>
+      <li>They send no reminders, and a locked weekly isn’t named in the weekly reminder. Their reminders come back as soon as they’re unlocked.</li>
       <li>Tap one for the <b class="ui">Locked item</b> sheet, with <b class="ui">Upgrade now</b>, archive and delete. Long-press also offers archive and delete.</li>
       <li>Archiving or deleting any item unlocks the next newest one. Upgrading unlocks everything.</li>
     </ul>
@@ -1110,10 +1139,10 @@
     <div class="split wide">
       <div class="tx">
         <ul>
-          <li><strong>Languages.</strong> English, German, French and Spanish. Settings <span class="crumb">›</span> <b class="ui">PREFERENCES</b> <span class="crumb">›</span> <b class="ui">Language</b> offers <b class="ui">Device language</b> (the default), <b class="ui">English</b>, <b class="ui">German</b>, <b class="ui">French</b> and <b class="ui">Spanish</b>. Device language uses the first language in your device’s list that zoevo speaks, otherwise English, and follows the device when you change it. Goals the setup wizard creates are named in your device language.</li>
+          <li><strong>Languages.</strong> English, German, French and Spanish. Settings <span class="crumb">›</span> <b class="ui">PREFERENCES</b> <span class="crumb">›</span> <b class="ui">Language</b> offers <b class="ui">Device language</b> (the default), <b class="ui">English</b>, <b class="ui">Deutsch</b>, <b class="ui">Français</b> and <b class="ui">Español</b>, each named in its own language. Device language uses the first language in your device’s list that zoevo speaks, otherwise English, and follows the device when you change it. Goals the setup wizard creates are named in your device language.</li>
           <li><strong>The first-run tour</strong> plays once after setup and can’t be replayed: Welcome to zoevo, Daily goals, Weekly goals, Routines, Add and edit, Goals &amp; sources, Edit &amp; run, Your progress, Account &amp; settings, and You’re all set.</li>
           <li><strong>Screen tours.</strong> The <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="img/icons.svg#i-help-outline"/></svg> button (<b class="ui">Tour this screen</b>) explains the screen you’re on, step by step, with the part it’s talking about in a spotlight. It’s on the main screen in Advanced mode, the Timeline, Daily history, the source and routine histories, the focus timer, the routine runner, every editor, the source picker, Plan the week, New routine, Settings and the zoevo+ screen. The main-screen tour follows what you’re looking at: run mode, the goals or the sources in edit mode.</li>
-          <li>There’s no tour in Simple mode on the main screen, in a small window, in the setup wizard or on the widget link screen.</li>
+          <li>There’s no tour in Simple mode on the main screen, in a small window, in the setup wizard or on the widget link and widget setup screens.</li>
         </ul>
       </div>
       <div class="media">
@@ -1147,7 +1176,7 @@
           <li><strong>Anchor your day?</strong> Tap the slots that should become routines (Wake-up, Pre-work, Commute, Midday, Pre-workout, Evening, Bedtime, Weekly review, Weekend reset). A slot you add starts at <b class="ui">M</b>; tap <b class="ui">S</b>, <b class="ui">M</b> or <b class="ui">L</b> to change its length. The help button at the top (<b class="ui">What’s in each?</b>) shows what each slot contains.</li>
           <li><strong>Looks good?</strong> Tap any suggestion to change its name, target, direction, planned days, source or color, or to remove it. Then tap <b class="ui">Confirm</b>.</li>
           <li>If <b class="ui">More than the free plan</b> appears, choose <b class="ui">Start 14-day free trial</b>, redeem a promo code (on Android only; it needs a sign-in), or <b class="ui">Use free limits for now</b>. With free limits everything is still created, and the newest extras are locked.</li>
-          <li>Allow notifications when Android asks. If <b class="ui">Enable Alarms &amp; Reminders</b> appears, tap <b class="ui">Open Settings</b> and allow it, or × to decide later. On iPhone and iPad, tap <b class="ui">Continue</b> once zoevo has explained its notifications, then allow notifications when iOS asks and, on iOS 26 and later, alarms.</li>
+          <li>Allow notifications when Android asks. If <b class="ui">Enable Alarms &amp; Reminders</b> appears, tap <b class="ui">Open Settings</b> and allow it, or × to decide later. On iPhone and iPad, tap <b class="ui">Continue</b> once zoevo has explained its notifications, then allow notifications when iOS asks.</li>
           <li>Follow the short tour, and you’re on the main screen.</li>
         </ol>
         <div class="note info"><p class="lbl">Tip</p><p>Nothing here is final. Settings › <b class="ui">SETUP</b> › <b class="ui">Re-run setup wizard</b> adds more later and keeps what you have. Quick start includes 2 routines, so on the free plan it asks about the trial too.</p></div>
@@ -1266,7 +1295,7 @@
           <li>To give up, tap stop (or Back). <b class="ui">Stop session?</b> asks you to confirm: × keeps it running, the check stops it without logging anything.</li>
           <li>When the time is up you’ll see <b class="ui">Time’s up!</b> and a big check. Tap anywhere to close. One session is logged.</li>
         </ol>
-        <div class="note info"><p class="lbl">Tip</p><p>Leaving the app doesn’t stop a session. On Android it keeps counting in the notification, where Pause and Continue work with zoevo closed, and it’s credited even if Android closes the app. On iPhone and iPad with iOS 26 or later, once you allow alarms, the countdown shows on the Lock Screen, and in the Dynamic Island on an iPhone that has one. You can pause and resume it there with zoevo closed, and it rings when the time is up, even in Silent mode. If zoevo was closed when the session ended, it’s logged the next time you open the app.</p></div>
+        <div class="note info"><p class="lbl">Tip</p><p>Leaving the app doesn’t stop a session. On Android it keeps counting in the notification, where Pause and Continue work with zoevo closed, and it’s credited even if Android closes the app. On iPhone and iPad, the countdown shows on the Lock Screen, and in the Dynamic Island on an iPhone that has one, while Live Activities are on for zoevo. You can pause and continue it there with zoevo closed, and a notification tells you when the time is up. If zoevo was closed when the session ended, it’s logged the next time you open the app.</p></div>
         <div class="note"><p class="lbl">Heads-up</p><p><b class="ui">Complete now</b> is only on the timer screen, not in the notification or on the Lock Screen. Inside a routine, a Focus step opens this same screen, so you can use it there too.</p></div>
       </div>
       <div class="media">
@@ -1290,7 +1319,7 @@
       <li>Tap <b class="ui">Pause</b> to stop it. Time is credited up to that moment, and the tile shows it stopped.</li>
       <li>Tap <b class="ui">Continue</b> to start it again, or tap the tile in zoevo.</li>
     </ol>
-    <div class="note info"><p class="lbl">Tip</p><p>A check mark next to the name means the daily’s target is reached; a cross means a Maximum cap is exceeded. You’ll also get a one-off alert such as <q>Goal time reached — the timer keeps running.</q> The stopwatch carries on until you stop it.</p></div>
+    <div class="note info"><p class="lbl">Tip</p><p>A check mark next to the name means the daily’s target is reached; a cross means a Maximum cap is exceeded. You’ll also get a one-off alert such as <q>Goal time reached — the timer keeps running.</q> The stopwatch carries on until you stop it, for example with the alert’s <b class="ui">Pause</b>.</p></div>
     <div class="note"><p class="lbl">Heads-up</p><p>On Android 14 and later you can swipe the running notification away; it comes back the next time zoevo syncs. On iPhone and iPad, a running stopwatch shows on the Lock Screen only while Live Activities are on for zoevo in the Settings app. A stopwatch that runs past midnight splits its time across both days.</p></div>
   </section>
 
@@ -1348,7 +1377,7 @@
       <li><b class="ui">Discard progress</b>: the run isn’t logged, but tallies, stopwatch time and focus sessions already counted stay on their sources.</li>
       <li><b class="ui">Stay</b>: back to the routine.</li>
     </ul>
-    <div class="note"><p class="lbl">Heads-up</p><p>A paused run is dropped at midnight. Only runs you complete appear in routine history.</p></div>
+    <div class="note"><p class="lbl">Heads-up</p><p>A paused run is dropped at midnight. A run left open when zoevo was closed comes back paused if you used it in the last 8 hours. Only runs you complete appear in routine history.</p></div>
     <ul class="figs" role="list">
       <li><figure class="shot"><div class="phone"><img src="img/shots/45-routine-timed-step.webp" srcset="img/shots/45-routine-timed-step-360.webp 360w, img/shots/45-routine-timed-step.webp 540w" sizes="(min-width: 720px) 200px, 45vw" width="540" height="1200" loading="lazy" alt="The workout routine on its cool down step, a Simple timed block at 00:08 of 05:00 planned, with restart, pause and back-30-seconds buttons; the step strip shows warm-up skipped and run and push-ups done."></div><figcaption><b>Simple step</b>A timed block.</figcaption></figure></li>
       <li><figure class="shot"><div class="phone"><img src="img/shots/25-routine-tally-step.webp" srcset="img/shots/25-routine-tally-step-360.webp 360w, img/shots/25-routine-tally-step.webp 540w" sizes="(min-width: 720px) 200px, 45vw" width="540" height="1200" loading="lazy" alt="The workout routine on its push-ups Tally step: 02:56 of 05:00, 12 of 20 counted, today 37, and a large plus button."></div><figcaption><b>Tally step</b>Tap + 1 for each rep.</figcaption></figure></li>
@@ -1454,20 +1483,21 @@
       <div class="tx">
         <h4>On Android</h4>
         <ol class="steps-ol">
-          <li>Long-press an empty spot on your home screen, open the widget list, find <strong>zoevo</strong> and place the 1×1 tile.</li>
-          <li>Tap it (<b class="ui">Tap to link</b>). The <b class="ui">Widget link</b> screen opens.</li>
-          <li>Pick a tally, timer or focus source. The widget takes that source’s icon, and zoevo returns you to your home screen.</li>
-          <li>From now on, tap the widget to add 1, start or stop the stopwatch, or start or continue a focus session.</li>
+          <li>Long-press an empty spot on your home screen, open the widget list and find <strong>zoevo</strong>. Place <b class="ui">Tiles</b>, <b class="ui">Routine</b> or the 1×1 <b class="ui">zoevo</b> tile.</li>
+          <li>Tiles and Routine start on Automatic. To choose what they show on Android 12 and later, touch and hold the widget and open its settings. In <b class="ui">Choose tiles</b>, tap a tile and pick <b class="ui">Automatic</b>, a daily, a source or a routine; tiles 5 to 8 show when the widget is wider. In <b class="ui">Choose a routine</b>, pick Automatic or a routine. Each choice is saved at once. On Android 7 to 11, this screen opens as soon as you place the widget.</li>
+          <li>Drag Tiles wider for eight tiles, or Routine wider for its steps.</li>
+          <li>The 1×1 tile says <b class="ui">Tap to link</b>. Tap it, and on the <b class="ui">Widget link</b> screen pick a tally, timer or focus source. The widget takes that source’s icon, and zoevo returns you to your home screen.</li>
+          <li>From now on, a tap adds 1, starts or stops the stopwatch, or starts or continues a focus session or a routine.</li>
         </ol>
-        <div class="note info"><p class="lbl">Tip</p><p>Add one widget per source you want at hand. To link a widget to a different source, remove it and add it again.</p></div>
+        <div class="note info"><p class="lbl">Tip</p><p>Add one 1×1 widget per source you want at hand. To link it to a different source, remove it and add it again.</p></div>
         <div class="note"><p class="lbl">Heads-up</p><p>The link screen needs at least one source: <q>Nothing to link yet — create a tally, timer, or focus source in the app first.</q></p></div>
         <h4>On iPhone and iPad</h4>
         <ol class="steps-ol">
-          <li>Touch and hold an empty spot on the Home Screen, open the widget gallery, find <strong>zoevo</strong> and add the small widget. For the Lock Screen, touch and hold the Lock Screen, tap <b class="ui">Customize</b> and add a circular, rectangular or inline zoevo widget.</li>
-          <li>Choose its source: on the Home Screen, touch and hold the widget and tap <b class="ui">Edit Widget</b>; on the Lock Screen, tap the widget while you customize it. Pick a focus session, tally or timer.</li>
-          <li>From now on, a tap opens zoevo to start or continue the focus session, add 1, or start or stop the timer.</li>
+          <li>Touch and hold an empty spot on the Home Screen, open the widget gallery, find <strong>zoevo</strong> and add <b class="ui">Tiles</b> or <b class="ui">Routine</b>, small or medium, or the small <b class="ui">zoevo</b> widget. For the Lock Screen, touch and hold the Lock Screen, tap <b class="ui">Customize</b> and add a circular, rectangular or inline zoevo widget, or the rectangular Routine widget.</li>
+          <li>Choose what it shows: on the Home Screen, touch and hold the widget and tap <b class="ui">Edit Widget</b>; on the Lock Screen, tap the widget while you customize it. For Tiles, set each tile to <b class="ui">Automatic</b>, a daily, a source or a routine; for Routine, Automatic or a routine; for zoevo, a focus session, tally or timer.</li>
+          <li>From now on, a tap opens zoevo to start or continue the focus session or routine, add 1, or start or stop the timer.</li>
         </ol>
-        <div class="note info"><p class="lbl">Tip</p><p>Add one widget per source you want at hand. To change a widget’s source, choose another one the same way.</p></div>
+        <div class="note info"><p class="lbl">Tip</p><p>Add one zoevo widget per source you want at hand. To change what a widget shows, choose again the same way.</p></div>
       </div>
       <div class="media">
         <figure class="shot">
@@ -1480,11 +1510,12 @@
 
   <section class="topic tx" id="howto-shortcuts" aria-labelledby="howto-shortcuts-t">
     <h3 id="howto-shortcuts-t">Use Siri and Shortcuts on iPhone and iPad<a class="hash" href="#howto-shortcuts" aria-hidden="true" tabindex="-1">#</a></h3>
-    <p>zoevo has three shortcuts, each for one of your sources: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b> and <b class="ui">Start or stop a timer</b>. Each opens zoevo and does what a widget tap does.</p>
+    <p>zoevo has four shortcuts, each for one of your sources or routines: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b>, <b class="ui">Start or stop a timer</b> and <b class="ui">Start a routine</b>. Each opens zoevo and does what a widget tap does.</p>
     <ul>
-      <li><strong>Siri:</strong> say “Start a focus session in zoevo” (Siri asks which one), “Add one to a tally in zoevo” or “Start or stop a timer in zoevo”, or name the source: “Start coding in zoevo”, “Count water in zoevo”.</li>
-      <li><strong>Spotlight and the Shortcuts app:</strong> search for zoevo, and its shortcuts show as <b class="ui">Start focus</b>, <b class="ui">Add one</b> and <b class="ui">Timer</b>.</li>
+      <li><strong>Siri:</strong> say “Start a focus session in zoevo” (Siri asks which one), “Add one to a tally in zoevo”, “Start or stop a timer in zoevo” or “Start a routine in zoevo”, or name the source or routine: “Start coding in zoevo”, “Count water in zoevo”, “Start my morning routine in zoevo”.</li>
+      <li><strong>Spotlight and the Shortcuts app:</strong> search for zoevo, and its shortcuts show as <b class="ui">Start focus</b>, <b class="ui">Add one</b>, <b class="ui">Timer</b> and <b class="ui">Start routine</b>.</li>
       <li><strong>The Action button:</strong> on an iPhone that has one, choose one of zoevo’s shortcuts for it in the Settings app.</li>
+      <li><strong>Controls:</strong> on iOS 18 and later, the <b class="ui">Source</b> and <b class="ui">Routine</b> controls do the same from Control Center, the Lock Screen or the Action button.</li>
     </ul>
   </section>
 
@@ -1509,8 +1540,11 @@
           <li>On Android, check that notifications are allowed for zoevo in Android settings, and that the channels “Daily reminders”, “Weekly reminders” and “Planning wizard” aren’t muted.</li>
           <li>On Android, exclude zoevo from battery restrictions.</li>
           <li>On iPhone and iPad, open Settings in zoevo. If it starts with <b class="ui">Notifications are off</b>, tap <b class="ui">Open Settings</b> and allow notifications.</li>
-          <li>Remember that reminders skip days that aren’t planned, are skipped or missed, or are already done, and that on Android they may come a few minutes late.</li>
+          <li>On iPhone and iPad, if you rarely open zoevo, leave Background App Refresh on for it in the Settings app, so it can add the next reminders in the background.</li>
+          <li>Remember that reminders skip days that aren’t planned, are skipped or missed, or are already done, that locked items send none, and that on Android 12 and later they may come up to an hour late.</li>
         </ul>
+        <h4>Use a reminder’s buttons</h4>
+        <p>On a daily or routine reminder, tap <b class="ui">+1</b> or <b class="ui">Start</b>, <b class="ui">Snooze 10 min</b> or <b class="ui">Skip today</b>. On iPhone and iPad, touch and hold the notification first. See <a href="#concept-planning">Reminder buttons</a>.</p>
       </div>
       <div class="media">
         <figure class="shot">
@@ -1677,6 +1711,7 @@
       <li>Open Settings and scroll to <b class="ui">DATA DELETION</b>. Its info icon explains the differences.</li>
       <li>Tap <b class="ui">Delete timeline</b>, <b class="ui">Delete all data</b> or <b class="ui">Delete account</b>.</li>
       <li>Type <b class="ui">DELETE</b> to enable the button, then tap <b class="ui">Delete</b>.</li>
+      <li>zoevo says <q>Timeline deleted.</q>, <q>All data deleted.</q> or <q>Account deleted.</q> If something can’t be deleted, it shows an error instead and stops there. What wasn’t deleted stays, and so does your account, so you can try again.</li>
     </ol>
     <div class="note"><p class="lbl">Heads-up</p><p>When you’re signed in, deleting needs an internet connection. To delete your account, Apple asks you to confirm it’s you if you signed in with Apple; if you signed in with Google, you may be asked to confirm your Google account again. As a guest, use Delete all data. You can also <a href="data_deletion.html">request deletion by email</a>; our <a href="privacy.html">privacy policy</a> explains what’s stored.</p></div>
   </section>
@@ -1701,16 +1736,18 @@
           <li>Check it’s a <strong>Minimum</strong> goal with a planned time <strong>and</strong> the <span class="ui">Reminder:</span> switch on.</li>
           <li>Check today is planned, isn’t skipped or missed, and that you haven’t already reached the target. Reminders drop out once you’re done; zoevo notices when you open or leave the app.</li>
           <li>On Android, allow notifications for zoevo, don’t mute the “Daily reminders” channel, and exclude zoevo from battery restrictions.</li>
-          <li>On Android, reminders are delivered inexactly, so a few minutes’ delay is normal. The “Alarms &amp; reminders” permission doesn’t change that.</li>
-          <li>On iPhone and iPad, allow notifications: while they’re off, zoevo’s Settings screen starts with <span class="ui">Notifications are off</span>, and <span class="ui">Open Settings</span> there takes you to zoevo’s notification settings. iOS keeps only 64 notifications waiting, so with many reminders zoevo sets the soonest 48 and adds the next ones whenever you open, return to or leave the app.</li>
+          <li>Check the goal isn’t locked: locked items send no reminders until they’re unlocked.</li>
+          <li>On Android 12 and later, reminders are delivered inexactly, so they can come up to an hour late. The “Alarms &amp; reminders” permission doesn’t change that. On Android 7 to 11 they come on the minute.</li>
+          <li>On Android, after a restart, reminders missed by more than 2 hours while the phone was off don’t come at all.</li>
+          <li>On iPhone and iPad, allow notifications: while they’re off, zoevo’s Settings screen starts with <span class="ui">Notifications are off</span>, and <span class="ui">Open Settings</span> there takes you to zoevo’s notification settings. iOS keeps only 64 notifications waiting, so with many reminders zoevo sets the soonest 48 and adds the next ones whenever you open, return to or leave the app, and when iOS gives it time in the background. If you rarely open zoevo, leave Background App Refresh on for it.</li>
         </ul>
       </div>
     </details>
     <details class="qa">
-      <summary>My focus alarm is late or silent.</summary>
+      <summary>The end of my focus session is late or silent.</summary>
       <div class="qa-body">
         <p>On Android, allow “Alarms &amp; reminders” for zoevo: tap <span class="ui">Open Settings</span> in the <span class="ui">Enable Alarms &amp; Reminders</span> dialog, or find zoevo under Apps in Android settings. Also check that the “Timer Alarms” channel isn’t muted.</p>
-        <p>On iPhone and iPad with iOS 26 or later, a focus session rings like an alarm, even in Silent mode, once you’ve allowed alarms for zoevo. Before iOS 26, or without alarms, its end is a notification with zoevo’s ringing sound, so allow notifications too.</p>
+        <p>On iPhone and iPad, a focus session ends with a time-sensitive notification and zoevo’s ringing sound, so allow notifications. The sound follows your ringer, so it’s silent in Silent mode. During a Focus such as Do Not Disturb, it can still come through while Time Sensitive notifications are allowed for zoevo.</p>
       </div>
     </details>
   </section>
@@ -1777,7 +1814,7 @@
     <h3 id="faq-routines-t"><i class="dot d-pink"></i>Routines</h3>
     <details class="qa">
       <summary>My paused routine is gone.</summary>
-      <div class="qa-body"><p>Paused runs only last until midnight. Start the routine again to do a new run.</p></div>
+      <div class="qa-body"><p>Paused runs only last until midnight. A run left open when zoevo was closed comes back paused only if you used it in the last 8 hours. Start the routine again to do a new run.</p></div>
     </details>
     <details class="qa">
       <summary>I discarded a routine, but the tallies still counted.</summary>
@@ -1806,6 +1843,14 @@
     <details class="qa">
       <summary>The widget says “Tap to link” or “Touch and hold to choose a source”.</summary>
       <div class="qa-body"><p>It has no source yet, or its source was archived or deleted. On Android, tap it and pick a source. On iPhone and iPad, touch and hold it, tap <span class="ui">Edit Widget</span> and choose one; on the Lock Screen, touch and hold the Lock Screen, tap <span class="ui">Customize</span>, then tap the widget. <a href="#howto-widget">Add a widget</a>.</p></div>
+    </details>
+    <details class="qa">
+      <summary>The Routine widget says “Tap to choose a routine” or “Touch and hold to choose a routine”.</summary>
+      <div class="qa-body"><p>The routine you chose was archived or deleted. On Android, tap the widget and pick another routine or Automatic. On iPhone and iPad, touch and hold it, tap <span class="ui">Edit Widget</span> and choose again.</p></div>
+    </details>
+    <details class="qa">
+      <summary>The Tiles widget shows a message instead of tiles.</summary>
+      <div class="qa-body"><p>It says why: <span class="ui">All done for today</span> or <span class="ui">Nothing planned today</span> when the main screen shows no daily either, <span class="ui">Add a Daily in zoevo</span> when you have none, and <span class="ui">Open zoevo to show your Dailies here</span> until zoevo has run once, for example on a new phone. An Automatic tile is empty when there’s no next daily to show. A tile set to a daily, source or routine you archived or deleted stays empty too: choose another one in the widget’s settings.</p></div>
     </details>
   </section>
 
