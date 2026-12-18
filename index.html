@@ -41,10 +41,13 @@
      App Store: once zoevo is live there, set "operatingSystem" to
      "Android, iOS, iPadOS", and make "downloadUrl" and "sameAs" lists with
      both links: "https://play.google.com/store/apps/details?id=io.a51.zoevo"
-     and "https://apps.apple.com/app/id6835465962". -->
+     and "https://apps.apple.com/app/id6835465962". Then add Safari's Smart
+     App Banner, <meta name="apple-itunes-app" content="app-id=6835465962">,
+     under the twitter tags. The WebSite node gives Google the site's name. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@graph": [{
   "@type": "SoftwareApplication",
   "name": "zoevo",
   "alternateName": "zoevo – Habit & Focus Tracker",
@@ -57,7 +60,14 @@
   "image": "https://zoevo.io/img/og.png",
   "inLanguage": ["en", "de", "fr", "es"],
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-  "publisher": {"@type": "Organization", "name": "A51", "url": "https://a51.io"}
+  "publisher": {"@type": "Organization", "@id": "https://a51.io/#organization", "name": "A51", "url": "https://a51.io/"}
+}, {
+  "@type": "WebSite",
+  "name": "zoevo",
+  "alternateName": "zoevo.io",
+  "url": "https://zoevo.io/",
+  "publisher": {"@id": "https://a51.io/#organization"}
+}]
 }
 </script>
 </head>
