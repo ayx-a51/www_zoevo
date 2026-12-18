@@ -303,7 +303,7 @@
         </ul>
     <h4>One source, many goals</h4>
     <p>A reading source can drive a daily goal, a weekly goal and a routine step at the same time. Log it once and all of them move.</p>
-    <p>That’s also why changing the color, icon or session length in a goal editor can change other tiles. When a source is shared, the editor says so: <q>This source is shared with 2 other entries — color, icon, and session length here apply to all of them.</q></p>
+    <p>That’s also why changing the color, icon or session length in a goal editor can change other tiles. When a source is shared, the editor says so: <q>This source is shared with 2 other entries — color, icon, and session length here apply to all of them.</q> On Android, a focus source’s note also names Do Not Disturb, which belongs to the source too.</p>
     <h4>Where sources live</h4>
     <ul>
       <li>In edit mode, switch the middle toggle to <b class="ui">Sources</b> (the layers icon). Tap a source to edit it; long-press it for <b class="ui">View history</b>, archive and delete.</li>
@@ -433,6 +433,7 @@
           <tr><td class="look"><span class="plate c-indigo" aria-hidden="true"><i class="mk ci on"></i><i class="mk ci on"></i><i class="mk ci"></i><i class="mk ci"></i></span></td><td><strong>Circles:</strong> focus sessions.</td></tr>
           <tr><td class="look"><span class="plate c-indigo" aria-hidden="true"><i class="mk di on"></i><i class="mk di on"></i><i class="mk di"></i><i class="mk di"></i></span></td><td><strong>Diamonds:</strong> a weekly counting the days of a daily.</td></tr>
           <tr><td class="look"><span class="plate c-red" aria-hidden="true"><i class="mk on"></i><i class="mk on"></i><i class="mk st"></i><i class="mk st"></i></span></td><td><strong>Light green slots</strong> after the target: the stretch goal.</td></tr>
+          <tr><td class="look"><span class="plate c-lightBlue" aria-hidden="true"><i class="mk on"></i><i class="mk on"></i><i class="mk on"></i><b class="mk-more">+2</b></span></td><td><strong>A number after the marks</strong> (from version 1.4.0): what you did beyond the last mark, so three marks and +2 is five. On a Maximum goal it is how far over the limit you are, in red. A locked tile shows none.</td></tr>
           <tr><td class="look"><span class="plate cap tint-60 c-amber" aria-hidden="true"><i class="mk"></i><i class="mk"></i><i class="mk x"></i><i class="mk x"></i><i class="mk x"></i></span></td><td><strong>Crosses from the right:</strong> a Maximum goal. Empty marks are your headroom.</td></tr>
           <tr><td class="look"><span class="plate c-lightBlue" aria-hidden="true"><span class="mbar w75"><span class="track"><span class="fill"></span></span><span class="frac">6<br>8</span></span></span></td><td><strong>A bar:</strong> used when target and stretch together need more than 6 slots.</td></tr>
         </tbody>
@@ -1231,10 +1232,11 @@
           <li>Set the target after <b class="ui">at least:</b> or <b class="ui">at most:</b>: a number of taps or sessions, or hours and minutes for a stopwatch.</li>
           <li>Optional: <b class="ui">+ add stretch goal</b> (Minimum only; it must be above the target).</li>
           <li>Under <b class="ui">SCHEDULE</b>, tap the <b class="ui">Planned days</b> pills. Optionally set <b class="ui">Planned time:</b> and turn on <b class="ui">Reminder:</b>.</li>
-          <li>Optional: change the source’s color, icon or session length further down, or tap the star to pin the goal.</li>
+          <li>Optional, for a goal on a focus source: after the reminder, <b class="ui">Open app:</b> chooses an app that opens when the goal’s focus session starts (see <a href="#howto-focus">Run a focus session</a>).</li>
+          <li>Optional: change the source’s color, icon or session length further down (on Android, also a focus source’s <b class="ui">Do Not Disturb</b>), or tap the star to pin the goal.</li>
           <li>Tap the green check. You’re back on the main screen.</li>
         </ol>
-        <div class="note"><p class="lbl">Heads-up</p><p>Color, icon and session length belong to the source, so changing them here changes every goal and routine step that uses it; a yellow note says when others share it. The plan only applies from today on; past days aren’t affected. Going back instead of saving asks <b class="ui">Discard changes?</b> first.</p></div>
+        <div class="note"><p class="lbl">Heads-up</p><p>Color, icon and session length belong to the source (and so does a focus source’s Do Not Disturb on Android), so changing them here changes every goal and routine step that uses it; a yellow note says when others share it. The plan only applies from today on; past days aren’t affected. Going back instead of saving asks <b class="ui">Discard changes?</b> first.</p></div>
       </div>
       <div class="media two">
         <figure class="shot">
@@ -1313,6 +1315,27 @@
         </ol>
         <div class="note info"><p class="lbl">Tip</p><p>Leaving the app doesn’t stop a session. On Android it keeps counting in the notification, where Pause and Continue work with zoevo closed, and it’s credited even if Android closes the app. On iPhone and iPad, the countdown shows on the Lock Screen, and in the Dynamic Island on an iPhone that has one, while Live Activities are on for zoevo. You can pause and continue it there with zoevo closed, and a notification tells you when the time is up. If zoevo was closed when the session ended, it’s logged the next time you open the app.</p></div>
         <div class="note"><p class="lbl">Heads-up</p><p><b class="ui">Complete now</b> is only on the timer screen, not in the notification or on the Lock Screen. Inside a routine, a Focus step opens this same screen, so you can use it there too.</p></div>
+        <h4 id="howto-focus-app">Open an app with the session</h4>
+        <p>From version 1.4.0, a daily goal on a focus source can open an app as its session starts: your language course, your reading app, your editor.</p>
+        <ul>
+          <li>Edit the daily goal and tap the button after <b class="ui">Open app:</b>. On Android you choose from the apps on your phone.</li>
+          <li>On iPhone and iPad you choose from zoevo’s list of well-known apps, by section or with <b class="ui">Search</b>. iOS doesn’t tell zoevo which apps you have, so the arrow at the end of a row (<b class="ui">Try it</b>) opens the app right away to show whether it works; a tap on the row chooses it.</li>
+          <li>For an app that isn’t on the list, tap <b class="ui">Shortcut…</b> and enter the name of a shortcut you made in the Shortcuts app with the action <q>Open App</q>. Or tap <b class="ui">Other link…</b> and enter a link that opens the app: copy one in that app (Share, then Copy Link) and tap <b class="ui">Paste</b>, which opens the app at that page. Both have <b class="ui">Try it</b> too.</li>
+          <li>Start the session from the goal’s tile, in zoevo or on a widget. The app opens by itself, and the session keeps running in zoevo.</li>
+          <li>Back in zoevo, the timer screen has an <b class="ui">Open …</b> button with the app’s name to go there again.</li>
+          <li>In a routine nothing opens by itself: the focus step shows the button.</li>
+          <li>Android and iPhone each keep their own app for a goal, so a goal you use on both needs the app chosen on each.</li>
+        </ul>
+        <h4 id="howto-focus-dnd">Do Not Disturb during a session (Android)</h4>
+        <p>From version 1.4.0 on Android, a focus source can start its sessions with Do Not Disturb.</p>
+        <ul>
+          <li>Turn on <b class="ui">Do Not Disturb</b> under the session length: in the focus source’s editor, or in the <b class="ui">Source</b> section of a goal on it. That is the default for the source’s sessions.</li>
+          <li>The timer screen has the same switch for the session you’re in.</li>
+          <li>The first time, zoevo says why and opens Android’s <q>Do Not Disturb access</q> list (some phones call it <q>Modes access</q>). Allow zoevo there and come back.</li>
+          <li>Do Not Disturb is on while the session runs, off while it’s paused, and off when it ends or you stop it. Alarms still ring, and so does the end of the session.</li>
+          <li>On Android 10 and later it is a mode of zoevo’s own, <q>zoevo focus</q>, which your phone lists with its modes (or, on older phones, with the Do Not Disturb schedules). Switch it off there during a session and zoevo doesn’t turn it back on by itself. A Do Not Disturb of your own that is on as well stays as it is: if it silences alarms, the end doesn’t ring. (On Android 9 and earlier there is no such mode: zoevo uses your phone’s own Do Not Disturb, and its setting for alarms decides.)</li>
+          <li>If Do Not Disturb was already on, zoevo leaves it as it is. Focus steps in routines don’t use it.</li>
+        </ul>
       </div>
       <div class="media">
         <figure class="shot">

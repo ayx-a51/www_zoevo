@@ -76,7 +76,7 @@
   <div class="wrap">
     <p class="kicker"><i class="dot d-green"></i><span class="n">Legal</span>zoevo for Android, iPhone and iPad</p>
     <h1 id="page-title">Privacy policy</h1>
-    <p class="updated">Last updated <time datetime="2026-12-06">6 December 2026</time></p>
+    <p class="updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
     <p class="lead">zoevo is a habit, focus and routine tracker. It works without an account, carries no ads, doesn&rsquo;t measure how you use it, and keeps what you track to itself. This page sets out exactly what is stored, where, and how to delete it.</p>
     <ul class="glance" role="list">
       <li><span class="chip-tile c-teal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg></span><span><b>Works without an account</b><span class="t">As a guest, nothing you track is sent to us.</span></span></li>
@@ -119,7 +119,7 @@
       <h2 id="guest">Using zoevo without an account</h2>
       <p>zoevo needs no account. Until you sign in (the app calls this guest mode), everything you create is kept in the app&rsquo;s private storage on your device:</p>
       <ul>
-        <li>your <strong>sources</strong> (focus sessions, counters and stopwatches), your <strong>daily and weekly goals</strong> and your <strong>routines</strong>, with the names, icons, colours, targets, planned weekdays and reminder times you give them;</li>
+        <li>your <strong>sources</strong> (focus sessions, counters and stopwatches), your <strong>daily and weekly goals</strong> and your <strong>routines</strong>, with the names, icons, colours, targets, planned weekdays and reminder times you give them, and, from version 1.4.0, the app you choose for a daily goal to open (see <a href="#other-apps">Opening another app</a>);</li>
         <li>your <strong>history</strong>: what you log each day, which days were planned, skipped or missed, and the routines you completed;</li>
         <li>your <strong>settings</strong>, and, if you start the free trial, an encoded record of its start and end dates so it can&rsquo;t be started again on that device.</li>
       </ul>
@@ -146,8 +146,8 @@
       <h3>What your account stores</h3>
       <p>While you are signed in, your data is saved in Google Cloud Firestore under your user ID instead of only on the device:</p>
       <ul>
-        <li><strong>Sources:</strong> focus sessions, counters and stopwatches with their name, icon, colour, settings such as session length, archive history, and the live state of a running stopwatch so your other devices can show it.</li>
-        <li><strong>Goals:</strong> daily and weekly goals with the source they count, the Aim (minimum) or Cap (maximum) target, any stretch goal, planned weekdays, reminder time and whether the reminder is on.</li>
+        <li><strong>Sources:</strong> focus sessions, counters and stopwatches with their name, icon, colour, settings such as session length and, on Android from version 1.4.0, whether a focus timer&rsquo;s sessions start with Do Not Disturb, archive history, and the live state of a running stopwatch so your other devices can show it.</li>
+        <li><strong>Goals:</strong> daily and weekly goals with the source they count, the Aim (minimum) or Cap (maximum) target, any stretch goal, planned weekdays, reminder time and whether the reminder is on. From version 1.4.0, also the app you chose for a daily goal to open (see <a href="#other-apps">Opening another app</a>).</li>
         <li><strong>Routines:</strong> their activities, order and durations, planned weekdays and reminder time.</li>
         <li><strong>History:</strong> the values logged for each source per day (focus sessions, counts, stopwatch time), each day&rsquo;s plan with skipped and missed marks, and every completed routine run with its time and duration.</li>
         <li><strong>Settings:</strong> the day your planning week starts, the plan-the-week reminder, and internal markers such as when your weekly plans were last rolled forward.</li>
@@ -174,7 +174,15 @@
       <p>Only to run zoevo: to show your goals, streaks and statistics, to sync and restore them, and to know whether zoevo+ is active. We don&rsquo;t use your data for advertising or profiling, and we don&rsquo;t sell it.</p>
 
       <h3>What we don&rsquo;t collect</h3>
-      <p>No precise location, contacts, photos or files, no camera or microphone, and no advertising ID. zoevo doesn&rsquo;t look at other apps on your device. When you sign in with Google, Google may use your IP address to estimate roughly where you are, to prevent fraud; the App Store lists this as coarse location.</p>
+      <p>No precise location, contacts, photos or files, no camera or microphone, and no advertising ID. zoevo doesn&rsquo;t see what you do in other apps or how long you use them; the little it learns about the apps on your device is set out under <a href="#other-apps">Opening another app</a>. When you sign in with Google, Google may use your IP address to estimate roughly where you are, to prevent fraud; the App Store lists this as coarse location.</p>
+
+      <h3 id="other-apps">Opening another app</h3>
+      <p>From version 1.4.0, a daily goal that counts focus sessions can name an app, and zoevo opens that app when the goal&rsquo;s focus session starts. This is optional, and it works the same with or without an account.</p>
+      <ul>
+        <li><strong>On Android</strong> you choose from the apps on your phone. To show them, zoevo asks Android for the apps that can be opened from the home screen. That list is read on the phone when you open the chooser; it is not stored and not sent anywhere. Only the app you pick is saved with the goal: its name and its package name, the ID Android knows it by (for example <code>com.example.app</code>).</li>
+        <li><strong>On iPhone and iPad</strong> zoevo can&rsquo;t see which apps you have. You choose from a list of apps that comes with zoevo, name one of your shortcuts from the Shortcuts app, or type a link. The name and the link are saved with the goal.</li>
+      </ul>
+      <p>Your choice is kept where the goal is kept: on your device as a guest, in your account when you are signed in, and in a backup file if you save one. We use it only to open that app for you and to show its name on the button. A goal can hold one choice for Android and one for iPhone and iPad; taking the app off the goal removes that device&rsquo;s choice, and deleting the goal removes both. One exception: if you are signed in and delete the goal on a device that still runs a version of zoevo before 1.4.0, the choice stays in your account until a device with version 1.4.0 or later next saves your daily goals.</p>
     </section>
 
     <section aria-labelledby="plus">
@@ -228,7 +236,9 @@
       <ul>
         <li><strong>Notifications:</strong> reminders for goals, routines and planning your week, the alerts when a focus session ends or a stopwatch reaches its goal, and the pause and continue controls for running focus sessions and stopwatches.</li>
         <li><strong>Alarms and reminders</strong> (exact alarms): so a focus session or timer ends right on time, a snoozed reminder comes back on the minute, and the widgets change on time, for example at midnight.</li>
-        <li><strong>Run at startup:</strong> to restore scheduled reminders after your phone restarts, and to bring the widgets up to date.</li>
+        <li><strong>Run at startup:</strong> to restore scheduled reminders after your phone restarts, and to bring the widgets up to date. From version 1.4.0, also to turn Do Not Disturb off again if a focus session ended while the phone was off.</li>
+        <li><strong>Do Not Disturb access</strong> (from version 1.4.0, and only if you switch Do Not Disturb on for a focus timer; some phones call it Modes access): lets zoevo turn Do Not Disturb on while a focus session runs and off again when it is paused or over. Android has you allow this yourself in its settings. zoevo doesn&rsquo;t read your notifications. It only checks whether Do Not Disturb is already on, so it can leave your own setting alone.</li>
+        <li><strong>The apps on your home screen</strong> (from version 1.4.0): zoevo may ask Android which apps can be opened from the home screen, to list them when you choose a goal&rsquo;s app, to tell you if that app is no longer installed, and to open it. See <a href="#other-apps">Opening another app</a>.</li>
       </ul>
       <h3>On iPhone and iPad</h3>
       <ul>
