@@ -243,6 +243,7 @@
 .plate{--s:150px;--fg:#fff;--mk:#fff;--tb:var(--c);display:inline-flex;align-items:center;gap:5px;padding:7px 10px;border-radius:9px;background:var(--c);vertical-align:middle}
 .plate.cap{--mk:var(--c);--tb:#fff;background:#fff}
 .plate .mbar{width:120px}
+.plate .mk-more{color:var(--fg);font-size:.8125rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
 .plate.tint-60{--mk:var(--cap-60)}
 .w75{--p:75%}
 
