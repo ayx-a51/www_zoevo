@@ -1,7 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zoevo.io/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://zoevo.io/manual.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://zoevo.io/privacy.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://zoevo.io/data_deletion.html</loc><lastmod>2026-11-21</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://zoevo.io/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/de/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/fr/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/es/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/manual.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/handbuch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/manuel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/manual.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/de/handbuch.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/handbuch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/manuel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/manual.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/fr/manuel.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/handbuch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/manuel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/manual.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/es/manual.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/handbuch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/manuel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/manual.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/manual.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/privacy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/de/datenschutz.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/fr/confidentialite.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/es/privacidad.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/data_deletion.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/data_deletion.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/de/datenloeschung.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/data_deletion.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/fr/suppression-donnees.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/data_deletion.html"/>
+  </url>
+  <url>
+    <loc>https://zoevo.io/es/eliminacion-datos.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoevo.io/data_deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zoevo.io/de/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/suppression-donnees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zoevo.io/es/eliminacion-datos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoevo.io/data_deletion.html"/>
+  </url>
 </urlset>

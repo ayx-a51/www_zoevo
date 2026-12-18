@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zoevo: hábitos y concentración para Android, iPhone y iPad</title>
+<!-- App Store: until zoevo is live there, this page says it is coming soon
+     to iPhone and iPad. Once it is live, search the page for "live there":
+     each comment that says so names what changes. Here, the description
+     ends "Gratis en Android, iPhone y iPad, sin anuncios." and the og and twitter
+     descriptions "Gratis en Android, iPhone y iPad." The footer credit line
+     on all five pages then also names "el logotipo de Apple" (Apple, el logotipo
+     de Apple, iPhone, ...). -->
+<meta name="description" content="Hábitos que de verdad se quedan: objetivos diarios y semanales, un temporizador de concentración tipo Pomodoro, rutinas, rachas y estadísticas. Gratis en Android, pronto en iPhone y iPad.">
+<meta name="theme-color" content="#0E1415">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://zoevo.io/es/">
+<link rel="alternate" hreflang="en" href="https://zoevo.io/">
+<link rel="alternate" hreflang="de" href="https://zoevo.io/de/">
+<link rel="alternate" hreflang="fr" href="https://zoevo.io/fr/">
+<link rel="alternate" hreflang="es" href="https://zoevo.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://zoevo.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="zoevo">
+<meta property="og:title" content="zoevo: hábitos y concentración">
+<meta property="og:description" content="Hábitos que de verdad se quedan: objetivos diarios y semanales, un temporizador de concentración tipo Pomodoro, rutinas, rachas y estadísticas. Gratis en Android, pronto en iPhone y iPad.">
+<meta property="og:url" content="https://zoevo.io/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:image" content="https://zoevo.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de zoevo y el lema «Hábitos que de verdad se quedan.» entre tarjetas de hábitos de zoevo inclinadas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="zoevo: hábitos y concentración">
+<meta name="twitter:description" content="Hábitos que de verdad se quedan: objetivos diarios y semanales, un temporizador de concentración tipo Pomodoro, rutinas, rachas y estadísticas. Gratis en Android, pronto en iPhone y iPad.">
+<meta name="twitter:image" content="https://zoevo.io/img/og.png">
+<meta name="twitter:image:alt" content="Logo de zoevo y el lema «Hábitos que de verdad se quedan.» entre tarjetas de hábitos de zoevo inclinadas">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/zoevo.css">
+<link rel="stylesheet" href="../css/home.css">
+<!-- JSON-LD is a data block, not a script: CSP script-src doesn't apply to it.
+     App Store: once zoevo is live there, set "operatingSystem" to
+     "Android, iOS, iPadOS", and make "downloadUrl" and "sameAs" lists with
+     both links: "https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"
+     and "https://apps.apple.com/app/id6835465962". Then add Safari's Smart
+     App Banner, <meta name="apple-itunes-app" content="app-id=6835465962">,
+     under the twitter tags. The WebSite node, which gives Google
+     the site's name, is on the English home page only. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [{
+  "@type": "SoftwareApplication",
+  "name": "zoevo",
+  "alternateName": "zoevo: hábitos y rutinas",
+  "description": "Hábitos que se quedan: objetivos diarios y semanales, un temporizador Pomodoro, rutinas, rachas y estadísticas.",
+  "operatingSystem": "ANDROID",
+  "applicationCategory": "LifestyleApplication",
+  "url": "https://zoevo.io/es/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es",
+  "sameAs": ["https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"],
+  "image": "https://zoevo.io/img/og.png",
+  "inLanguage": ["en", "de", "fr", "es"],
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "publisher": {"@type": "Organization", "@id": "https://a51.io/#organization", "name": "A51", "url": "https://a51.io/"}
+}]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="../logo.svg" width="36" height="36" alt=""><span class="wordmark">zoevo</span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#how">Cómo funciona</a>
+      <a href="#features">Funciones</a>
+      <a href="#plus">zoevo+</a>
+      <a href="manual.html">Manual</a>
+    </nav>
+    <nav class="langs" aria-label="Idioma">
+      <a href="../index.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+      <a href="../de/index.html" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a>
+      <a href="../fr/index.html" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a>
+      <a href="index.html" hreflang="es" lang="es" title="Español" aria-label="Español" aria-current="page">ES</a>
+    </nav>
+    <a class="btn btn-play btn-sm" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"><span class="tri" aria-hidden="true"></span>Google&nbsp;Play</a>
+    <!-- App Store badge: once zoevo is live there, add none here. Above
+         760 px this header is sticky, so it stays on screen with the page's
+         own badges, and Apple allows one App Store badge per layout: this
+         bar keeps only the Google Play pill. -->
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================================================================ hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dots" aria-hidden="true"><i class="d-blue"></i><i class="d-green"></i><i class="d-orange"></i><i class="d-pink"></i><i class="d-yellow"></i><i class="d-purple"></i></span>App de hábitos para Android, iPhone y iPad</p>
+      <h1 id="hero-title">Hábitos que <em>de verdad se quedan.</em></h1>
+      <p class="lead">Ve a por más en los hábitos que quieres y ponles un límite a los que no. Cuenta con un toque, mide el tiempo con un cronómetro o con una sesión de concentración tipo Pomodoro, y sigue tus rutinas paso a paso. Todo lo que registras cuenta automáticamente para tus objetivos.</p>
+      <div class="btn-row">
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"><span class="tri" aria-hidden="true"></span>Disponible en Google&nbsp;Play</a>
+        <!-- App Store badge: once zoevo is live there, add Apple's official black
+             "Download on the App Store" badge before the Google Play
+             button, linked to https://apps.apple.com/app/id6835465962. Not a
+             text pill: use the Spanish badge from Apple's marketing resources,
+             saved in img/. Then delete the "Próximamente" line under the buttons. -->
+        <a class="btn btn-ghost" href="#how">Mira cómo funciona</a>
+      </div>
+      <!-- Once zoevo is live there, this line reads "Gratis · Compras en la app".
+           .free sets it in capitals, so it never names iPhone, iPad or the
+           App Store: Apple's names keep their own case. -->
+      <p class="free">Gratis &middot; Android &middot; Compras en la app</p>
+      <p class="small muted">Próximamente en el App Store para iPhone y iPad</p>
+      <ul class="chips" aria-label="Lo más destacado">
+        <li><i class="d-blue"></i>Objetivos diarios y semanales</li>
+        <li><i class="d-green"></i>Temporizador de concentración</li>
+        <li><i class="d-orange"></i>Rutinas</li>
+        <li><i class="d-pink"></i>Rachas y estadísticas</li>
+        <li><i class="d-yellow"></i>Widgets en la pantalla de inicio</li>
+        <li><i class="d-purple"></i>Español, English, Deutsch &amp; Français</li>
+      </ul>
+    </div>
+
+    <div class="hero-art">
+      <div class="phone hero-phone">
+        <img src="../img/shots/01-main-run.webp" srcset="../img/shots/01-main-run-360.webp 360w, ../img/shots/01-main-run.webp 540w" sizes="(min-width: 900px) 270px, 52vw" width="540" height="1200" fetchpriority="high" alt="La pantalla principal de zoevo: tarjetas de colores en tres secciones. En los objetivos diarios, un cronómetro de guitarra en marcha, los cronómetros de lectura y de tiempo de pantalla, tres de seis sesiones de programación, agua en 6 de 8 y el objetivo de meditar completado. En los semanales, foco, español, correr y café. En las rutinas, noche, jornada, mañana y entreno.">
+      </div>
+      <img class="ft ft-1" src="../img/tiles/reading.webp" width="240" height="240" alt="">
+      <img class="ft ft-2" src="../img/tiles/coffee.webp" width="240" height="240" alt="">
+      <img class="ft ft-3" src="../img/tiles/morning.webp" width="240" height="240" alt="">
+      <img class="ft ft-4" src="../img/tiles/screen.webp" width="240" height="240" alt="">
+      <img class="ft ft-5" src="../img/tiles/spanish.webp" width="240" height="240" alt="">
+      <img class="ft ft-6" src="../img/tiles/running.webp" width="240" height="240" alt="">
+      <i class="cf cf-1 d-blue" aria-hidden="true"></i>
+      <i class="cf cf-2 d-green" aria-hidden="true"></i>
+      <i class="cf cf-3 d-orange" aria-hidden="true"></i>
+      <i class="cf cf-4 d-pink" aria-hidden="true"></i>
+      <i class="cf cf-5 d-yellow" aria-hidden="true"></i>
+      <i class="cf cf-6 d-purple" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================== how it works -->
+<section class="section" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><i class="dot d-blue"></i>Cómo funciona</p>
+      <h2 id="how-title">Tres pasos del «debería» al «lo&nbsp;hice».</h2>
+    </div>
+    <ol class="steps" role="list">
+      <li class="step">
+        <div class="step-art" aria-hidden="true">
+          <div class="art-col">
+            <div class="tile c-lightBlue">
+              <span class="strip"><i class="mk on"></i><i class="mk on"></i><i class="mk on"></i><i class="mk"></i><i class="mk"></i></span>
+              <svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-water-drop"/></svg>
+              <span class="lb">agua</span>
+            </div>
+            Contador
+          </div>
+          <div class="art-col">
+            <div class="tile c-teal sw live">
+              <span class="sw-body">
+                <span class="sw-time"><span>12</span><i></i><span>40</span></span>
+                <span class="sw-ring">
+                  <svg class="ring" viewBox="0 0 48 48"><circle class="trk" cx="24" cy="24" r="21"/><circle cx="24" cy="24" r="21" pathLength="100" stroke-dasharray="58 100" transform="rotate(-90 24 24)"/><g class="orbit"><circle cx="24" cy="3" r="2.6"/></g></svg>
+                  <svg class="ic" viewBox="0 0 24 24"><path d="M21 5.02C19.88 4.64 18.66 4.5 17.48 4.5C15.56 4.5 13.45 4.92 12 6C10.55 4.920 8.44 4.5 6.52 4.5C4.55 4.5 2.44 4.92 0.98 6V20.67C0.98 20.91 1.27 21.14 1.5 21.14C1.59 21.14 1.64 21.09 1.73 21.09C3.09 20.44 5.06 20.02 6.52 20.02C8.44 20.02 10.55 20.39 12 21.52C13.36 20.67 15.8 20.02 17.48 20.02C19.17 20.02 20.86 20.3 22.27 21.05C22.36 21.09 22.41 21.09 22.5 21.09C22.73 21.09 23.02 20.86 23.02 20.58V6C22.41 5.53 21.75 5.25 21 5.02ZM21 18.52C19.92 18.14 18.7 18 17.48 18C15.8 18 13.36 18.66 12 19.5V8.02C13.36 7.17 15.8 6.52 17.48 6.52C18.7 6.52 19.92 6.66 21 6.98V18.52Z"/></svg>
+                </span>
+              </span>
+              <span class="lb">lectura</span>
+            </div>
+            Cronómetro
+          </div>
+          <div class="art-col">
+            <div class="tile c-purple">
+              <span class="strip"><i class="mk ci on"></i><i class="mk ci"></i><i class="mk ci"></i></span>
+              <svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-translate"/></svg>
+              <span class="lb">español</span>
+            </div>
+            Concentración
+          </div>
+        </div>
+        <p class="step-n">Paso 1</p>
+        <h3>Elige qué registrar</h3>
+        <p>Contadores que tocas para contar, cronómetros que inicias y detienes, y sesiones de concentración de duración fija. ¿No sabes por dónde empezar? El asistente de configuración te propone una selección inicial.</p>
+      </li>
+
+      <li class="step">
+        <div class="step-art" aria-hidden="true">
+          <div class="art-col">
+            <div class="tile c-indigo">
+              <span class="strip"><i class="mk ci on"></i><i class="mk ci on"></i><i class="mk ci on"></i><i class="mk ci"></i></span>
+              <svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-code"/></svg>
+              <span class="lb">programar</span>
+            </div>
+            Diario
+          </div>
+          <div class="art-col">
+            <div class="tile c-indigo">
+              <span class="strip"><i class="mk di on"></i><i class="mk di on"></i><i class="mk di"></i><i class="mk di"></i><i class="mk di"></i></span>
+              <svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-code"/></svg>
+              <span class="lb">foco</span>
+            </div>
+            Semanal
+          </div>
+        </div>
+        <p class="step-n">Paso 2</p>
+        <h3>Fija objetivos diarios y semanales</h3>
+        <p>Apunta a un mínimo o ponle un límite a lo que quieres reducir. Elige los días de la semana que cuentan, añade un recordatorio y deja que un objetivo semanal cuente cuántos días cumpliste un objetivo diario.</p>
+      </li>
+
+      <li class="step">
+        <div class="step-art" aria-hidden="true">
+          <div class="mini-tl">
+            <span></span><span class="h">L</span><span class="h">M</span><span class="h">X</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span><span></span><span></span>
+            <span class="chip-tile c-mint"><svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-self-improvement"/></svg></span>
+            <i class="cell hit"></i><i class="cell hit"></i><i class="cell st"></i><i class="cell hit"></i><i class="cell hit"></i><i class="cell plan"></i><i class="cell plan"></i>
+            <span class="flame f30"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>34</b></span>
+            <span class="pct p100">100%</span>
+            <span class="chip-tile cap c-crimson"><svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-phone-android"/></svg></span>
+            <i class="cell hit"></i><i class="cell miss"></i><i class="cell hit"></i><i class="cell hit"></i><i class="cell plan"></i><i class="cell plan"></i><i class="cell plan"></i>
+            <span class="flame"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>2</b></span>
+            <span class="pct p75">75%</span>
+          </div>
+        </div>
+        <p class="step-n">Paso 3</p>
+        <h3>Sigue tus rutinas y mira crecer tus&nbsp;rachas</h3>
+        <p>Toca para registrar, recorre tus rutinas y abre la Cronología para ver qué cumpliste, en qué llegaste a la meta extra y qué omitiste o fallaste, con una llama de racha y una tasa de éxito para cada objetivo diario.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================ features -->
+<div id="features">
+
+<!-- 02 goals -->
+<section class="band" aria-labelledby="goals-title">
+  <div class="wrap band-inner">
+    <p class="band-label" aria-hidden="true">Objetivos</p>
+    <div class="feature">
+      <div class="feature-text">
+        <p class="kicker"><i class="dot d-green"></i>Objetivos a tu medida</p>
+        <h2 id="goals-title">Apunta a más. Pon límite a lo que quieres&nbsp;reducir.</h2>
+        <p class="lead">Cada objetivo tiene una dirección. Apunta a leer al menos 30 minutos, o fija un máximo que no quieras superar, como dos horas de pantalla o unas pocas tazas de café.</p>
+        <ul class="ticks">
+          <li><strong>Mínimo o Máximo.</strong> Quedarte justo en el máximo sigue contando como éxito; uno más y lo sobrepasas. Las marcas de un Máximo se tiñen de ámbar, luego de naranja y luego de rojo a medida que te acercas.</li>
+          <li><strong>Metas extra.</strong> Dale a un objetivo de Mínimo una segunda meta, más alta. Los días excepcionales se ven en un verde más intenso.</li>
+          <li><strong>Días planificados y recordatorios.</strong> Elige los días de la semana que cuentan. Los días no planificados nunca cuentan en tu contra, y un recordatorio puede avisarte a la hora prevista, con botones para sumar uno o iniciar, recordártelo más tarde u omitirlo hoy.</li>
+          <li><strong>Diarios y semanales.</strong> Los objetivos semanales suman toda la semana o cuentan los días en que completaste uno de tus objetivos diarios.</li>
+        </ul>
+      </div>
+      <div class="feature-media goals-media">
+        <div class="demo aimcap">
+          <div class="pair">
+            <div class="tile c-indigo" role="img" aria-label="Tarjeta de un objetivo de Mínimo para sesiones de concentración de programación: tres de cuatro círculos marcados y dos huecos de meta extra aún libres">
+              <span class="strip"><i class="mk ci on"></i><i class="mk ci on"></i><i class="mk ci on"></i><i class="mk ci"></i><i class="mk ci st"></i><i class="mk ci st"></i></span>
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-code"/></svg>
+              <span class="lb">programar</span>
+            </div>
+            <p class="demo-cap"><b>Mínimo</b>Meta: al menos 4,<br>meta extra: 6</p>
+          </div>
+          <div class="pair">
+            <div class="tile cap c-amber" role="img" aria-label="Tarjeta de un objetivo de Máximo para el café: tarjeta blanca, tres de cinco marcas usadas desde la derecha, en tono ámbar">
+              <span class="strip tint-60"><i class="mk"></i><i class="mk"></i><i class="mk x"></i><i class="mk x"></i><i class="mk x"></i></span>
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-local-cafe"/></svg>
+              <span class="lb">café</span>
+            </div>
+            <p class="demo-cap"><b>Máximo</b>Límite: 5 como mucho,<br>llevas 3</p>
+          </div>
+          <ul class="mk-legend" role="list">
+            <li><i class="mk ci on" aria-hidden="true"></i>Registrado para la meta</li>
+            <li><i class="mk ci st" aria-hidden="true"></i>Hueco de meta extra</li>
+            <li><span class="tint-60"><i class="mk x" aria-hidden="true"></i></span>Parte del límite ya usada</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <div class="phone">
+            <img src="../img/shots/23-goal-stretch.webp" srcset="../img/shots/23-goal-stretch-360.webp 360w, ../img/shots/23-goal-stretch.webp 540w" sizes="(min-width: 900px) 260px, 60vw" width="540" height="1200" loading="lazy" alt="El editor «Nuevo objetivo» para flexiones: Mínimo seleccionado, al menos 30, una meta extra de 50, planificado de lunes a viernes, con la hora prevista y el recordatorio debajo.">
+          </div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 tracking -->
+<section class="band" aria-labelledby="track-title">
+  <div class="wrap band-inner">
+    <p class="band-label" aria-hidden="true">Registrar</p>
+    <div class="feature flip">
+      <div class="feature-text">
+        <p class="kicker"><i class="dot d-orange"></i>Tres formas de registrar</p>
+        <h2 id="track-title">Cuéntalo, cronométralo o concéntrate en ello.</h2>
+        <p class="lead">Regístralo una vez y cuenta en todas partes: los mismos minutos de lectura llenan tu objetivo diario y tu objetivo semanal, y el paso de lectura de una rutina suma a los dos.</p>
+        <ul class="kinds" role="list">
+          <li class="kind">
+            <div class="tile c-indigo" aria-hidden="true">
+              <span class="strip"><i class="mk ci on"></i><i class="mk ci on"></i><i class="mk ci"></i><i class="mk ci"></i></span>
+              <svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-code"/></svg>
+              <span class="lb">programar</span>
+            </div>
+            <div>
+              <h3>Sesiones de concentración</h3>
+              <p>Sesiones tipo Pomodoro de 1 a 240 minutos, 25 por defecto. Cada sesión terminada cuenta como una, y <span class="ui">Completar ahora</span> la registra antes de tiempo. Los descansos los decides tú.</p>
+            </div>
+          </li>
+          <li class="kind">
+            <div class="tile c-lightBlue" aria-hidden="true">
+              <span class="strip"><span class="mbar w75"><span class="track"><span class="fill"></span></span><span class="frac">6<br>8</span></span></span>
+              <svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-water-drop"/></svg>
+              <span class="lb">agua</span>
+            </div>
+            <div>
+              <h3>Contadores</h3>
+              <p>Un toque suma uno: vasos de agua, flexiones, páginas. Mantén pulsado para corregir un error al contar.</p>
+            </div>
+          </li>
+          <li class="kind">
+            <div class="tile c-teal sw live" aria-hidden="true">
+              <span class="sw-body">
+                <span class="sw-time"><span>12</span><i></i><span>40</span></span>
+                <span class="sw-ring">
+                  <svg class="ring" viewBox="0 0 48 48"><circle class="trk" cx="24" cy="24" r="21"/><circle cx="24" cy="24" r="21" pathLength="100" stroke-dasharray="58 100" transform="rotate(-90 24 24)"/><g class="orbit"><circle cx="24" cy="3" r="2.6"/></g></svg>
+                  <svg class="ic" viewBox="0 0 24 24"><path d="M21 5.02C19.88 4.64 18.66 4.5 17.48 4.5C15.56 4.5 13.45 4.92 12 6C10.55 4.92 8.44 4.5 6.52 4.5C4.55 4.5 2.44 4.92 0.98 6V20.67C0.98 20.91 1.27 21.14 1.5 21.14C1.59 21.14 1.64 21.09 1.73 21.09C3.09 20.44 5.06 20.02 6.52 20.02C8.44 20.02 10.55 20.39 12 21.52C13.36 20.67 15.8 20.02 17.48 20.02C19.17 20.02 20.86 20.3 22.27 21.05C22.36 21.09 22.41 21.09 22.5 21.09C22.73 21.09 23.02 20.86 23.02 20.58V6C22.41 5.53 21.75 5.25 21 5.02ZM21 18.52C19.92 18.14 18.7 18 17.48 18C15.8 18 13.36 18.66 12 19.5V8.02C13.36 7.17 15.8 6.52 17.48 6.52C18.7 6.52 19.92 6.66 21 6.98V18.52Z"/></svg>
+                </span>
+              </span>
+              <span class="lb">lectura</span>
+            </div>
+            <div>
+              <h3>Cronómetros</h3>
+              <p>Toca para iniciar, toca para detener; los minutos se suman al día. Usa varios a la vez. <span class="aka">(En la app también se llaman Cronómetros.)</span></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="feature-media track-media">
+        <figure class="shot">
+          <div class="phone">
+            <img src="../img/shots/28-focus-running.webp" srcset="../img/shots/28-focus-running-360.webp 360w, ../img/shots/28-focus-running.webp 540w" sizes="(min-width: 900px) 260px, 60vw" width="540" height="1200" loading="lazy" alt="Una sesión de concentración de programación a pantalla completa en índigo, con la cuenta atrás en 24:29, botones de pausa y de detener y un botón «Completar ahora».">
+          </div>
+        </figure>
+        <figure class="notif">
+          <img src="../img/shots/notif-timers.webp" width="720" height="530" loading="lazy" alt="Notificación de zoevo en Android: 2 cronómetros en marcha. El de guitarra lleva una marca de verificación y suma 03:22 por encima de su meta; debajo, el otro cronómetro en marcha marca 13:45, con un botón «Pausar».">
+          <figcaption><b>Controles fuera de la app.</b> En Android, las sesiones de concentración y los cronómetros en marcha muestran el tiempo en directo en el panel de notificaciones, con Pausar y Continuar, aunque la app esté cerrada. En el iPhone y el iPad hacen lo mismo en la pantalla de bloqueo, y también en la Dynamic Island en los iPhone que la tienen.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 routines -->
+<section class="band" aria-labelledby="routines-title">
+  <div class="wrap band-inner">
+    <p class="band-label" aria-hidden="true">Rutinas</p>
+    <div class="feature">
+      <div class="feature-text">
+        <p class="kicker"><i class="dot d-pink"></i>Rutinas</p>
+        <h2 id="routines-title">Rutinas que te guían, paso a&nbsp;paso.</h2>
+        <p class="lead">Encadena los pasos de tu mañana, de un entreno o de tu rato para desconectar, y zoevo te los presenta de uno en uno, con el reloj en marcha.</p>
+        <ol class="rstrip" role="list" aria-label="Rutina de ejemplo: entreno">
+          <li class="rstep skipped">
+            <span class="chip-tile c-orange"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-directions-run"/></svg><span class="sbadge skip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-skip-next-rounded"/></svg></span></span>
+            <span><b>calentar</b>Bloque de tiempo<span class="sr-only">, omitido</span></span>
+          </li>
+          <li class="rstep">
+            <span class="chip-tile c-green"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-directions-run"/></svg><span class="sbadge done"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-check-rounded"/></svg></span></span>
+            <span><b>correr</b>Cronómetro<span class="sr-only">, completado</span></span>
+          </li>
+          <li class="rstep now">
+            <span class="chip-tile c-red"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-fitness-center"/></svg></span>
+            <span><b>flexiones</b>Contador<span class="sr-only">, paso actual, 12 de 20</span></span>
+          </li>
+          <li class="rstep">
+            <span class="chip-tile c-mint"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-self-improvement"/></svg></span>
+            <span><b>relajación</b>Bloque de tiempo<span class="sr-only">, siguiente paso</span></span>
+          </li>
+        </ol>
+        <ul class="ticks">
+          <li><strong>Cuatro tipos de pasos:</strong> bloques de tiempo, contadores, sesiones de concentración y cronómetros.</li>
+          <li><strong>El progreso cuenta automáticamente para tus objetivos.</strong> Cada +1 y cada sesión de concentración terminada se registran en el momento.</li>
+          <li><strong>Pausa y continúa más tarde el mismo día,</strong> justo donde lo dejaste.</li>
+          <li><strong>Empieza de cero o con una plantilla:</strong> Al despertar, Trayecto, Noche, Al acostarse y más, en versión corta, media o larga, además de un cierre semanal y una puesta a punto para el fin de semana.</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="duo">
+          <figure class="shot">
+            <div class="phone">
+              <img src="../img/shots/25-routine-tally-step.webp" srcset="../img/shots/25-routine-tally-step-360.webp 360w, ../img/shots/25-routine-tally-step.webp 540w" sizes="(min-width: 900px) 240px, 46vw" width="540" height="1200" loading="lazy" alt="La rutina de entreno en el paso de flexiones: una fila con los cuatro pasos arriba, 12 de 20 contadas, 02:56 de 05:00 transcurridos y un gran botón de sumar.">
+            </div>
+          </figure>
+          <figure class="shot">
+            <div class="phone">
+              <img src="../img/shots/26-routine-done.webp" srcset="../img/shots/26-routine-done-360.webp 360w, ../img/shots/26-routine-done.webp 540w" sizes="(min-width: 900px) 240px, 46vw" width="540" height="1200" loading="lazy" alt="El final de la rutina: entreno completado, con 1 actividad omitida, 3 hechas y 19 minutos, y un botón de confirmación para terminar.">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 progress -->
+<section class="band" aria-labelledby="progress-title">
+  <div class="wrap band-inner">
+    <p class="band-label" aria-hidden="true">Progreso</p>
+    <div>
+      <div class="feature flip">
+        <div class="feature-text">
+          <p class="kicker"><i class="dot d-yellow"></i>Mira tu progreso</p>
+          <h2 id="progress-title">Rachas, tasas de éxito y la historia&nbsp;completa.</h2>
+          <p class="lead">La semana de cada objetivo de un vistazo, con llamas de racha que cambian de color a medida que crecen y una tasa de éxito que premia los días que cumples sin haberlos planificado.</p>
+          <ul class="ticks">
+            <li><strong>Historial en calendario y gráficos</strong> para cada hábito, y el historial de cada rutina: cuántas veces la has hecho en total, su duración media y a qué hora sueles hacerla.</li>
+            <li><strong>Marca un día como omitido o fallado,</strong> y registra a posteriori lo que se te olvidó apuntar.</li>
+            <li><strong>Lo que cumples en días no planificados cuenta como bonificación,</strong> así que una buena semana puede superar el 100%.</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <div class="duo">
+            <figure class="shot">
+              <div class="phone">
+                <img src="../img/shots/29-timeline-streaks.webp" srcset="../img/shots/29-timeline-streaks-360.webp 360w, ../img/shots/29-timeline-streaks.webp 540w" sizes="(min-width: 900px) 240px, 46vw" width="540" height="1200" loading="lazy" alt="La Cronología del 17 al 23 de septiembre: seis objetivos diarios con días verdes, verde oscuro y rojos, llamas de racha y tasas de éxito semanales de entre el 57 y el 100%, y después los objetivos semanales de las últimas 8 semanas.">
+              </div>
+            </figure>
+            <figure class="shot">
+              <div class="phone">
+                <img src="../img/shots/30-daily-history.webp" srcset="../img/shots/30-daily-history-360.webp 360w, ../img/shots/30-daily-history.webp 540w" sizes="(min-width: 900px) 240px, 46vw" width="540" height="1200" loading="lazy" alt="El historial del objetivo diario de lectura: un calendario de septiembre coloreado según el resultado, una tasa de éxito del 97% en 30 días, los totales de este año y de los últimos 30 días, y un gráfico de barras de minutos por día.">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-extra">
+        <div class="demo tl-demo">
+          <p class="demo-title">Cronología <span>una semana de ejemplo</span></p>
+          <div class="tl-grid" role="img" aria-label="Semana de ejemplo en la Cronología. Lectura: cuatro días cumplidos, uno de ellos con meta extra, y dos días planificados por delante; racha de 12, 100%. Programar: un día omitido y el resto cumplidos; racha de 34, 100%. Pantalla, un objetivo de Máximo: un día fallado; racha de 1, 75%. Meditar: todos los días planificados cumplidos y, además, un día de bonificación que no estaba planificado; racha de 95, 125%.">
+            <span></span><span class="h">L</span><span class="h">M</span><span class="h">X</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span><span class="h wide">Racha</span><span class="h wide">Sem</span>
+
+            <span class="chip-tile c-teal"><svg class="ic" viewBox="0 0 24 24"><path d="M21 5.02C19.88 4.64 18.66 4.5 17.48 4.5C15.56 4.5 13.45 4.92 12 6C10.55 4.92 8.44 4.5 6.52 4.5C4.55 4.5 2.44 4.92 0.98 6V20.67C0.98 20.91 1.27 21.14 1.5 21.14C1.59 21.14 1.64 21.09 1.73 21.09C3.09 20.44 5.06 20.02 6.52 20.02C8.44 20.02 10.55 20.39 12 21.52C13.36 20.67 15.8 20.02 17.48 20.02C19.17 20.02 20.86 20.3 22.27 21.05C22.36 21.09 22.41 21.09 22.5 21.09C22.73 21.09 23.02 20.86 23.02 20.58V6C22.41 5.53 21.75 5.25 21 5.02ZM21 18.52C19.92 18.14 18.7 18 17.48 18C15.8 18 13.36 18.66 12 19.5V8.02C13.36 7.17 15.8 6.52 17.48 6.52C18.7 6.52 19.92 6.66 21 6.98V18.52Z"/></svg></span>
+            <i class="cell hit"></i><i class="cell st"></i><i class="cell hit"></i><i class="cell hit"></i><i class="cell plan"></i><i class="cell plan"></i><i class="cell"></i>
+            <span class="flame"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>12</b></span>
+            <span class="pct p100">100%</span>
+
+            <span class="chip-tile c-indigo"><svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-code"/></svg></span>
+            <i class="cell hit"></i><i class="cell skip"></i><i class="cell st"></i><i class="cell hit"></i><i class="cell hit"></i><i class="cell"></i><i class="cell plan"></i>
+            <span class="flame f30"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>34</b></span>
+            <span class="pct p100">100%</span>
+
+            <span class="chip-tile cap c-crimson"><svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-phone-android"/></svg></span>
+            <i class="cell hit"></i><i class="cell hit"></i><i class="cell miss"></i><i class="cell hit"></i><i class="cell plan"></i><i class="cell plan"></i><i class="cell plan"></i>
+            <span class="flame"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>1</b></span>
+            <span class="pct p75">75%</span>
+
+            <span class="chip-tile c-mint"><svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-self-improvement"/></svg></span>
+            <i class="cell hit"></i><i class="cell hit"></i><i class="cell bonus"></i><i class="cell hit"></i><i class="cell hit"></i><i class="cell"></i><i class="cell"></i>
+            <span class="flame f90"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>95</b></span>
+            <span class="pct p100">125%</span>
+          </div>
+          <ul class="legend" role="list">
+            <li><i class="cell hit"></i>Meta cumplida</li>
+            <li><i class="cell st"></i>Meta extra alcanzada</li>
+            <li><i class="cell bonus"></i>Meta cumplida en un día no planificado</li>
+            <li><i class="cell miss"></i>Fallado</li>
+            <li><i class="cell skip"></i>Omitido</li>
+            <li><i class="cell plan"></i>Planificado</li>
+          </ul>
+        </div>
+
+        <div class="demo flame-demo">
+          <p class="demo-title">Llamas de racha</p>
+          <ul class="flames" role="list">
+            <li><span class="flame" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>1</b></span>1 día</li>
+            <li><span class="flame f30" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>30</b></span>30 días</li>
+            <li><span class="flame f90" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>90</b></span>90 días</li>
+            <li><span class="flame f200" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>200</b></span>200 días</li>
+            <li><span class="flame f365" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>365</b></span>365 días</li>
+          </ul>
+          <p>La llama cambia de color a medida que crece la racha. Los días planificados que cumples la mantienen viva, y también los que cumples sin haberlos planificado. Un día omitido nunca la rompe; un día fallado o un límite sobrepasado la ponen a cero.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- mid-page call to action -->
+<section class="band mid-cta" aria-labelledby="mid-cta-title">
+  <div class="wrap mid-cta-inner">
+    <span class="flame" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>1</b></span>
+    <div class="mid-cta-copy">
+      <h2 id="mid-cta-title">Empieza hoy con un hábito.</h2>
+      <!-- Once zoevo is live there: "y en el App Store" instead of "y pronto en el App Store". -->
+      <p><span class="nw">Gratis en Google Play</span> <span class="nw">y pronto en el App Store</span> &middot; <span class="nw">Sin anuncios</span> &middot; <span class="nw">No hace falta cuenta</span></p>
+    </div>
+    <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"><span class="tri" aria-hidden="true"></span>Disponible en Google&nbsp;Play</a>
+    <!-- App Store badge: once zoevo is live there, add Apple's official black
+         "Download on the App Store" badge before the Google Play
+         button, linked to https://apps.apple.com/app/id6835465962. Not a
+         text pill: use the Spanish badge from Apple's marketing resources,
+         saved in img/. -->
+  </div>
+</section>
+
+<!-- 06 plan -->
+<section class="band" aria-labelledby="plan-title">
+  <div class="wrap band-inner">
+    <p class="band-label" aria-hidden="true">Planificar</p>
+    <div class="feature">
+      <div class="feature-text">
+        <p class="kicker"><i class="dot d-purple"></i>Planifica tu semana</p>
+        <h2 id="plan-title">Organiza la próxima semana antes de que&nbsp;empiece.</h2>
+        <p class="lead">Un viaje, un martes a tope, un puente: abre <span class="ui">Planificar la semana</span> y elige qué objetivos diarios y qué rutinas cuentan cada día.</p>
+        <ul class="ticks">
+          <li><strong>Aparece un botón «planificar»</strong> al final de cada semana. Mantenlo pulsado para descartarlo esa semana o desactivarlo.</li>
+          <li><strong>Marca los días especiales</strong> y luego planifica o quita del plan un día entero con un toque, o ajusta objetivos y rutinas uno a uno.</li>
+          <li><strong>Los cambios se guardan al instante.</strong> Añade un recordatorio de planificación opcional y empieza tu semana el día que quieras.</li>
+          <li><strong>¿Vas a estar fuera un día?</strong> Quítalo del plan en lugar de omitirlo. Si al final cumples el hábito, cuenta igualmente.</li>
+        </ul>
+      </div>
+      <div class="feature-media plan-media">
+        <figure class="shot plan-fig">
+          <div class="phone">
+            <img src="../img/shots/10-plan-week.webp" srcset="../img/shots/10-plan-week-360.webp 360w, ../img/shots/10-plan-week.webp 540w" sizes="(min-width: 900px) 260px, 60vw" width="540" height="1200" loading="lazy" alt="La pantalla «Planificar la semana»: etiquetas de días especiales en la parte superior, con un día resaltado en ámbar, la semana a planificar, del 1 al 7 de octubre, y una cuadrícula de objetivos diarios y rutinas con una celda para cada día.">
+          </div>
+        <p class="plan-now" aria-hidden="true"><span><svg class="ic" viewBox="0 0 24 24"><use href="../img/icons.svg#i-event-note"/></svg></span>planificar</p>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /#features -->
+
+<!-- ============================================================ everyday -->
+<section class="section" aria-labelledby="everyday-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><i class="dot d-blue"></i>Detalles del día a día</p>
+      <h2 id="everyday-title">Pequeños detalles para que el hábito se quede.</h2>
+    </div>
+    <div class="bento">
+      <article class="card wide">
+        <div class="copy">
+          <span class="card-ic c-orange"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-checklist"/></svg></span>
+          <h3>Un asistente de configuración que te escucha</h3>
+          <p>Elige entre doce intereses, indica cuánto tiempo tienes entre semana y el fin de semana, y decide qué franjas del día quieres estructurar. zoevo te propone objetivos diarios, objetivos semanales y rutinas que puedes editar antes de que se cree nada. O empieza con ejemplos, o desde cero.</p>
+        </div>
+        <div class="peek">
+          <div class="phone"><img src="../img/shots/13-setup-wizard.webp" srcset="../img/shots/13-setup-wizard-360.webp 360w, ../img/shots/13-setup-wizard.webp 540w" sizes="165px" width="540" height="1200" loading="lazy" alt="El asistente de configuración pregunta «¿Qué quieres registrar?», con doce tarjetas de intereses como Comida, Ejercicio, Sueño, Foco y Lectura, varias de ellas seleccionadas."></div>
+        </div>
+      </article>
+      <article class="card wide">
+        <div class="copy">
+          <span class="card-ic c-slate"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-grid-on"/></svg></span>
+          <h3>Simple o Avanzado</h3>
+          <p>Avanzado muestra cada marca, cada anillo y cada número. Simple reduce cada tarjeta a un icono y un nombre, y solo muestra lo que aún te queda por hacer hoy, con el resto a un toque.</p>
+        </div>
+        <div class="peek">
+          <div class="phone"><img src="../img/shots/20-simple-mode.webp" srcset="../img/shots/20-simple-mode-360.webp 360w, ../img/shots/20-simple-mode.webp 540w" sizes="165px" width="540" height="1200" loading="lazy" alt="El modo Simple: tarjetas sencillas con solo un icono y un nombre, que muestran los objetivos y las rutinas aún pendientes hoy."></div>
+        </div>
+      </article>
+      <article class="card wide">
+        <div class="copy">
+          <span class="card-ic c-gold"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-light-mode"/></svg></span>
+          <h3>Oscuro, claro o automático</h3>
+          <p>Quédate con el aspecto oscuro original de zoevo, cambia a uno claro o elige Sistema y zoevo cambiará a la vez que tu dispositivo. Tus tarjetas conservan sus colores en cualquier caso. Lo encontrarás en <span class="ui">Apariencia</span>, en Ajustes.</p>
+        </div>
+        <div class="peek">
+          <div class="phone"><img src="../img/shots/theme-split.webp" srcset="../img/shots/theme-split-360.webp 360w, ../img/shots/theme-split.webp 540w" sizes="165px" width="540" height="1200" loading="lazy" alt="La pantalla principal de zoevo dividida en diagonal: el aspecto oscuro a la izquierda y el claro a la derecha, con las mismas tarjetas de colores en ambos."></div>
+        </div>
+      </article>
+      <article class="card wide">
+        <div class="copy">
+          <span class="card-ic c-teal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-help-outline"/></svg></span>
+          <h3>Un recorrido guiado en cada pantalla</h3>
+          <p>Toca el signo de interrogación y zoevo te guía por la pantalla en la que estás: cómo registrar, qué significan las marcas de una tarjeta, qué indican los colores de la Cronología y dónde está cada ajuste.</p>
+        </div>
+        <div class="peek">
+          <div class="phone"><img src="../img/shots/51-tour.webp" srcset="../img/shots/51-tour-360.webp 360w, ../img/shots/51-tour.webp 540w" sizes="165px" width="540" height="1200" loading="lazy" alt="Un recorrido guiado por la pantalla principal: los objetivos diarios aparecen resaltados mientras un recuadro titulado «Objetivos diarios» los explica, con botones para volver, cerrar y avanzar."></div>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-ic c-lightBlue"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-widgets"/></svg></span>
+        <h3>Widgets y atajos</h3>
+        <p>El widget «Tarjetas» muestra tus próximos cuatro u ocho objetivos diarios, y el widget «Rutina», la rutina de hoy. Un toque suma uno, inicia o detiene un cronómetro, o empieza una sesión de concentración o una rutina, y zoevo se abre para confirmarlo. Un widget pequeño te deja una fuente siempre a mano. En el iPhone y el iPad también hay widgets para la pantalla de bloqueo, y Siri y Atajos pueden hacer lo mismo. Con iOS&nbsp;18 o posterior, también los controles de zoevo.</p>
+        <div class="widgets">
+          <img src="../img/shots/widget-water.webp" width="206" height="206" loading="lazy" alt="Widget de zoevo vinculado al contador de agua">
+          <img src="../img/shots/widget-coffee.webp" width="206" height="206" loading="lazy" alt="Widget de zoevo vinculado al contador de café">
+          <img src="../img/shots/widget-reading.webp" width="206" height="206" loading="lazy" alt="Widget de zoevo vinculado al cronómetro de lectura">
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-ic c-green"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-sync"/></svg></span>
+        <h3>Sincroniza o sigue como invitado</h3>
+        <p>zoevo funciona por completo sin conexión y sin cuenta. Inicia sesión con Apple o Google para hacer una copia de seguridad de tus datos y seguir donde lo dejaste en otro dispositivo, ya sea Android, iPhone o iPad. Con zoevo+ también puedes guardar tu propio archivo de copia de seguridad sin conexión.</p>
+        <p class="promise">Sin anuncios, sin rastreo.</p>
+      </article>
+      <article class="card">
+        <span class="card-ic c-purple"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-translate"/></svg></span>
+        <h3>Español, English, Deutsch &amp; Français</h3>
+        <p>zoevo usa el idioma de tu dispositivo, o puedes elegir otro en la app.</p>
+        <ul class="lang-pills" role="list"><li lang="es">Español</li><li lang="en">English</li><li lang="de">Deutsch</li><li lang="fr">Français</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= gallery -->
+<section class="band" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div>
+        <p class="kicker"><i class="dot d-green"></i>Pantallas</p>
+        <h2 id="gallery-title">Echa un vistazo.</h2>
+      </div>
+      <p class="hint" aria-hidden="true">Desliza para ver más</p>
+    </div>
+    <ul class="gallery" role="list" aria-label="Capturas de pantalla de la app">
+      <li><figure class="shot"><div class="phone"><img src="../img/shots/12-timeline-all.webp" srcset="../img/shots/12-timeline-all-360.webp 360w, ../img/shots/12-timeline-all.webp 540w" sizes="(min-width: 1000px) 200px, 64vw" width="540" height="1200" loading="lazy" alt="La Cronología del 24 al 30 de septiembre, con los objetivos diarios y sus llamas de racha, los objetivos semanales de las últimas 8 semanas y las rutinas de las últimas 8 semanas."></div><figcaption><b>Cronología</b>Objetivos diarios, semanales y rutinas.</figcaption></figure></li>
+      <li><figure class="shot"><div class="phone"><img src="../img/shots/50-light-daily-history.webp" srcset="../img/shots/50-light-daily-history-360.webp 360w, ../img/shots/50-light-daily-history.webp 540w" sizes="(min-width: 1000px) 200px, 64vw" width="540" height="1200" loading="lazy" alt="El historial del objetivo diario de lectura con la apariencia clara: un calendario de septiembre coloreado según el resultado, una racha de 27 días, una tasa de éxito del 97% y un gráfico de barras de minutos por día sobre fondo gris claro."></div><figcaption><b>Aspecto claro</b>El historial diario, en claro.</figcaption></figure></li>
+      <li><figure class="shot"><div class="phone"><img src="../img/shots/11-routine-history.webp" srcset="../img/shots/11-routine-history-360.webp 360w, ../img/shots/11-routine-history.webp 540w" sizes="(min-width: 1000px) 200px, 64vw" width="540" height="1200" loading="lazy" alt="El historial de la rutina de mañana: un mapa de calor de las veces que se ha hecho, los recuentos totales y del año, la duración media y la más larga, un gráfico de a qué hora la haces y una lista de las últimas veces."></div><figcaption><b>Historial de la rutina</b>Veces, duraciones y horarios.</figcaption></figure></li>
+      <li><figure class="shot"><div class="phone"><img src="../img/shots/09-goal-editor.webp" srcset="../img/shots/09-goal-editor-360.webp 360w, ../img/shots/09-goal-editor.webp 540w" sizes="(min-width: 1000px) 200px, 64vw" width="540" height="1200" loading="lazy" alt="La pantalla «Editar objetivo» para programación: Mínimo seleccionado, al menos 4 sesiones, una meta extra de 6 sesiones, los días planificados y una hora prevista a las 09:00."></div><figcaption><b>Editor de objetivos</b>Meta, meta extra, días y hora.</figcaption></figure></li>
+      <li><figure class="shot"><div class="phone"><img src="../img/shots/07-edit-mode.webp" srcset="../img/shots/07-edit-mode-360.webp 360w, ../img/shots/07-edit-mode.webp 540w" sizes="(min-width: 1000px) 200px, 64vw" width="540" height="1200" loading="lazy" alt="El modo Edición: secciones turquesa en las que cada objetivo muestra su meta, con una tarjeta naranja «Crear» al final de los objetivos semanales y de las rutinas."></div><figcaption><b>Modo Edición</b>Crea y ajusta objetivos y rutinas.</figcaption></figure></li>    </ul>
+  </div>
+</section>
+
+<!-- ============================================================== zoevo+ -->
+<section class="section" id="plus" aria-labelledby="plus-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><i class="dot d-orange"></i>zoevo+</p>
+      <h2 id="plus-title">Gratis para empezar. zoevo+ cuando quieras&nbsp;más.</h2>
+      <p class="lead">La versión gratuita incluye todas las formas de registrar, las rutinas, la Cronología, los widgets y la sincronización. zoevo+ elimina los límites.</p>
+    </div>
+    <div class="plus-grid">
+      <div class="compare">
+        <table>
+          <caption class="sr-only">Comparación entre la versión gratuita y zoevo+</caption>
+          <thead>
+            <tr><th scope="col"><span class="sr-only">Función</span></th><th scope="col">Gratis</th><th scope="col" class="pc">zoevo+</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Objetivos diarios activos</th><td>5</td><td class="pc">Hasta 99</td></tr>
+            <tr><th scope="row">Objetivos semanales activos</th><td>3</td><td class="pc">Hasta 99</td></tr>
+            <tr><th scope="row">Rutinas activas</th><td>1</td><td class="pc">Hasta 99</td></tr>
+            <tr><th scope="row">Contadores, cronómetros y temporizadores de concentración</th><td>Hasta 99 de cada tipo</td><td class="pc">Hasta 99 de cada tipo</td></tr>
+            <tr><th scope="row">Historial de objetivos</th><td>Esta semana + las 4&nbsp;anteriores</td><td class="pc">Todo tu historial</td></tr>
+            <tr><th scope="row">Iconos y colores</th><td>24 iconos, 10 colores</td><td class="pc">Los 224 iconos, 28 colores</td></tr>
+            <tr><th scope="row">Copia de seguridad en un archivo</th><td>Importar</td><td class="pc">Exportar e importar</td></tr>
+          </tbody>
+        </table>
+        <p class="compare-note">El historial de objetivos abarca la Cronología y el historial de cada objetivo diario. Una copia de seguridad es un solo archivo con todos tus datos; importarla es gratis.</p>
+      </div>
+      <div class="card trial">
+        <p class="big">14<span>días gratis</span></p>
+        <h3>Prueba zoevo+ antes de decidirte</h3>
+        <p>En la app, abre Ajustes con el icono de la persona, toca <span class="ui">Pásate a zoevo+</span> y luego <span class="ui">Empezar prueba gratuita de 14 días</span>. No hace falta iniciar sesión. Después, elige una suscripción mensual o anual a través de Google Play o del App Store, que te muestra el precio antes de pagar.</p>
+        <ul class="ticks">
+          <li><strong>Nunca se elimina nada.</strong> Si la prueba termina cuando superas los límites de la versión gratuita, los elementos sobrantes más recientes quedan bloqueados hasta que archives algo o te pases a zoevo+.</li>
+          <li><strong>Los elementos archivados no cuentan</strong> para los límites.</li>
+        </ul>
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"><span class="tri" aria-hidden="true"></span>Disponible en Google&nbsp;Play</a>
+        <!-- App Store badge: once zoevo is live there, delete the p below and
+             put, before the Google Play button, Apple's official black
+             "Download on the App Store" badge, linked to
+             https://apps.apple.com/app/id6835465962. Not a text pill: use the
+             Spanish badge from Apple's marketing resources, saved in img/.
+             home.css gives each .trial .btn margin-top:auto: check that the
+             badge and the Play button sit together at the bottom of the card. -->
+        <p>Próximamente en el App Store para iPhone y iPad</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= faq -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <p class="kicker"><i class="dot d-pink"></i>Preguntas frecuentes</p>
+      <h2 id="faq-title">Preguntas y respuestas.</h2>
+      <p class="lead">¿Quieres conocer zoevo a fondo? El manual recorre cada pantalla, con guías paso a paso y solución de problemas.</p>
+      <a class="btn btn-ghost" href="manual.html">Lee el manual</a>
+    </div>
+    <div class="faq-list">
+      <details class="qa">
+        <summary>¿Es gratis zoevo?</summary>
+        <div class="qa-body">
+          <p>Sí. zoevo se descarga y se usa gratis, con todas las formas de registrar, las rutinas, la Cronología, los widgets y la sincronización. La versión gratuita incluye hasta 5 objetivos diarios, 3 objetivos semanales y 1 rutina a la vez.</p>
+          <p><strong>zoevo+</strong> es una suscripción opcional que eleva esos límites a 99, desbloquea todo tu historial y todos los iconos y colores, y te permite exportar una copia de seguridad. Puedes probarla gratis durante 14 días.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Necesito una cuenta? ¿Funciona sin conexión?</summary>
+        <div class="qa-body">
+          <p>No hace falta cuenta. Como invitado, zoevo funciona por completo sin conexión y guarda tus datos en tu dispositivo. Inicia sesión con Apple o Google para hacer una copia de seguridad de tus datos y sincronizarlos entre tus dispositivos, en Android, iPhone y iPad; con la sesión iniciada también sigue funcionando sin conexión. En Android, «Iniciar sesión con Apple» requiere zoevo 1.1.0 o posterior.</p>
+          <p>En Android, para comprar zoevo+, canjear un código promocional y restaurar una compra hay que iniciar sesión. En el iPhone y el iPad puedes comprar y restaurar zoevo+ sin cuenta. La prueba gratuita no la necesita nunca.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Tiene zoevo anuncios o me rastrea?</summary>
+        <div class="qa-body">
+          <p>No. zoevo no tiene anuncios ni informes de fallos, y no mide cómo la usas. Como invitado, nada de lo que registras se nos envía; si inicias sesión, tus datos se sincronizan con tu propia cuenta a través de Google Firebase. Encontrarás los detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Hay un modo claro?</summary>
+        <div class="qa-body">
+          <p>Sí. En Ajustes, en Apariencia, elige Oscuro (la opción predeterminada), Claro o Sistema para seguir el ajuste de tu dispositivo. zoevo cambia al momento, y los colores de tus tarjetas son los mismos en ambos aspectos.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Está zoevo disponible para iPhone y iPad?</summary>
+        <div class="qa-body">
+          <!-- Once zoevo is live there, this answer reads:
+               <p>Sí. zoevo está en el <a href="https://apps.apple.com/app/id6835465962">App Store</a> para iPhone y iPad con iOS o iPadOS 17 o posterior, y en <a href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es">Google Play</a> para Android. Inicia sesión con la misma cuenta en ambos y tus datos se sincronizan entre ellos.</p> -->
+          <p>Pronto. zoevo para iPhone y iPad, con iOS o iPadOS 17 o posterior, llegará al App Store. En Android ya está disponible en <a href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es">Google Play</a>. Inicia sesión con la misma cuenta en ambos y tus datos se sincronizan entre ellos.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Puedo registrar hábitos que quiero reducir?</summary>
+        <div class="qa-body">
+          <p>Sí. Cada objetivo tiene una dirección. <strong>Mínimo</strong> es una meta que alcanzar, como leer al menos 30 minutos; llegar justo a ella ya cuenta.</p>
+          <p><strong>Máximo</strong> es un límite que no superar, como dos horas de pantalla o dos cafés como mucho. Quedarte justo en el límite sigue estando bien; uno más es sobrepasarlo: el día aparece al momento como fallado y la racha de un objetivo diario vuelve a empezar. Como aún podrías pasarte, un día con un Máximo solo se pone verde cuando ese día ha terminado.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Funcionan los recordatorios y los temporizadores con la app cerrada?</summary>
+        <div class="qa-body">
+          <p>Sí. Los recordatorios se planifican en tu dispositivo con hasta dos semanas de antelación, así que siguen llegando aunque no abras zoevo. Los recordatorios de objetivos diarios y de rutinas tienen botones para sumar uno o iniciar, recordártelo en 10 minutos u omitirlo hoy.</p>
+          <p>En Android, las sesiones de concentración y los cronómetros en marcha se quedan en el panel de notificaciones, con Pausar y Continuar. Permite las notificaciones, y también «Alarmas y recordatorios» para que una sesión de concentración termine justo a su hora. En Android 12 y posteriores, los recordatorios pueden llegar con hasta una hora de retraso, porque Android los entrega por lotes para ahorrar batería. Si no llegan nunca, excluye a zoevo de las restricciones de batería.</p>
+          <p>En el iPhone y el iPad, permite las notificaciones cuando iOS te lo pida. Si abres zoevo pocas veces, deja activada para ella la «Actualización en segundo plano», para que pueda programar tus próximos recordatorios. Las sesiones de concentración y los cronómetros en marcha aparecen como actividades en directo en la pantalla de bloqueo, y también en la Dynamic Island en los iPhone que la tienen, con Pausar y Continuar. Cuando termina una sesión de concentración, te avisa una notificación con el tono de zoevo.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿El temporizador de concentración gestiona los descansos?</summary>
+        <div class="qa-body">
+          <p>No de forma automática. Una sesión de concentración es un bloque de duración fija, 25 minutos si no la cambias, y cada sesión terminada cuenta como una. Tómate tu descanso y luego empieza la siguiente sesión.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Qué pasa cuando termina mi prueba?</summary>
+        <div class="qa-body">
+          <p>No se elimina nada. Si tienes más objetivos o rutinas de los que permite la versión gratuita, los más recientes que pasen del límite quedan bloqueados: siguen visibles, pero solo se pueden consultar. Archiva o elimina algo para desbloquear el siguiente, o pásate a zoevo+ para desbloquearlo todo.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Cómo cancelo zoevo+?</summary>
+        <div class="qa-body">
+          <p>Cancélalo en la tienda donde lo compraste. Una suscripción de Google Play: en Play Store, en «Pagos y suscripciones», o toca <span class="ui">Gestionar en Google Play</span> en la pantalla de zoevo+ en Android. Una suscripción del App Store: en los ajustes de tu cuenta de Apple en tu iPhone o iPad, o toca <span class="ui">Gestionar suscripción</span> en la pantalla de zoevo+ de esos dispositivos.</p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>¿Qué pasa con mis datos y mi privacidad?</summary>
+        <div class="qa-body">
+          <p>Nuestra <a href="privacidad.html">política de privacidad</a> explica qué guarda zoevo y por qué. En la app, la sección «Eliminación de datos» de Ajustes te permite borrar tu cronología, eliminar todos tus datos o eliminar tu cuenta. También puedes <a href="eliminacion-datos.html">solicitar la eliminación por correo electrónico</a>.</p>
+          <p>Este sitio web no usa cookies ni carga nada de terceros.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== final CTA -->
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <span class="flame" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>1</b></span>
+    <h2 id="cta-title">Toda racha empieza el día <em>uno.</em></h2>
+    <!-- Once zoevo is live there: "Descarga zoevo gratis en Google Play o en el App Store, sin anuncios …" -->
+    <p class="lead">Descarga zoevo gratis en Google Play, sin anuncios y sin necesidad de cuenta, y deja que el asistente de configuración te proponga tus primeros objetivos.</p>
+    <div class="btn-row">
+      <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"><span class="tri" aria-hidden="true"></span>Disponible en Google&nbsp;Play</a>
+      <!-- App Store badge: once zoevo is live there, add Apple's official black
+           "Download on the App Store" badge before the Google Play
+           button, linked to https://apps.apple.com/app/id6835465962. Not a
+           text pill: use the Spanish badge from Apple's marketing resources,
+           saved in img/. Then delete the "Próximamente" line under the buttons. -->
+    </div>
+    <!-- Once zoevo is live there: "Gratis · Compras en la app" (see the hero). -->
+    <p class="free">Gratis &middot; Android &middot; Compras en la app</p>
+    <p class="small muted">Próximamente en el App Store para iPhone y iPad</p>
+    <span class="dots" aria-hidden="true"><i class="d-blue"></i><i class="d-green"></i><i class="d-orange"></i><i class="d-pink"></i><i class="d-yellow"></i><i class="d-purple"></i></span>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <a class="brand" href="index.html"><img src="../logo.svg" width="30" height="30" alt=""><span class="wordmark">zoevo</span></a>
+    <nav aria-label="Pie de página">
+      <ul class="foot-links" role="list">
+        <li><a href="manual.html">Manual</a></li>
+        <li><a href="privacidad.html">Privacidad</a></li>
+        <li><a href="eliminacion-datos.html">Eliminación de datos</a></li>
+        <li><a href="mailto:hi@zoevo.io">hi@zoevo.io</a></li>
+      </ul>
+    </nav>
+    <p class="copy">© <a href="https://a51.io">A51</a></p>
+    <p class="fine">Google Play es una marca comercial de Google LLC. Apple, iPhone, iPad, iPadOS, Siri, Spotlight, Live Activities y Dynamic Island son marcas comerciales de Apple Inc. App Store, iCloud y iCloud Drive son marcas de servicio de Apple Inc.</p>
+  </div>
+</footer>
+
+<!-- Phones only, and only where CSS scroll-driven animations exist: a Play
+     pill that fades in once the hero has scrolled away (home.css).
+     App Store: once zoevo is live there, decide what this pill does. It is
+     fixed in the middle at the bottom (.m-install), so Apple's official black
+     "Download on the App Store" badge (as in the comments above, linked to
+     https://apps.apple.com/app/id6835465962) can't simply be added next to
+     it; it needs its own place in home.css. A badge there would also share the screen with the badges in the sections below the hero, and Apple allows one App Store badge per layout. Until then, iPhone visitors whose
+     browser supports it see this Play pill. -->
+<a class="btn btn-play m-install" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=es"><span class="tri" aria-hidden="true"></span>Disponible en Google&nbsp;Play</a>
+
+</body>
+</html>

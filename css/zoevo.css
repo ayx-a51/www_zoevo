@@ -192,7 +192,26 @@ p{text-wrap:pretty}
   .nav{order:3;width:100%;margin-left:-.7em;justify-content:space-between;gap:0;padding-bottom:4px}
   .nav a{font-size:.875rem;padding-inline:.7em}
 }
+/* narrower pills before smaller type: the row is space-between, so this
+   only matters where the labels would not fit (Spanish at 360px) */
+@media (max-width:389px){.nav a{padding-inline:.55em}}
 @media (max-width:359px){.nav a{padding-inline:.45em;font-size:.8125rem}}
+/* Language switcher (EN / DE / FR / ES), as on vivevo.net: each language's
+   own page, named in its own language. From 960px it sits in the bar between
+   the nav and the store pill. Below that there is no room for it beside four
+   translated nav labels, so it becomes a slim row of its own at the top of
+   the header, aligned right; between 761 and 959px that row is part of the
+   sticky header, hence the larger scroll padding there. */
+.langs{display:flex;align-items:center;gap:2px}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;min-width:2.7em;padding-inline:.5em;border-radius:var(--r-pill);text-decoration:none;color:var(--text-2);font-weight:700;font-size:.8125rem;letter-spacing:.06em}
+.langs a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.langs a[aria-current="page"]{color:#fff;background:var(--control)}
+@media (max-width:959px){
+  .site-header .bar{flex-wrap:wrap;row-gap:0}
+  .langs{order:-1;flex-basis:100%;justify-content:flex-end;margin-right:-.5em;padding-top:4px}
+  .langs a{min-height:30px}
+}
+@media (min-width:761px) and (max-width:959px){html{scroll-padding-top:98px}}
 
 /* -------------------------------------------------------------- buttons -- */
 .btn{

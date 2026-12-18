@@ -36,11 +36,15 @@
   }
 
   /* On mobile the contents box is far down a very long page, so "back to
-     top" links go back to the contents instead (and open it). */
+     top" links go back to the contents instead (and open it). The page
+     gives both labels in its own language on the contents box
+     (data-back-top, data-back-toc); English if it doesn't. */
   var backLinks = Array.prototype.slice.call(d.querySelectorAll('.part-end a'));
   if (toTop) backLinks.push(toTop);
+  var labelTop = box.getAttribute('data-back-top') || 'Back to top';
+  var labelToc = box.getAttribute('data-back-toc') || 'Back to contents';
   function syncBackLinks() {
-    var label = wide.matches ? 'Back to top' : 'Back to contents';
+    var label = wide.matches ? labelTop : labelToc;
     backLinks.forEach(function (a) {
       a.setAttribute('href', wide.matches ? '#top' : '#toc-box');
       var textHolder = a.querySelector('.sr-only');
