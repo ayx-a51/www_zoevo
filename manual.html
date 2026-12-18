@@ -1029,7 +1029,7 @@
         <h4>Controls on iPhone and iPad</h4>
         <p>On iOS 18 and later, zoevo has two controls, <b class="ui">Source</b> and <b class="ui">Routine</b>. Add one to Control Center, to the Lock Screen in place of one of its two buttons, or to the Action button, and choose its source or routine as you add it. A tap opens zoevo and does what a widget tap does.</p>
         <h4>Siri and Shortcuts on iPhone and iPad</h4>
-        <p>The same actions are shortcuts: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b>, <b class="ui">Start or stop a timer</b> and <b class="ui">Start a routine</b>, each for a source or routine you name. Use them with Siri, in Spotlight, in the Shortcuts app or on the Action button. Each opens zoevo and does what a widget tap does.</p>
+        <p>The same actions are shortcuts: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b>, <b class="ui">Start or stop a timer</b> and <b class="ui">Start a routine</b>, each for a source or routine you name. Use them with Siri, in Spotlight, in the Shortcuts app or on the Action button. Each opens zoevo and does what a widget tap does. One exception: <b class="ui">Add one to a tally</b> adds 1 at once, even for a tally whose daily goal opens an app.</p>
       </div>
       <div class="media">
         <div class="wpanel">
@@ -1232,7 +1232,7 @@
           <li>Set the target after <b class="ui">at least:</b> or <b class="ui">at most:</b>: a number of taps or sessions, or hours and minutes for a stopwatch.</li>
           <li>Optional: <b class="ui">+ add stretch goal</b> (Minimum only; it must be above the target).</li>
           <li>Under <b class="ui">SCHEDULE</b>, tap the <b class="ui">Planned days</b> pills. Optionally set <b class="ui">Planned time:</b> and turn on <b class="ui">Reminder:</b>.</li>
-          <li>Optional, for a goal on a focus source: after the reminder, <b class="ui">Open app:</b> chooses an app that opens when the goal’s focus session starts (see <a href="#howto-focus">Run a focus session</a>).</li>
+          <li>Optional, for a goal on a tally, stopwatch or focus source: after the reminder, <b class="ui">Open app:</b> chooses an app that opens when you tap the tally, start the stopwatch or start the goal’s focus session (see <a href="#howto-focus-app">Open an app from a daily goal</a>).</li>
           <li>Optional: change the source’s color, icon or session length further down (on Android, also a focus source’s <b class="ui">Do Not Disturb</b>), or tap the star to pin the goal.</li>
           <li>Tap the green check. You’re back on the main screen.</li>
         </ol>
@@ -1280,8 +1280,8 @@
       <div class="tx">
         <p>In run mode, tiles are buttons. What a tap does depends on the source.</p>
         <div class="cards">
-          <div><h4>Tally</h4><p>Tap the tile to add 1. To fix a miscount, long-press and use <b class="ui">−</b> or <b class="ui">+</b>.</p></div>
-          <div><h4>Stopwatch</h4><p>Tap to start (the border starts breathing) and tap again to stop. To correct the time, long-press and use the chips <b class="ui">+10'</b>, <b class="ui">+1'</b>, <b class="ui">−1'</b>, <b class="ui">−10'</b>.</p></div>
+          <div><h4>Tally</h4><p>Tap the tile to add 1. To fix a miscount, long-press and use <b class="ui">−</b> or <b class="ui">+</b>. A daily goal can open an app with the tap: see <a href="#howto-focus-app">Open an app from a daily goal</a>.</p></div>
+          <div><h4>Stopwatch</h4><p>Tap to start (the border starts breathing) and tap again to stop. To correct the time, long-press and use the chips <b class="ui">+10'</b>, <b class="ui">+1'</b>, <b class="ui">−1'</b>, <b class="ui">−10'</b>. A daily goal can open an app when the stopwatch starts: see <a href="#howto-focus-app">Open an app from a daily goal</a>.</p></div>
           <div><h4>Focus</h4><p>Tap to open the timer and start a session (see <a href="#howto-focus">Run a focus session</a>). To log a session without the timer, long-press and tap <b class="ui">+</b>.</p></div>
           <div><h4>Weekly counting a daily</h4><p>Log the daily; the weekly follows by itself.</p></div>
         </div>
@@ -1315,15 +1315,19 @@
         </ol>
         <div class="note info"><p class="lbl">Tip</p><p>Leaving the app doesn’t stop a session. On Android it keeps counting in the notification, where Pause and Continue work with zoevo closed, and it’s credited even if Android closes the app. On iPhone and iPad, the countdown shows on the Lock Screen, and in the Dynamic Island on an iPhone that has one, while Live Activities are on for zoevo. You can pause and continue it there with zoevo closed, and a notification tells you when the time is up. If zoevo was closed when the session ended, it’s logged the next time you open the app.</p></div>
         <div class="note"><p class="lbl">Heads-up</p><p><b class="ui">Complete now</b> is only on the timer screen, not in the notification or on the Lock Screen. Inside a routine, a Focus step opens this same screen, so you can use it there too.</p></div>
-        <h4 id="howto-focus-app">Open an app with the session</h4>
-        <p>From version 1.4.0, a daily goal on a focus source can open an app as its session starts: your language course, your reading app, your editor.</p>
+        <h4 id="howto-focus-app">Open an app from a daily goal</h4>
+        <p>From version 1.4.0, a daily goal on a focus source can open an app as its session starts: your language course, your reading app, your editor. From version 1.4.1, a daily goal on a tally or a stopwatch can open one too: your chess app, your quiz app.</p>
         <ul>
           <li>Edit the daily goal and tap the button after <b class="ui">Open app:</b>. On Android you choose from the apps on your phone.</li>
           <li>On iPhone and iPad you choose from zoevo’s list of well-known apps, by section or with <b class="ui">Search</b>. iOS doesn’t tell zoevo which apps you have, so the arrow at the end of a row (<b class="ui">Try it</b>) opens the app right away to show whether it works; a tap on the row chooses it.</li>
-          <li>For an app that isn’t on the list, tap <b class="ui">Shortcut…</b> and enter the name of a shortcut you made in the Shortcuts app with the action <q>Open App</q>. Or tap <b class="ui">Other link…</b> and enter a link that opens the app: copy one in that app (Share, then Copy Link) and tap <b class="ui">Paste</b>, which puts it in the field. The session then opens the app at that page. Both have <b class="ui">Try it</b> too.</li>
-          <li>Start the session from the goal’s tile, in zoevo or on a widget. The app opens by itself, and the session keeps running in zoevo.</li>
-          <li>Back in zoevo, the timer screen has an <b class="ui">Open …</b> button with the app’s name to go there again.</li>
-          <li>In a routine nothing opens by itself: the focus step shows the button.</li>
+          <li>For an app that isn’t on the list, tap <b class="ui">Shortcut…</b> and enter the name of a shortcut you made in the Shortcuts app with the action <q>Open App</q>. Or tap <b class="ui">Other link…</b> and enter a link that opens the app: copy one in that app (Share, then Copy Link) and tap <b class="ui">Paste</b>, which puts it in the field. The goal then opens the app at that page. Both have <b class="ui">Try it</b> too.</li>
+          <li><strong>Focus:</strong> start the session from the goal’s tile, in zoevo or on a widget. The app opens by itself, and the session keeps running in zoevo. Back in zoevo, the timer screen has an <b class="ui">Open …</b> button with the app’s name to go there again.</li>
+          <li><strong>Tally:</strong> a tap on the goal’s tile, in zoevo or on a widget, opens the app instead of adding 1. Back in zoevo, you’re asked whether you did it: <b class="ui">Yes</b> adds 1 for the day of the tap, <b class="ui">Not yet</b> adds nothing. Every tap works this way. If your phone closed zoevo in the meantime, the question comes the next time you open zoevo.</li>
+          <li>On a Maximum goal the tap adds 1 at once and opens the app, without asking. A reminder’s <b class="ui">+1</b> and the shortcut <b class="ui">Add one to a tally</b> add 1 at once and open nothing.</li>
+          <li><strong>Stopwatch:</strong> starting it from the goal’s tile, in zoevo or on a widget, or with a reminder’s <b class="ui">Start</b>, opens the app. Stopping it opens nothing.</li>
+          <li>If the app can’t be opened, zoevo says so. A tally then asks at once; a stopwatch keeps running.</li>
+          <li>In a routine nothing opens by itself: a Focus, Tally or Timer step shows the <b class="ui">Open …</b> button. A Tally step’s <b class="ui">+ 1</b> adds 1 at once.</li>
+          <li>A weekly goal’s tile, a widget or control set to the source itself, and a reminder’s <b class="ui">Start</b> open the app that the source’s daily goals name, as long as they name only one between them.</li>
           <li>Android and iPhone each keep their own app for a goal, so a goal you use on both needs the app chosen on each.</li>
         </ul>
         <h4 id="howto-focus-dnd">Do Not Disturb during a session (Android)</h4>
@@ -1549,7 +1553,7 @@
 
   <section class="topic tx" id="howto-shortcuts" aria-labelledby="howto-shortcuts-t">
     <h3 id="howto-shortcuts-t">Use Siri and Shortcuts on iPhone and iPad<a class="hash" href="#howto-shortcuts" aria-hidden="true" tabindex="-1">#</a></h3>
-    <p>zoevo has four shortcuts, each for one of your sources or routines: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b>, <b class="ui">Start or stop a timer</b> and <b class="ui">Start a routine</b>. Each opens zoevo and does what a widget tap does.</p>
+    <p>zoevo has four shortcuts, each for one of your sources or routines: <b class="ui">Start a focus session</b>, <b class="ui">Add one to a tally</b>, <b class="ui">Start or stop a timer</b> and <b class="ui">Start a routine</b>. Each opens zoevo and does what a widget tap does. One exception: <b class="ui">Add one to a tally</b> adds 1 at once, even for a tally whose daily goal opens an app.</p>
     <ul>
       <li><strong>Siri:</strong> say “Start a focus session in zoevo” (Siri asks which one), “Add one to a tally in zoevo”, “Start or stop a timer in zoevo” or “Start a routine in zoevo”, or name the source or routine: “Start coding in zoevo”, “Count water in zoevo”, “Start my morning routine in zoevo”.</li>
       <li><strong>Spotlight and the Shortcuts app:</strong> search for zoevo, and its shortcuts show as <b class="ui">Start focus</b>, <b class="ui">Add one</b>, <b class="ui">Timer</b> and <b class="ui">Start routine</b>.</li>

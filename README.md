@@ -60,9 +60,9 @@ numbers and app labels, and on the legal pages the same "last updated"
 date, written each language's way (`18 December 2026`, `18. Dezember 2026`,
 `18 décembre 2026`, `18 de diciembre de 2026`). Then set the four pages'
 `<lastmod>` in `sitemap.xml` to the day of the change. The translations of
-`manual.html` and `privacy.html` are of the zoevo 1.4.0 text
-(`claude/zoevo-1-4-0-pages` at b9234ff); the home page and the deletion
-page are of the text on `main` as of 18 December 2026.
+`manual.html` and `privacy.html` are of the zoevo 1.4.1 text (19 December
+2026, with the manual's Paste fix); the home page and the deletion page
+are of the text on `main` as of 18 December 2026.
 
 Every page uses a strict Content-Security-Policy: no inline scripts or styles,
 no third-party requests, no cookies.

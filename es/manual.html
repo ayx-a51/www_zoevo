@@ -1029,7 +1029,7 @@
         <h4>Controles en el iPhone y el iPad</h4>
         <p>En iOS 18 y posteriores, zoevo tiene dos controles, <b class="ui">Fuente</b> y <b class="ui">Rutina</b>. Añade uno al centro de control, a la pantalla de bloqueo en lugar de uno de sus dos botones o al botón de acción, y elige su fuente o su rutina al añadirlo. Un toque abre zoevo y hace lo mismo que un toque en un widget.</p>
         <h4>Siri y Atajos en el iPhone y el iPad</h4>
-        <p>Las mismas acciones existen como atajos: <b class="ui">Iniciar una sesión de concentración</b>, <b class="ui">Sumar 1 a un contador</b>, <b class="ui">Iniciar o detener un cronómetro</b> e <b class="ui">Iniciar una rutina</b>, cada una para la fuente o la rutina que indiques. Úsalas con Siri, en Spotlight, en la app Atajos o con el botón de acción. Cada una abre zoevo y hace lo mismo que un toque en un widget.</p>
+        <p>Las mismas acciones existen como atajos: <b class="ui">Iniciar una sesión de concentración</b>, <b class="ui">Sumar 1 a un contador</b>, <b class="ui">Iniciar o detener un cronómetro</b> e <b class="ui">Iniciar una rutina</b>, cada una para la fuente o la rutina que indiques. Úsalas con Siri, en Spotlight, en la app Atajos o con el botón de acción. Cada una abre zoevo y hace lo mismo que un toque en un widget. Una excepción: <b class="ui">Sumar 1 a un contador</b> suma 1 al momento, aunque el objetivo diario del contador abra una app.</p>
       </div>
       <div class="media">
         <div class="wpanel">
@@ -1232,7 +1232,7 @@
           <li>Fija la meta después de <b class="ui">al menos:</b> o <b class="ui">como máximo:</b>: un número de toques o de sesiones, u horas y minutos en un cronómetro.</li>
           <li>Opcional: <b class="ui">+ añadir meta extra</b> (solo en Mínimo; tiene que ser mayor que la meta).</li>
           <li>En <b class="ui">PLANIFICACIÓN</b>, toca los días en <b class="ui">Días planificados</b>. Si quieres, fija la <b class="ui">Hora prevista:</b> y activa <b class="ui">Recordatorio:</b>.</li>
-          <li>Opcional, para un objetivo sobre una fuente de Concentración: después del recordatorio, <b class="ui">Abrir app:</b> elige una app que se abre cuando empieza la sesión de concentración del objetivo (consulta <a href="#howto-focus">Hacer una sesión de concentración</a>).</li>
+          <li>Opcional, para un objetivo sobre un contador, un cronómetro o una fuente de Concentración: después del recordatorio, <b class="ui">Abrir app:</b> elige una app que se abre cuando tocas el contador, pones en marcha el cronómetro o empieza la sesión de concentración del objetivo (consulta <a href="#howto-focus-app">Abrir una app desde un objetivo diario</a>).</li>
           <li>Opcional: más abajo, cambia el color, el icono o la duración de la sesión de la fuente (en Android, también el ajuste <b class="ui">No molestar</b> de una fuente de Concentración), o toca la estrella para fijar el objetivo.</li>
           <li>Toca la marca verde. Vuelves a la pantalla principal.</li>
         </ol>
@@ -1280,8 +1280,8 @@
       <div class="tx">
         <p>En modo Seguimiento, las tarjetas son botones. Lo que hace un toque depende de la fuente.</p>
         <div class="cards">
-          <div><h4>Contador</h4><p>Toca la tarjeta para sumar 1. Si te has equivocado al contar, mantenla pulsada y usa <b class="ui">−</b> o <b class="ui">+</b>.</p></div>
-          <div><h4>Cronómetro</h4><p>Tócala para ponerlo en marcha (el borde empieza a «respirar») y vuelve a tocarla para detenerlo. Para corregir el tiempo, mantenla pulsada y usa los botones de tiempo <b class="ui">+10'</b>, <b class="ui">+1'</b>, <b class="ui">−1'</b>, <b class="ui">−10'</b>.</p></div>
+          <div><h4>Contador</h4><p>Toca la tarjeta para sumar 1. Si te has equivocado al contar, mantenla pulsada y usa <b class="ui">−</b> o <b class="ui">+</b>. Un objetivo diario puede abrir una app con el toque: consulta <a href="#howto-focus-app">Abrir una app desde un objetivo diario</a>.</p></div>
+          <div><h4>Cronómetro</h4><p>Tócala para ponerlo en marcha (el borde empieza a «respirar») y vuelve a tocarla para detenerlo. Para corregir el tiempo, mantenla pulsada y usa los botones de tiempo <b class="ui">+10'</b>, <b class="ui">+1'</b>, <b class="ui">−1'</b>, <b class="ui">−10'</b>. Un objetivo diario puede abrir una app al poner en marcha el cronómetro: consulta <a href="#howto-focus-app">Abrir una app desde un objetivo diario</a>.</p></div>
           <div><h4>Concentración</h4><p>Tócala para abrir el temporizador e iniciar una sesión (consulta <a href="#howto-focus">Hacer una sesión de concentración</a>). Para registrar una sesión sin el temporizador, mantenla pulsada y toca <b class="ui">+</b>.</p></div>
           <div><h4>Un objetivo semanal que cuenta un diario</h4><p>Registra el objetivo diario; el semanal se actualiza solo.</p></div>
         </div>
@@ -1315,15 +1315,19 @@
         </ol>
         <div class="note info"><p class="lbl">Consejo</p><p>Salir de la app no detiene la sesión. En Android sigue contando en la notificación, donde Pausar y Continuar funcionan con zoevo cerrado, y se contabiliza aunque Android cierre la app. En el iPhone y el iPad, la cuenta atrás aparece en la pantalla de bloqueo, y en la Dynamic Island en los iPhone que la tienen, siempre que las actividades en directo estén activadas para zoevo. Desde ahí puedes pausarla y continuarla con zoevo cerrado, y una notificación te avisa cuando se acaba el tiempo. Si zoevo estaba cerrado cuando terminó la sesión, se registra la próxima vez que abras la app.</p></div>
         <div class="note"><p class="lbl">Atención</p><p><b class="ui">Completar ahora</b> solo está en la pantalla del temporizador, no en la notificación ni en la pantalla de bloqueo. Dentro de una rutina, un paso de Concentración abre esta misma pantalla, así que allí también puedes usarlo.</p></div>
-        <h4 id="howto-focus-app">Abrir una app con la sesión</h4>
-        <p>Desde la versión 1.4.0, un objetivo diario de una fuente de Concentración puede abrir una app al empezar la sesión: tu curso de idiomas, tu app de lectura, tu editor.</p>
+        <h4 id="howto-focus-app">Abrir una app desde un objetivo diario</h4>
+        <p>Desde la versión 1.4.0, un objetivo diario de una fuente de Concentración puede abrir una app al empezar la sesión: tu curso de idiomas, tu app de lectura, tu editor. Desde la versión 1.4.1, también puede hacerlo un objetivo diario de un contador o un cronómetro: tu app de ajedrez, tu app de preguntas.</p>
         <ul>
           <li>Edita el objetivo diario y toca el botón que hay después de <b class="ui">Abrir app:</b>. En Android eliges entre las apps de tu teléfono.</li>
           <li>En el iPhone y el iPad eliges en la lista de apps conocidas de zoevo, por secciones o con <b class="ui">Buscar</b>. iOS no le dice a zoevo qué apps tienes, así que la flecha al final de cada fila (<b class="ui">Probar</b>) abre la app al momento para que veas si funciona; un toque en la fila la elige.</li>
-          <li>Para una app que no está en la lista, toca <b class="ui">Atajo…</b> y escribe el nombre de un atajo que hayas creado en la app Atajos con la acción <q>Abrir app</q>. O toca <b class="ui">Otro enlace…</b> y escribe un enlace que abra la app: cópialo en esa app (Compartir y luego Copiar enlace) y toca <b class="ui">Pegar</b>; así la app se abre en esa página. Las dos opciones tienen también <b class="ui">Probar</b>.</li>
-          <li>Inicia la sesión desde la tarjeta del objetivo, en zoevo o en un widget. La app se abre sola y la sesión sigue en marcha en zoevo.</li>
-          <li>De vuelta en zoevo, la pantalla del temporizador tiene un botón <b class="ui">Abrir …</b> con el nombre de la app para volver a ella.</li>
-          <li>En una rutina no se abre nada solo: el paso de Concentración muestra el botón.</li>
+          <li>Para una app que no está en la lista, toca <b class="ui">Atajo…</b> y escribe el nombre de un atajo que hayas creado en la app Atajos con la acción <q>Abrir app</q>. O toca <b class="ui">Otro enlace…</b> y escribe un enlace que abra la app: cópialo en esa app (Compartir y luego Copiar enlace) y toca <b class="ui">Pegar</b>, que lo pone en el campo. Después, el objetivo abre la app en esa página. Las dos opciones tienen también <b class="ui">Probar</b>.</li>
+          <li><strong>Concentración:</strong> inicia la sesión desde la tarjeta del objetivo, en zoevo o en un widget. La app se abre sola y la sesión sigue en marcha en zoevo. De vuelta en zoevo, la pantalla del temporizador tiene un botón <b class="ui">Abrir …</b> con el nombre de la app para volver a ella.</li>
+          <li><strong>Contador:</strong> un toque en la tarjeta del objetivo, en zoevo o en un widget, abre la app en lugar de sumar 1. Al volver a zoevo, te pregunta si lo has hecho: <b class="ui">Sí</b> suma 1 para el día del toque y <b class="ui">Todavía no</b> no suma nada. Funciona así en cada toque. Si el teléfono ha cerrado zoevo entretanto, la pregunta aparece la próxima vez que abras zoevo.</li>
+          <li>En un objetivo de Máximo, el toque suma 1 al momento y abre la app, sin preguntar. El <b class="ui">+1</b> de un recordatorio y el atajo <b class="ui">Sumar 1 a un contador</b> suman 1 al momento y no abren nada.</li>
+          <li><strong>Cronómetro:</strong> ponerlo en marcha desde la tarjeta del objetivo, en zoevo o en un widget, o con <b class="ui">Iniciar</b> en un recordatorio, abre la app. Al detenerlo no se abre nada.</li>
+          <li>Si la app no se puede abrir, zoevo te lo dice. Un contador pregunta entonces al momento; un cronómetro sigue en marcha.</li>
+          <li>En una rutina no se abre nada solo: un paso de Concentración, Contador o Cronómetro muestra el botón <b class="ui">Abrir …</b>. El <b class="ui">+ 1</b> de un paso de Contador suma 1 al momento.</li>
+          <li>La tarjeta de un objetivo semanal, un widget o un control de la propia fuente e <b class="ui">Iniciar</b> en un recordatorio abren la app que indican los objetivos diarios de esa fuente, siempre que entre todos indiquen solo una.</li>
           <li>Android y el iPhone guardan cada uno su propia app para un objetivo, así que, si usas un objetivo en los dos, tienes que elegir la app en cada uno.</li>
         </ul>
         <h4 id="howto-focus-dnd">«No molestar» durante una sesión (Android)</h4>
@@ -1549,7 +1553,7 @@
 
   <section class="topic tx" id="howto-shortcuts" aria-labelledby="howto-shortcuts-t">
     <h3 id="howto-shortcuts-t">Usar Siri y Atajos en el iPhone y el iPad<a class="hash" href="#howto-shortcuts" aria-hidden="true" tabindex="-1">#</a></h3>
-    <p>zoevo tiene cuatro atajos, cada uno para una de tus fuentes o rutinas: <b class="ui">Iniciar una sesión de concentración</b>, <b class="ui">Sumar 1 a un contador</b>, <b class="ui">Iniciar o detener un cronómetro</b> e <b class="ui">Iniciar una rutina</b>. Cada uno abre zoevo y hace lo mismo que un toque en un widget.</p>
+    <p>zoevo tiene cuatro atajos, cada uno para una de tus fuentes o rutinas: <b class="ui">Iniciar una sesión de concentración</b>, <b class="ui">Sumar 1 a un contador</b>, <b class="ui">Iniciar o detener un cronómetro</b> e <b class="ui">Iniciar una rutina</b>. Cada uno abre zoevo y hace lo mismo que un toque en un widget. Una excepción: <b class="ui">Sumar 1 a un contador</b> suma 1 al momento, aunque el objetivo diario del contador abra una app.</p>
     <ul>
       <li><strong>Siri:</strong> di «Inicia una sesión de concentración en zoevo» (Siri te pregunta cuál), «Suma 1 a un contador en zoevo», «Inicia o detén un cronómetro en zoevo» o «Inicia una rutina en zoevo», o nombra la fuente o la rutina: «Inicia programar en zoevo», «Cuenta agua en zoevo», «Inicia mi rutina Mañana en zoevo».</li>
       <li><strong>Spotlight y la app Atajos:</strong> busca zoevo y sus atajos aparecen como <b class="ui">Concentración</b>, <b class="ui">+1</b>, <b class="ui">Cronómetro</b> e <b class="ui">Rutina</b>.</li>

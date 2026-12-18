@@ -1029,7 +1029,7 @@
         <h4>Steuerelemente auf iPhone und iPad</h4>
         <p>Ab iOS 18 hat zoevo zwei Steuerelemente, <b class="ui">Quelle</b> und <b class="ui">Routine</b>. Füge eines dem Kontrollzentrum hinzu, lege es auf dem Sperrbildschirm an die Stelle einer der beiden Tasten dort oder auf die Aktionstaste, und wähle beim Hinzufügen seine Quelle oder Routine. Ein Tippen öffnet zoevo und bewirkt dasselbe wie ein Tippen auf ein Widget.</p>
         <h4>Siri und Kurzbefehle auf iPhone und iPad</h4>
-        <p>Dieselben Aktionen gibt es als Kurzbefehle: <b class="ui">Fokus-Session starten</b>, <b class="ui">Tally um 1 erhöhen</b>, <b class="ui">Timer starten oder stoppen</b> und <b class="ui">Routine starten</b>, jeweils für eine Quelle oder Routine, die du nennst. Nutze sie mit Siri, in Spotlight, in der App „Kurzbefehle“ oder auf der Aktionstaste. Jeder öffnet zoevo und bewirkt dasselbe wie ein Tippen auf ein Widget.</p>
+        <p>Dieselben Aktionen gibt es als Kurzbefehle: <b class="ui">Fokus-Session starten</b>, <b class="ui">Tally um 1 erhöhen</b>, <b class="ui">Timer starten oder stoppen</b> und <b class="ui">Routine starten</b>, jeweils für eine Quelle oder Routine, die du nennst. Nutze sie mit Siri, in Spotlight, in der App „Kurzbefehle“ oder auf der Aktionstaste. Jeder öffnet zoevo und bewirkt dasselbe wie ein Tippen auf ein Widget. Eine Ausnahme: <b class="ui">Tally um 1 erhöhen</b> zählt sofort 1 dazu, auch bei einem Zähler, dessen Tagesziel eine App öffnet.</p>
       </div>
       <div class="media">
         <div class="wpanel">
@@ -1232,7 +1232,7 @@
           <li>Gib nach <b class="ui">mindestens:</b> oder <b class="ui">höchstens:</b> den Zielwert ein: eine Anzahl (wie oft du tippst oder wie viele Sessions), bei einer Stoppuhr Stunden und Minuten.</li>
           <li>Optional: <b class="ui">+ Stretch-Ziel hinzufügen</b> (nur bei Minimum; es muss über dem Zielwert liegen).</li>
           <li>Tippe unter <b class="ui">ZEITPLAN</b> bei <b class="ui">Geplante Tage</b> auf die gewünschten Tage. Stelle optional <b class="ui">Geplante Zeit:</b> ein und schalte <b class="ui">Erinnerung:</b> ein.</li>
-          <li>Optional, bei einem Ziel auf einer Fokus-Quelle: Nach der Erinnerung wählst du unter <b class="ui">App öffnen:</b> eine App, die sich öffnet, wenn die Fokus-Session des Ziels startet (siehe <a href="#howto-focus">Eine Fokus-Session starten</a>).</li>
+          <li>Optional, bei einem Ziel auf einem Zähler, einer Stoppuhr oder einer Fokus-Quelle: Nach der Erinnerung wählst du unter <b class="ui">App öffnen:</b> eine App, die sich öffnet, wenn du auf den Zähler tippst, die Stoppuhr startest oder die Fokus-Session des Ziels startet (siehe <a href="#howto-focus-app">Mit einem Tagesziel eine App öffnen</a>).</li>
           <li>Optional: Ändere weiter unten Farbe, Symbol oder Sitzungsdauer der Quelle (unter Android bei einer Fokus-Quelle auch <b class="ui">Bitte nicht stören</b>), oder tippe auf den Stern, um das Ziel anzuheften.</li>
           <li>Tippe auf den grünen Haken. Du bist wieder auf dem Hauptbildschirm.</li>
         </ol>
@@ -1280,8 +1280,8 @@
       <div class="tx">
         <p>Im Ausführungsmodus sind Kacheln Buttons. Was ein Tippen bewirkt, hängt von der Quelle ab.</p>
         <div class="cards">
-          <div><h4>Zähler</h4><p>Tippe auf die Kachel, um 1 dazuzuzählen. Hast du dich verzählt, drücke lange und nutze <b class="ui">−</b> oder <b class="ui">+</b>.</p></div>
-          <div><h4>Stoppuhr</h4><p>Tippe, um sie zu starten (der Rand beginnt zu atmen), und tippe noch einmal, um sie zu stoppen. Um die Zeit zu korrigieren, drücke lange und nutze die Buttons <b class="ui">+10'</b>, <b class="ui">+1'</b>, <b class="ui">−1'</b>, <b class="ui">−10'</b>.</p></div>
+          <div><h4>Zähler</h4><p>Tippe auf die Kachel, um 1 dazuzuzählen. Hast du dich verzählt, drücke lange und nutze <b class="ui">−</b> oder <b class="ui">+</b>. Ein Tagesziel kann mit dem Tippen eine App öffnen: siehe <a href="#howto-focus-app">Mit einem Tagesziel eine App öffnen</a>.</p></div>
+          <div><h4>Stoppuhr</h4><p>Tippe, um sie zu starten (der Rand beginnt zu atmen), und tippe noch einmal, um sie zu stoppen. Um die Zeit zu korrigieren, drücke lange und nutze die Buttons <b class="ui">+10'</b>, <b class="ui">+1'</b>, <b class="ui">−1'</b>, <b class="ui">−10'</b>. Ein Tagesziel kann beim Start der Stoppuhr eine App öffnen: siehe <a href="#howto-focus-app">Mit einem Tagesziel eine App öffnen</a>.</p></div>
           <div><h4>Fokus</h4><p>Tippe, um den Timer zu öffnen und eine Session zu starten (siehe <a href="#howto-focus">Eine Fokus-Session starten</a>). Um eine Session ohne Timer zu erfassen, drücke lange und tippe auf <b class="ui">+</b>.</p></div>
           <div><h4>Wochenziel, das ein Tagesziel zählt</h4><p>Erfasse das Tagesziel; das Wochenziel zieht von selbst nach.</p></div>
         </div>
@@ -1315,15 +1315,19 @@
         </ol>
         <div class="note info"><p class="lbl">Tipp</p><p>Wenn du die App verlässt, läuft die Session weiter. Auf Android zählt sie in der Benachrichtigung weiter, wo „Pause“ und „Fortsetzen“ auch bei geschlossenem zoevo funktionieren, und sie wird gutgeschrieben, selbst wenn Android die App schließt. Auf iPhone und iPad erscheint der Countdown auf dem Sperrbildschirm und, auf einem iPhone mit Dynamic Island, auch in der Dynamic Island, solange Live-Aktivitäten für zoevo aktiviert sind. Dort kannst du die Session bei geschlossenem zoevo pausieren und fortsetzen, und eine Mitteilung sagt dir, wenn die Zeit um ist. War zoevo beim Ende der Session geschlossen, wird sie erfasst, sobald du die App das nächste Mal öffnest.</p></div>
         <div class="note"><p class="lbl">Hinweis</p><p><b class="ui">Jetzt abschließen</b> gibt es nur auf dem Timer-Bildschirm, nicht in der Benachrichtigung und nicht auf dem Sperrbildschirm. In einer Routine öffnet ein Fokus-Schritt genau diesen Bildschirm, du kannst den Button also auch dort nutzen.</p></div>
-        <h4 id="howto-focus-app">Mit der Session eine App öffnen</h4>
-        <p>Ab Version 1.4.0 kann ein Tagesziel mit einer Fokus-Quelle beim Start der Session eine App öffnen: deinen Sprachkurs, deine Lese-App, deinen Editor.</p>
+        <h4 id="howto-focus-app">Mit einem Tagesziel eine App öffnen</h4>
+        <p>Ab Version 1.4.0 kann ein Tagesziel mit einer Fokus-Quelle beim Start der Session eine App öffnen: deinen Sprachkurs, deine Lese-App, deinen Editor. Ab Version 1.4.1 kann das auch ein Tagesziel mit einem Zähler oder einer Stoppuhr: deine Schach-App, deine Quiz-App.</p>
         <ul>
           <li>Bearbeite das Tagesziel und tippe auf den Button nach <b class="ui">App öffnen:</b>. Auf Android wählst du aus den Apps auf deinem Handy.</li>
           <li>Auf iPhone und iPad wählst du aus der Liste bekannter Apps von zoevo, nach Bereichen geordnet oder über <b class="ui">Suchen</b>. iOS verrät zoevo nicht, welche Apps du hast. Deshalb öffnet der Pfeil am Ende einer Zeile (<b class="ui">Testen</b>) die App sofort, damit du siehst, ob es klappt; ein Tippen auf die Zeile wählt sie aus.</li>
-          <li>Für eine App, die nicht auf der Liste steht, tippe auf <b class="ui">Kurzbefehl …</b> und gib den Namen eines Kurzbefehls ein, den du in der App „Kurzbefehle“ mit der Aktion <q>App öffnen</q> angelegt hast. Oder tippe auf <b class="ui">Anderer Link …</b> und gib einen Link ein, der die App öffnet: Kopiere einen in dieser App (Teilen, dann Link kopieren) und tippe auf <b class="ui">Einfügen</b>; so öffnet sich die App genau auf dieser Seite. Beide bieten ebenfalls <b class="ui">Testen</b>.</li>
-          <li>Starte die Session über die Kachel des Ziels, in zoevo oder auf einem Widget. Die App öffnet sich von selbst, und die Session läuft in zoevo weiter.</li>
-          <li>Zurück in zoevo findest du auf dem Timer-Bildschirm einen Button <b class="ui">… öffnen</b> mit dem Namen der App, um wieder dorthin zu wechseln.</li>
-          <li>In einer Routine öffnet sich nichts von selbst: Der Fokus-Schritt zeigt den Button.</li>
+          <li>Für eine App, die nicht auf der Liste steht, tippe auf <b class="ui">Kurzbefehl …</b> und gib den Namen eines Kurzbefehls ein, den du in der App „Kurzbefehle“ mit der Aktion <q>App öffnen</q> angelegt hast. Oder tippe auf <b class="ui">Anderer Link …</b> und gib einen Link ein, der die App öffnet: Kopiere einen in dieser App (Teilen, dann Link kopieren) und tippe auf <b class="ui">Einfügen</b>; damit steht er im Feld. Das Ziel öffnet die App dann genau auf dieser Seite. Beide bieten ebenfalls <b class="ui">Testen</b>.</li>
+          <li><strong>Fokus:</strong> Starte die Session über die Kachel des Ziels, in zoevo oder auf einem Widget. Die App öffnet sich von selbst, und die Session läuft in zoevo weiter. Zurück in zoevo findest du auf dem Timer-Bildschirm einen Button <b class="ui">… öffnen</b> mit dem Namen der App, um wieder dorthin zu wechseln.</li>
+          <li><strong>Zähler:</strong> Ein Tippen auf die Kachel des Ziels, in zoevo oder auf einem Widget, öffnet die App, statt 1 dazuzuzählen. Zurück in zoevo wirst du gefragt, ob du es gemacht hast: <b class="ui">Ja</b> zählt 1 dazu, für den Tag des Tippens, <b class="ui">Noch nicht</b> zählt nichts. Das gilt für jedes Tippen. Hat dein Handy zoevo in der Zwischenzeit geschlossen, kommt die Frage, wenn du zoevo das nächste Mal öffnest.</li>
+          <li>Bei einem Maximum-Ziel zählt das Tippen sofort 1 dazu und öffnet die App, ohne zu fragen. Das <b class="ui">+1</b> einer Erinnerung und der Kurzbefehl <b class="ui">Tally um 1 erhöhen</b> zählen sofort 1 dazu und öffnen nichts.</li>
+          <li><strong>Stoppuhr:</strong> Startest du sie über die Kachel des Ziels, in zoevo oder auf einem Widget, oder mit <b class="ui">Start</b> in einer Erinnerung, öffnet sich die App. Beim Stoppen öffnet sich nichts.</li>
+          <li>Lässt sich die App nicht öffnen, sagt zoevo das. Ein Zähler fragt dann sofort; eine Stoppuhr läuft weiter.</li>
+          <li>In einer Routine öffnet sich nichts von selbst: Ein Fokus-, Zähler- oder Stoppuhr-Schritt zeigt den Button <b class="ui">… öffnen</b>. Das <b class="ui">+ 1</b> eines Zähler-Schritts zählt sofort.</li>
+          <li>Die Kachel eines Wochenziels, ein Widget oder Steuerelement für die Quelle selbst und <b class="ui">Start</b> in einer Erinnerung öffnen die App, die die Tagesziele dieser Quelle angeben, sofern sie zusammen nur eine angeben.</li>
           <li>Android und iPhone merken sich je ihre eigene App für ein Ziel: Nutzt du ein Ziel auf beiden, wählst du die App auf jedem davon.</li>
         </ul>
         <h4 id="howto-focus-dnd">„Bitte nicht stören“ während einer Session (Android)</h4>
@@ -1549,7 +1553,7 @@
 
   <section class="topic tx" id="howto-shortcuts" aria-labelledby="howto-shortcuts-t">
     <h3 id="howto-shortcuts-t">Siri und Kurzbefehle auf iPhone und iPad nutzen<a class="hash" href="#howto-shortcuts" aria-hidden="true" tabindex="-1">#</a></h3>
-    <p>zoevo hat vier Kurzbefehle, jeweils für eine deiner Quellen oder Routinen: <b class="ui">Fokus-Session starten</b>, <b class="ui">Tally um 1 erhöhen</b>, <b class="ui">Timer starten oder stoppen</b> und <b class="ui">Routine starten</b>. Jeder öffnet zoevo und tut, was ein Tippen auf ein Widget tut.</p>
+    <p>zoevo hat vier Kurzbefehle, jeweils für eine deiner Quellen oder Routinen: <b class="ui">Fokus-Session starten</b>, <b class="ui">Tally um 1 erhöhen</b>, <b class="ui">Timer starten oder stoppen</b> und <b class="ui">Routine starten</b>. Jeder öffnet zoevo und tut, was ein Tippen auf ein Widget tut. Eine Ausnahme: <b class="ui">Tally um 1 erhöhen</b> zählt sofort 1 dazu, auch bei einem Zähler, dessen Tagesziel eine App öffnet.</p>
     <ul>
       <li><strong>Siri:</strong> Sag „Starte eine Fokus-Session in zoevo“ (Siri fragt, welche), „Erhöhe einen Tally in zoevo“, „Starte oder stoppe einen Timer in zoevo“ oder „Starte eine Routine in zoevo“, oder nenne die Quelle oder Routine: „Starte Coding in zoevo“, „Zähle Wasser in zoevo“, „Starte meine Routine Morgen in zoevo“.</li>
       <li><strong>Spotlight und die App „Kurzbefehle“:</strong> Suche nach zoevo, dann erscheinen die Kurzbefehle von zoevo als <b class="ui">Fokus starten</b>, <b class="ui">+1</b>, <b class="ui">Timer</b> und <b class="ui">Routine starten</b>.</li>
