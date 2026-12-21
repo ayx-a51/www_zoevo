@@ -255,7 +255,7 @@
 .trial p{color:var(--text-2);font-size:.9375rem}
 .trial p .ui{white-space:normal}
 .trial .ticks{gap:10px;font-size:.9375rem}
-.trial .btn{margin-top:auto;align-self:flex-start}
+.trial>.btn-row{margin-top:auto}
 @media (max-width:900px){.plus-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:420px){.compare th,.compare td{font-size:.875rem;padding-inline:10px}.compare tbody th{width:36%}}
 
@@ -284,15 +284,20 @@
    Phones don't get a sticky header (two rows would eat the screen), so a
    Play pill fades in at the bottom once the hero is gone. Only where CSS
    scroll-driven animations exist (Chrome for Android among them);
-   elsewhere it stays hidden and the in-page buttons carry the page. */
+   elsewhere it stays hidden and the in-page buttons carry the page. Never
+   on iPhone and iPad: -webkit-touch-callout exists only in WebKit on iOS
+   and iPadOS, which every browser there uses. An App Store badge can't
+   take the pill's place: Apple asks for one badge per layout, never
+   animated, so there the page's own badges and Safari's Smart App Banner
+   lead to the App Store. */
 .m-install{display:none}
 @media (max-width:760px){
-  @supports (animation-timeline:scroll()){
+  @supports (animation-timeline:scroll()) and (not (-webkit-touch-callout:none)){
     .m-install{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));z-index:60;display:inline-flex;min-height:50px;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 14px 30px -8px rgba(0,0,0,.85);transform:translateX(-50%);animation:m-install linear both;animation-timeline:scroll(root);animation-range:640px 780px}
     .site-footer{padding-bottom:96px}
   }
 }
 @keyframes m-install{from{opacity:0;visibility:hidden;transform:translate(-50%,18px)}to{opacity:1;visibility:visible;transform:translate(-50%,0)}}
 @media (max-width:760px) and (prefers-reduced-motion:reduce){
-  @supports (animation-timeline:scroll()){.m-install{animation:none;opacity:1;visibility:visible}}
+  @supports (animation-timeline:scroll()) and (not (-webkit-touch-callout:none)){.m-install{animation:none;opacity:1;visibility:visible}}
 }

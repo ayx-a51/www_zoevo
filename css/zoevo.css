@@ -188,7 +188,7 @@ p{text-wrap:pretty}
 @media (max-width:760px){
   .site-header{position:relative}
   .site-header .bar{flex-wrap:wrap;gap:0 12px;padding-top:8px}
-  .site-header .bar>.btn{margin-left:auto}
+  .site-header .bar>.btn,.site-header .bar>.store-badge{margin-left:auto}
   .nav{order:3;width:100%;margin-left:-.7em;justify-content:space-between;gap:0;padding-bottom:4px}
   .nav a{font-size:.875rem;padding-inline:.7em}
 }
@@ -212,6 +212,18 @@ p{text-wrap:pretty}
   .langs a{min-height:30px}
 }
 @media (min-width:761px) and (max-width:959px){html{scroll-padding-top:98px}}
+/* Store links in the bar (the legal pages; the home pages and the manual
+   keep only the Play pill there). Both fit beside the menu and the
+   languages from 1120px, in every language. Narrower, the bar keeps the one
+   for the device: the App Store badge on iPhone and iPad (WebKit on iOS and
+   iPadOS, the only engine with -webkit-touch-callout), the Google Play pill
+   elsewhere. Below 960px the badge sits under the languages' row: 3px more
+   keeps a quarter of its height clear of their letters. */
+@media (max-width:1119px){
+  @supports (-webkit-touch-callout:none){.site-header .bar>.store-badge+.btn-play{display:none}}
+  @supports not (-webkit-touch-callout:none){.site-header .bar>.store-badge{display:none}}
+}
+@media (max-width:959px){.site-header .bar>.store-badge{margin-top:3px}}
 
 /* -------------------------------------------------------------- buttons -- */
 .btn{
@@ -231,6 +243,16 @@ p{text-wrap:pretty}
 .btn-ghost:hover{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
 .btn .ic{width:1.2em;height:1.2em}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px}
+/* App Store badge (img/app-store-badge-<lang>.svg): Apple's own artwork in
+   the page's language, never restyled or animated, always before the Google
+   Play pill. As high as the pill beside it, with a quarter of its height as
+   clear space around it (Apple's guidelines): 13px at 52px, so a row that
+   holds one has a 14px gap; the bar's gap is at least 12px for 44px. */
+.store-badge{display:inline-flex;flex:none;align-self:center;border-radius:9px}
+.store-badge img{display:block;width:auto;height:52px}
+.btn-row:has(>.store-badge){gap:14px}
+.site-header .store-badge{border-radius:8px}
+.site-header .store-badge img{height:44px}
 .free{margin-top:14px;color:var(--text-3);font-size:.8125rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .text-link{color:var(--accent);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .text-link:hover{color:var(--accent-hover)}

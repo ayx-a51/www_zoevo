@@ -6,14 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>zoevo – suivi d’habitudes et de concentration pour Android, iPhone et iPad</title>
-<!-- App Store: until zoevo is live there, this page says it is coming soon
-     to iPhone and iPad. Once it is live, search the page for "live there":
-     each comment that says so names what changes. Here, the description
-     ends "Gratuit sur Android, iPhone et iPad, sans pub." and the og and twitter
-     descriptions "Gratuit sur Android, iPhone et iPad." The footer credit line
-     on all five pages then also names "le logo Apple" (Apple, le logo
-     Apple, iPhone, ...). -->
-<meta name="description" content="Des habitudes qui durent vraiment&nbsp;: objectifs quotidiens et hebdomadaires, minuteur de concentration façon Pomodoro, routines, séries et statistiques. Gratuit sur Android, bientôt sur iPhone et iPad.">
+<meta name="description" content="Des habitudes qui durent vraiment&nbsp;: objectifs quotidiens et hebdomadaires, minuteur de concentration façon Pomodoro, routines, séries et statistiques. Gratuit sur Android, iPhone et iPad, sans pub.">
 <meta name="theme-color" content="#0E1415">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://zoevo.io/fr/">
@@ -25,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="zoevo">
 <meta property="og:title" content="zoevo – habitudes, concentration et routines">
-<meta property="og:description" content="Des habitudes qui durent vraiment&nbsp;: objectifs quotidiens et hebdomadaires, minuteur de concentration façon Pomodoro, routines, séries et statistiques. Gratuit sur Android, bientôt sur iPhone et iPad.">
+<meta property="og:description" content="Des habitudes qui durent vraiment&nbsp;: objectifs quotidiens et hebdomadaires, minuteur de concentration façon Pomodoro, routines, séries et statistiques. Gratuit sur Android, iPhone et iPad.">
 <meta property="og:url" content="https://zoevo.io/fr/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
@@ -37,9 +30,10 @@
 <meta property="og:image:alt" content="Logo de zoevo et slogan «&nbsp;Des habitudes qui durent vraiment.&nbsp;» entre des tuiles d’habitudes zoevo inclinées">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="zoevo – habitudes, concentration et routines">
-<meta name="twitter:description" content="Des habitudes qui durent vraiment&nbsp;: objectifs quotidiens et hebdomadaires, minuteur de concentration façon Pomodoro, routines, séries et statistiques. Gratuit sur Android, bientôt sur iPhone et iPad.">
+<meta name="twitter:description" content="Des habitudes qui durent vraiment&nbsp;: objectifs quotidiens et hebdomadaires, minuteur de concentration façon Pomodoro, routines, séries et statistiques. Gratuit sur Android, iPhone et iPad.">
 <meta name="twitter:image" content="https://zoevo.io/img/og.png">
 <meta name="twitter:image:alt" content="Logo de zoevo et slogan «&nbsp;Des habitudes qui durent vraiment.&nbsp;» entre des tuiles d’habitudes zoevo inclinées">
+<meta name="apple-itunes-app" content="app-id=6835465962">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -47,12 +41,7 @@
 <link rel="stylesheet" href="../css/zoevo.css">
 <link rel="stylesheet" href="../css/home.css">
 <!-- JSON-LD is a data block, not a script: CSP script-src doesn't apply to it.
-     App Store: once zoevo is live there, set "operatingSystem" to
-     "Android, iOS, iPadOS", and make "downloadUrl" and "sameAs" lists with
-     both links: "https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"
-     and "https://apps.apple.com/app/id6835465962". Then add Safari's Smart
-     App Banner, <meta name="apple-itunes-app" content="app-id=6835465962">,
-     under the twitter tags. The WebSite node, which gives Google
+     The WebSite node, which gives Google
      the site's name, is on the English home page only. -->
 <script type="application/ld+json">
 {
@@ -62,11 +51,11 @@
   "name": "zoevo",
   "alternateName": "zoevo : habitudes et routines",
   "description": "Ancrez vos habitudes : objectifs quotidiens et hebdomadaires, minuteur de concentration Pomodoro, routines, séries et statistiques.",
-  "operatingSystem": "ANDROID",
+  "operatingSystem": "Android, iOS, iPadOS",
   "applicationCategory": "LifestyleApplication",
   "url": "https://zoevo.io/fr/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr",
-  "sameAs": ["https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"],
+  "downloadUrl": ["https://play.google.com/store/apps/details?id=io.a51.zoevo&hl=fr", "https://apps.apple.com/app/id6835465962"],
+  "sameAs": ["https://play.google.com/store/apps/details?id=io.a51.zoevo&hl=fr", "https://apps.apple.com/app/id6835465962"],
   "image": "https://zoevo.io/img/og.png",
   "inLanguage": ["en", "de", "fr", "es"],
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
@@ -94,7 +83,7 @@
       <a href="../es/index.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a>
     </nav>
     <a class="btn btn-play btn-sm" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Google&nbsp;Play</a>
-    <!-- App Store badge: once zoevo is live there, add none here. Above
+    <!-- No App Store badge here. Above
          760 px this header is sticky, so it stays on screen with the page's
          own badges, and Apple allows one App Store badge per layout: this
          bar keeps only the Google Play pill. -->
@@ -111,19 +100,13 @@
       <h1 id="hero-title">Des habitudes qui <em>durent vraiment.</em></h1>
       <p class="lead">Visez plus pour les habitudes que vous souhaitez, fixez une limite à celles que vous voulez freiner. Comptez d’un appui, mesurez le temps avec un chronomètre ou une session de concentration façon Pomodoro, et déroulez vos routines étape par étape. Tout ce que vous enregistrez compte automatiquement pour vos objectifs.</p>
       <div class="btn-row">
+        <a class="store-badge" href="https://apps.apple.com/app/id6835465962"><img src="../img/app-store-badge-fr.svg" width="164" height="52" alt="Télécharger dans l’App Store"></a>
         <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Disponible sur Google&nbsp;Play</a>
-        <!-- App Store badge: once zoevo is live there, add Apple's official black
-             "Download on the App Store" badge before the Google Play
-             button, linked to https://apps.apple.com/app/id6835465962. Not a
-             text pill: use the French badge from Apple's marketing resources,
-             saved in img/. Then delete the "Bientôt sur l’App Store" line under the buttons. -->
         <a class="btn btn-ghost" href="#how">Voir comment ça marche</a>
       </div>
-      <!-- Once zoevo is live there, this line reads "Gratuit · Achats intégrés".
-           .free sets it in capitals, so it never names iPhone, iPad or the
+      <!-- .free sets this line in capitals, so it never names iPhone, iPad or the
            App Store: Apple's names keep their own case. -->
-      <p class="free">Gratuit &middot; Android &middot; Achats&nbsp;intégrés</p>
-      <p class="small muted">Bientôt sur l’App Store pour iPhone et iPad</p>
+      <p class="free">Gratuit &middot; Achats&nbsp;intégrés</p>
       <ul class="chips" aria-label="Points forts">
         <li><i class="d-blue"></i>Objectifs quotidiens et hebdomadaires</li>
         <li><i class="d-green"></i>Minuteur de concentration</li>
@@ -505,15 +488,10 @@
     <span class="flame" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>1</b></span>
     <div class="mid-cta-copy">
       <h2 id="mid-cta-title">Commencez par une habitude, dès aujourd’hui.</h2>
-      <!-- Once zoevo is live there: "et sur l’App Store" instead of "et bientôt sur l’App Store". -->
-      <p><span class="nw">Gratuit sur Google Play</span> <span class="nw">et bientôt sur l’App Store</span> &middot; <span class="nw">Sans pub</span> &middot; <span class="nw">Sans compte</span></p>
+      <p><span class="nw">Gratuit sur Google Play</span> <span class="nw">et sur l’App Store</span>&nbsp;&middot; <span class="nw">Sans pub</span>&nbsp;&middot; <span class="nw">Sans compte</span></p>
     </div>
+    <a class="store-badge" href="https://apps.apple.com/app/id6835465962"><img src="../img/app-store-badge-fr.svg" width="164" height="52" alt="Télécharger dans l’App Store"></a>
     <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Disponible sur Google&nbsp;Play</a>
-    <!-- App Store badge: once zoevo is live there, add Apple's official black
-         "Download on the App Store" badge before the Google Play
-         button, linked to https://apps.apple.com/app/id6835465962. Not a
-         text pill: use the French badge from Apple's marketing resources,
-         saved in img/. -->
   </div>
 </section>
 
@@ -675,15 +653,10 @@
           <li><strong>Rien n’est jamais supprimé.</strong> Si l’essai se termine alors que vous dépassez les limites de la version gratuite, les éléments en trop les plus récents sont verrouillés jusqu’à ce que vous archiviez quelque chose ou passiez à zoevo+.</li>
           <li><strong>Les éléments archivés ne comptent pas</strong> dans les limites.</li>
         </ul>
-        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Disponible sur Google&nbsp;Play</a>
-        <!-- App Store badge: once zoevo is live there, delete the p below and
-             put, before the Google Play button, Apple's official black
-             "Download on the App Store" badge, linked to
-             https://apps.apple.com/app/id6835465962. Not a text pill: use the
-             French badge from Apple's marketing resources, saved in img/.
-             home.css gives each .trial .btn margin-top:auto: check that the
-             badge and the Play button sit together at the bottom of the card. -->
-        <p>Bientôt sur l’App Store pour iPhone et iPad</p>
+        <div class="btn-row">
+          <a class="store-badge" href="https://apps.apple.com/app/id6835465962"><img src="../img/app-store-badge-fr.svg" width="164" height="52" alt="Télécharger dans l’App Store"></a>
+          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Disponible sur Google&nbsp;Play</a>
+        </div>
       </div>
     </div>
   </div>
@@ -728,9 +701,7 @@
       <details class="qa">
         <summary>zoevo est-il disponible sur iPhone et iPad&nbsp;?</summary>
         <div class="qa-body">
-          <!-- Once zoevo is live there, this answer reads:
-               <p>Oui. zoevo est disponible dans l’<a href="https://apps.apple.com/app/id6835465962">App Store</a> pour iPhone et iPad avec iOS ou iPadOS 17 ou version ultérieure, et sur <a href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr">Google Play</a> pour Android. Connectez-vous avec le même compte sur les deux et vos données se synchronisent entre eux.</p> -->
-          <p>Bientôt. zoevo pour iPhone et iPad, avec iOS ou iPadOS 17 ou version ultérieure, arrive dans l’App Store. Sur Android, il est disponible dès maintenant sur <a href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr">Google Play</a>. Connectez-vous avec le même compte sur les deux et vos données se synchronisent entre eux.</p>
+          <p>Oui. zoevo est disponible dans l’<a href="https://apps.apple.com/app/id6835465962">App Store</a> pour iPhone et iPad avec iOS ou iPadOS 17 ou version ultérieure, et sur <a href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr">Google Play</a> pour Android. Connectez-vous avec le même compte sur les deux et vos données se synchronisent entre eux.</p>
         </div>
       </details>
       <details class="qa">
@@ -782,19 +753,12 @@
   <div class="wrap">
     <span class="flame" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../img/icons.svg#i-local-fire-department"/></svg><b>1</b></span>
     <h2 id="cta-title">Toute série commence par un <em>premier jour.</em></h2>
-    <!-- Once zoevo is live there: "Téléchargez zoevo gratuitement sur Google Play ou l’App Store, sans pub …" -->
-    <p class="lead">Téléchargez zoevo gratuitement sur Google Play, sans pub et sans compte, et laissez l’assistant de configuration vous suggérer vos premiers objectifs.</p>
+    <p class="lead">Téléchargez zoevo gratuitement sur Google Play ou l’App Store, sans pub et sans compte, et laissez l’assistant de configuration vous suggérer vos premiers objectifs.</p>
     <div class="btn-row">
+      <a class="store-badge" href="https://apps.apple.com/app/id6835465962"><img src="../img/app-store-badge-fr.svg" width="164" height="52" alt="Télécharger dans l’App Store"></a>
       <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Disponible sur Google&nbsp;Play</a>
-      <!-- App Store badge: once zoevo is live there, add Apple's official black
-           "Download on the App Store" badge before the Google Play
-           button, linked to https://apps.apple.com/app/id6835465962. Not a
-           text pill: use the French badge from Apple's marketing resources,
-           saved in img/. Then delete the "Bientôt sur l’App Store" line under the buttons. -->
     </div>
-    <!-- Once zoevo is live there: "Gratuit · Achats intégrés" (see the hero). -->
-    <p class="free">Gratuit &middot; Android &middot; Achats&nbsp;intégrés</p>
-    <p class="small muted">Bientôt sur l’App Store pour iPhone et iPad</p>
+    <p class="free">Gratuit &middot; Achats&nbsp;intégrés</p>
     <span class="dots" aria-hidden="true"><i class="d-blue"></i><i class="d-green"></i><i class="d-orange"></i><i class="d-pink"></i><i class="d-yellow"></i><i class="d-purple"></i></span>
   </div>
 </section>
@@ -813,18 +777,17 @@
       </ul>
     </nav>
     <p class="copy">© <a href="https://a51.io">A51</a></p>
-    <p class="fine">Google Play est une marque de Google LLC. Apple, iPhone, iPad, iPadOS, Siri, Spotlight, Live Activities et Dynamic Island sont des marques d’Apple Inc. App Store, iCloud et iCloud Drive sont des marques de service d’Apple Inc.</p>
+    <p class="fine">Google Play est une marque de Google LLC. Apple, le logo Apple, iPhone, iPad, iPadOS, Siri, Spotlight, Live Activities et Dynamic Island sont des marques d’Apple Inc. App Store, iCloud et iCloud Drive sont des marques de service d’Apple Inc.</p>
   </div>
 </footer>
 
 <!-- Phones only, and only where CSS scroll-driven animations exist: a Play
-     pill that fades in once the hero has scrolled away (home.css).
-     App Store: once zoevo is live there, decide what this pill does. It is
-     fixed in the middle at the bottom (.m-install), so Apple's official black
-     "Download on the App Store" badge (as in the comments above, linked to
-     https://apps.apple.com/app/id6835465962) can't simply be added next to
-     it; it needs its own place in home.css. A badge there would also share the screen with the badges in the sections below the hero, and Apple allows one App Store badge per layout. Until then, iPhone visitors whose
-     browser supports it see this Play pill. -->
+     pill that fades in once the hero has scrolled away (home.css). Not on
+     iPhone and iPad (WebKit on iOS and iPadOS, the only engine with
+     -webkit-touch-callout): Apple asks for one App Store badge per layout
+     and never an animated one, so the badge can't float here beside the
+     page's own badges. There the page's badges and Safari's Smart App
+     Banner (the apple-itunes-app tag) lead to the App Store. -->
 <a class="btn btn-play m-install" href="https://play.google.com/store/apps/details?id=io.a51.zoevo&amp;hl=fr"><span class="tri" aria-hidden="true"></span>Disponible sur Google&nbsp;Play</a>
 
 </body>
