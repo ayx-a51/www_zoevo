@@ -1040,13 +1040,21 @@
     <h3 id="concept-account-t">Account, guest mode and sync<a class="hash" href="#concept-account" aria-hidden="true" tabindex="-1">#</a></h3>
     <div class="cards">
       <div><h4>Guest</h4><p class="how">The default</p><p>Everything works offline on this device. The account card reads <b class="ui">Guest</b>: <q>Not synced — sign in to back up your data</q>.</p></div>
-      <div><h4>Signed in with Apple or Google</h4><p class="how">Optional</p><p>Your data is backed up and synced across your Android, iPhone and iPad devices, and keeps working offline. Deleting data, deleting your account, exporting or importing a backup, and buying need a connection.</p></div>
+      <div><h4>Signed in with Apple, Google or email</h4><p class="how">Optional</p><p>Your data is backed up and synced across your Android, iPhone and iPad devices, and keeps working offline. Deleting data, deleting your account, exporting or importing a backup, and buying need a connection.</p></div>
     </div>
-    <h4>Apple or Google</h4>
+    <h4>Apple, Google or email</h4>
     <ul>
-      <li><b class="ui">Sign in</b> offers both: Apple first on iPhone and iPad, Google first on Android. On Android, Sign in with Apple needs zoevo 1.1.0 or later.</li>
-      <li>Say you sign in with Apple and your email already has a zoevo account that signs in with Google. zoevo says <b class="ui">You already have an account</b>. Tap <b class="ui">Continue with Google</b>: Apple is added to that account, and from then on both open it, with all your data and zoevo+. It works the same the other way round. On Android this needs zoevo 1.1.0 or later.</li>
-      <li>With Apple’s <b class="ui">Hide My Email</b>, Apple gives zoevo a private address, so zoevo creates a separate account that can’t be matched to an existing Google account.</li>
+      <li><b class="ui">Sign in</b> offers Apple and Google, Apple first on iPhone and iPad and Google first on Android, and from version 1.5.0 <b class="ui">Sign in with email</b> under them. On Android, Sign in with Apple needs zoevo 1.1.0 or later.</li>
+      <li>Say you sign in with Apple and your email already has a zoevo account. zoevo says <b class="ui">You already have an account</b> and offers the other ways to open it: <b class="ui">Continue with Google</b> and, from version 1.5.0, <b class="ui">Continue with email</b>. Open it the way you made it: once you’re in, Apple is added to that account, and from then on both open it, with all your data and zoevo+. It works the same when you sign in with Google. On Android this needs zoevo 1.1.0 or later.</li>
+      <li>With Apple’s <b class="ui">Hide My Email</b>, Apple gives zoevo a private address, so zoevo creates a separate account that can’t be matched to an existing account with your real address.</li>
+    </ul>
+    <h4>Email and password</h4>
+    <ul>
+      <li><b class="ui">Sign in with email</b> opens a screen with <b class="ui">Sign in</b>, for an account you already have, and <b class="ui">Create account</b>, for a new one with your email address and a password you choose. <b class="ui">Forgot password?</b> emails you a link to choose a new password.</li>
+      <li>A new account gets an email with a link to confirm the address. Confirming is optional: sync, zoevo+ and purchases work in the meantime. Until you’ve confirmed it, Settings shows the <b class="ui">Confirm your email address</b> card under <b class="ui">ACCOUNT</b>, with <b class="ui">Send again</b> and <b class="ui">I’ve confirmed it</b>.</li>
+      <li><b class="ui">Change password</b>, also under <b class="ui">ACCOUNT</b>, asks for your current password first.</li>
+      <li>If your address already has a zoevo account, <b class="ui">Create account</b> says so: tap <b class="ui">Sign in instead</b> and use that account’s password, or sign in with Google or Apple if you made it that way.</li>
+      <li>Both emails come from noreply@zoevo-a51.firebaseapp.com, in the app’s language, and their links open a page on zoevo-a51.firebaseapp.com. If one doesn’t arrive, look in your spam folder.</li>
     </ul>
     <h4>The first time you sign in</h4>
     <ul>
@@ -1206,10 +1214,11 @@
     <ol class="steps-ol">
       <li>Tap the person icon at the top right to open Settings. In a small window, use <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="img/icons.svg#i-more-vert"/></svg> › <b class="ui">Account</b>.</li>
       <li>Under <b class="ui">ACCOUNT</b>, tap <b class="ui">Sign in</b>, choose <b class="ui">Sign in with Apple</b> or <b class="ui">Sign in with Google</b>, and finish on Apple’s or Google’s screen. On Android, zoevo before version 1.1.0 goes straight to Google.</li>
+      <li>From version 1.5.0 you can choose <b class="ui">Sign in with email</b> instead: enter your email address and password and tap <b class="ui">Sign in</b>, or switch to <b class="ui">Create account</b> to make a new account with them. A new account gets an email with a link to confirm the address; everything works in the meantime.</li>
       <li>You’re back on the main screen with “Sign in successful” and your name or email address.</li>
-      <li>On another device, whether Android, iPhone or iPad, install zoevo and sign in with the same Apple or Google account.</li>
+      <li>On another device, whether Android, iPhone or iPad, install zoevo and sign in the same way: with the same Apple or Google account, or the same email address and password.</li>
     </ol>
-    <div class="note"><p class="lbl">Heads-up</p><p>If that account already has zoevo data, you’ll see that data, not your guest data. The guest data stays on this device and reappears when you tap <b class="ui">Sign out</b>. Display mode, appearance and language are set per device, so set them on each one. With Apple’s <b class="ui">Hide My Email</b>, zoevo only gets a private address, so it creates a separate account; signing in with Google won’t open that one.</p></div>
+    <div class="note"><p class="lbl">Heads-up</p><p>If that account already has zoevo data, you’ll see that data, not your guest data. The guest data stays on this device and reappears when you tap <b class="ui">Sign out</b>. Display mode, appearance and language are set per device, so set them on each one. With Apple’s <b class="ui">Hide My Email</b>, zoevo only gets a private address, so it creates a separate account; signing in with Google or with your email address won’t open that one. Forgot your password? Tap <b class="ui">Forgot password?</b> on the email screen to get a link for choosing a new one.</p></div>
   </section>
 
   <section class="topic tx" id="howto-create-daily" aria-labelledby="howto-create-daily-t">
@@ -1691,7 +1700,7 @@
       <div>
         <h4>Subscribe on Android</h4>
         <ol>
-          <li>On the zoevo+ screen, under <b class="ui">Sign in required</b>, tap <b class="ui">Sign in with Google</b> (or, from zoevo 1.1.0, <b class="ui">Sign in with Apple</b>).</li>
+          <li>On the zoevo+ screen, under <b class="ui">Sign in required</b>, tap <b class="ui">Sign in with Google</b> (or, from zoevo 1.1.0, <b class="ui">Sign in with Apple</b>; from zoevo 1.5.0, <b class="ui">Sign in with email</b>).</li>
           <li>Under <b class="ui">Choose a plan</b>, pick <b class="ui">Monthly</b> or <b class="ui">Yearly</b> and complete the purchase in Google Play.</li>
         </ol>
       </div>
@@ -1750,7 +1759,7 @@
       <li>Type <b class="ui">DELETE</b> to enable the button, then tap <b class="ui">Delete</b>.</li>
       <li>zoevo says <q>Timeline deleted.</q>, <q>All data deleted.</q> or <q>Account deleted.</q> If something can’t be deleted, it shows an error instead and stops there. What wasn’t deleted stays, and so does your account, so you can try again.</li>
     </ol>
-    <div class="note"><p class="lbl">Heads-up</p><p>When you’re signed in, deleting needs an internet connection. To delete your account, Apple asks you to confirm it’s you if you signed in with Apple; if you signed in with Google, you may be asked to confirm your Google account again. As a guest, use Delete all data. You can also <a href="data_deletion.html">request deletion by email</a>; our <a href="privacy.html">privacy policy</a> explains what’s stored.</p></div>
+    <div class="note"><p class="lbl">Heads-up</p><p>When you’re signed in, deleting needs an internet connection. To delete your account, Apple asks you to confirm it’s you if you signed in with Apple; if you signed in with Google, you may be asked to confirm your Google account again; if you signed in with email, zoevo always asks for your password (<b class="ui">Confirm with your password</b>). As a guest, use Delete all data. You can also <a href="data_deletion.html">request deletion by email</a>; our <a href="privacy.html">privacy policy</a> explains what’s stored.</p></div>
   </section>
 
   <p class="part-end"><a href="#top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="img/icons.svg#i-arrow-back"/></svg>Back to top</a></p>
@@ -1895,7 +1904,7 @@
     <h3 id="faq-account-t"><i class="dot d-purple"></i>Account, zoevo+ and data</h3>
     <details class="qa">
       <summary>Do I need an account?</summary>
-      <div class="qa-body"><p>No. Guest mode is complete but isn’t synced: your data stays on the device unless you export a backup file, which needs zoevo+. Signing in with Apple or Google adds automatic backup and sync. On Android, buying zoevo+, redeeming codes and restoring purchases need a sign-in; on iPhone and iPad you can buy and restore without one. The free trial never needs one.</p></div>
+      <div class="qa-body"><p>No. Guest mode is complete but isn’t synced: your data stays on the device unless you export a backup file, which needs zoevo+. Signing in with Apple, Google or email adds automatic backup and sync. On Android, buying zoevo+, redeeming codes and restoring purchases need a sign-in; on iPhone and iPad you can buy and restore without one. The free trial never needs one.</p></div>
     </details>
     <details class="qa">
       <summary>My guest data disappeared after I signed in.</summary>

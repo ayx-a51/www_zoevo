@@ -1040,13 +1040,21 @@
     <h3 id="concept-account-t">Cuenta, modo invitado y sincronización<a class="hash" href="#concept-account" aria-hidden="true" tabindex="-1">#</a></h3>
     <div class="cards">
       <div><h4>Invitado</h4><p class="how">Por defecto</p><p>Todo funciona sin conexión en este dispositivo. La tarjeta de la cuenta dice <b class="ui">Invitado</b>: <q>Sin sincronizar — inicia sesión para hacer una copia de seguridad de tus datos</q>.</p></div>
-      <div><h4>Sesión iniciada con Apple o Google</h4><p class="how">Opcional</p><p>Tus datos se guardan en una copia de seguridad y se sincronizan entre tus dispositivos Android, iPhone y iPad, y todo sigue funcionando sin conexión. Para eliminar datos, eliminar tu cuenta, exportar o importar una copia de seguridad y comprar, necesitas conexión.</p></div>
+      <div><h4>Sesión iniciada con Apple, Google o correo electrónico</h4><p class="how">Opcional</p><p>Tus datos se guardan en una copia de seguridad y se sincronizan entre tus dispositivos Android, iPhone y iPad, y todo sigue funcionando sin conexión. Para eliminar datos, eliminar tu cuenta, exportar o importar una copia de seguridad y comprar, necesitas conexión.</p></div>
     </div>
-    <h4>Apple o Google</h4>
+    <h4>Apple, Google o correo electrónico</h4>
     <ul>
-      <li><b class="ui">Iniciar sesión</b> ofrece las dos opciones: primero Apple en el iPhone y el iPad, primero Google en Android. En Android, iniciar sesión con Apple requiere zoevo 1.1.0 o posterior.</li>
-      <li>Supongamos que inicias sesión con Apple y tu correo electrónico ya tiene una cuenta de zoevo con la que inicias sesión con Google. zoevo te dice <b class="ui">Ya tienes una cuenta</b>. Toca <b class="ui">Continuar con Google</b>: Apple se añade a esa cuenta y, desde entonces, los dos la abren, con todos tus datos y zoevo+. Al revés funciona igual. En Android, esto requiere zoevo 1.1.0 o posterior.</li>
-      <li>Con <b class="ui">Ocultar mi correo electrónico</b> de Apple, Apple le da a zoevo una dirección privada, así que zoevo crea una cuenta aparte, que no se puede asociar a una cuenta de Google existente.</li>
+      <li><b class="ui">Iniciar sesión</b> ofrece Apple y Google, primero Apple en el iPhone y el iPad y primero Google en Android, y, desde la versión 1.5.0, debajo de ellos, <b class="ui">Iniciar sesión con correo</b>. En Android, iniciar sesión con Apple requiere zoevo 1.1.0 o posterior.</li>
+      <li>Supongamos que inicias sesión con Apple y tu correo electrónico ya tiene una cuenta de zoevo. zoevo te dice <b class="ui">Ya tienes una cuenta</b> y te ofrece las otras formas de abrirla: <b class="ui">Continuar con Google</b> y, desde la versión 1.5.0, <b class="ui">Continuar con correo electrónico</b>. Ábrela como la creaste: una vez dentro, Apple se añade a esa cuenta y, desde entonces, los dos la abren, con todos tus datos y zoevo+. Si inicias sesión con Google, funciona igual. En Android, esto requiere zoevo 1.1.0 o posterior.</li>
+      <li>Con <b class="ui">Ocultar mi correo electrónico</b> de Apple, Apple le da a zoevo una dirección privada, así que zoevo crea una cuenta aparte, que no se puede asociar a una cuenta existente con tu dirección real.</li>
+    </ul>
+    <h4>Correo electrónico y contraseña</h4>
+    <ul>
+      <li><b class="ui">Iniciar sesión con correo</b> abre una pantalla con <b class="ui">Iniciar sesión</b>, para una cuenta que ya tienes, y <b class="ui">Crear cuenta</b>, para una nueva con tu dirección de correo electrónico y una contraseña que eliges tú. <b class="ui">¿Has olvidado la contraseña?</b> te envía por correo un enlace para elegir una contraseña nueva.</li>
+      <li>Una cuenta nueva recibe un correo con un enlace para confirmar la dirección. Confirmarla es opcional: la sincronización, zoevo+ y las compras funcionan mientras tanto. Hasta que la confirmes, los Ajustes muestran en <b class="ui">CUENTA</b> la tarjeta <b class="ui">Confirma tu correo electrónico</b>, con <b class="ui">Reenviar</b> y <b class="ui">Ya la he confirmado</b>.</li>
+      <li><b class="ui">Cambiar contraseña</b>, también en <b class="ui">CUENTA</b>, te pide primero tu contraseña actual.</li>
+      <li>Si tu dirección ya tiene una cuenta de zoevo, <b class="ui">Crear cuenta</b> te lo indica: toca <b class="ui">Iniciar sesión</b> y usa la contraseña de esa cuenta, o inicia sesión con Google o Apple si la creaste así.</li>
+      <li>Los dos correos llegan desde noreply@zoevo-a51.firebaseapp.com, en el idioma de la app, y sus enlaces abren una página en zoevo-a51.firebaseapp.com. Si alguno no llega, mira en la carpeta de spam.</li>
     </ul>
     <h4>La primera vez que inicias sesión</h4>
     <ul>
@@ -1206,10 +1214,11 @@
     <ol class="steps-ol">
       <li>Toca el icono de la persona, arriba a la derecha, para abrir los Ajustes. En una ventana pequeña, usa <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-more-vert"/></svg> › <b class="ui">Cuenta</b>.</li>
       <li>En <b class="ui">CUENTA</b>, toca <b class="ui">Iniciar sesión</b>, elige <b class="ui">Iniciar sesión con Apple</b> o <b class="ui">Iniciar sesión con Google</b> y termina en la pantalla de Apple o de Google. En Android, las versiones de zoevo anteriores a la 1.1.0 van directamente a Google.</li>
+      <li>Desde la versión 1.5.0 puedes elegir en su lugar <b class="ui">Iniciar sesión con correo</b>: escribe tu dirección de correo electrónico y tu contraseña y toca <b class="ui">Iniciar sesión</b>, o cambia a <b class="ui">Crear cuenta</b> para crear con ellas una cuenta nueva. Una cuenta nueva recibe un correo con un enlace para confirmar la dirección; mientras tanto, todo funciona.</li>
       <li>Vuelves a la pantalla principal con «Sesión iniciada» y tu nombre o tu dirección de correo electrónico.</li>
-      <li>En otro dispositivo, ya sea Android, iPhone o iPad, instala zoevo e inicia sesión con la misma cuenta de Apple o de Google.</li>
+      <li>En otro dispositivo, ya sea Android, iPhone o iPad, instala zoevo e inicia sesión de la misma forma: con la misma cuenta de Apple o de Google, o con la misma dirección de correo electrónico y la misma contraseña.</li>
     </ol>
-    <div class="note"><p class="lbl">Atención</p><p>Si esa cuenta ya tiene datos de zoevo, verás esos datos y no tus datos de invitado. Los datos de invitado se quedan en este dispositivo y vuelven a aparecer cuando tocas <b class="ui">Cerrar sesión</b>. El modo de visualización, la apariencia y el idioma se eligen por dispositivo, así que configúralos en cada uno. Con <b class="ui">Ocultar mi correo electrónico</b> de Apple, zoevo solo recibe una dirección privada, así que crea una cuenta aparte; iniciar sesión con Google no abrirá esa cuenta.</p></div>
+    <div class="note"><p class="lbl">Atención</p><p>Si esa cuenta ya tiene datos de zoevo, verás esos datos y no tus datos de invitado. Los datos de invitado se quedan en este dispositivo y vuelven a aparecer cuando tocas <b class="ui">Cerrar sesión</b>. El modo de visualización, la apariencia y el idioma se eligen por dispositivo, así que configúralos en cada uno. Con <b class="ui">Ocultar mi correo electrónico</b> de Apple, zoevo solo recibe una dirección privada, así que crea una cuenta aparte; iniciar sesión con Google o con tu dirección de correo electrónico no abrirá esa cuenta. ¿Has olvidado la contraseña? Toca <b class="ui">¿Has olvidado la contraseña?</b> en la pantalla de correo electrónico para recibir un enlace con el que elegir una nueva.</p></div>
   </section>
 
   <section class="topic tx" id="howto-create-daily" aria-labelledby="howto-create-daily-t">
@@ -1691,7 +1700,7 @@
       <div>
         <h4>Suscribirte en Android</h4>
         <ol>
-          <li>En la pantalla de zoevo+, en <b class="ui">Es necesario iniciar sesión</b>, toca <b class="ui">Iniciar sesión con Google</b> (o, desde zoevo 1.1.0, <b class="ui">Iniciar sesión con Apple</b>).</li>
+          <li>En la pantalla de zoevo+, en <b class="ui">Es necesario iniciar sesión</b>, toca <b class="ui">Iniciar sesión con Google</b> (o, desde zoevo 1.1.0, <b class="ui">Iniciar sesión con Apple</b>; desde zoevo 1.5.0, <b class="ui">Iniciar sesión con correo</b>).</li>
           <li>En <b class="ui">Elige un plan</b>, elige <b class="ui">Mensual</b> o <b class="ui">Anual</b> y completa la compra en Google Play.</li>
         </ol>
       </div>
@@ -1750,7 +1759,7 @@
       <li>Escribe <b class="ui">ELIMINAR</b> para activar el botón y luego toca <b class="ui">Eliminar</b>.</li>
       <li>zoevo dice <q>Cronología eliminada.</q>, <q>Se han eliminado todos los datos.</q> o <q>Cuenta eliminada.</q> Si algo no se puede eliminar, muestra un error y se detiene ahí. Lo que no se ha eliminado se queda, y tu cuenta también, así que puedes volver a intentarlo.</li>
     </ol>
-    <div class="note"><p class="lbl">Atención</p><p>Si has iniciado sesión, eliminar requiere conexión a internet. Para eliminar tu cuenta, Apple te pide que confirmes que eres tú si iniciaste sesión con Apple; si iniciaste sesión con Google, puede que tengas que volver a confirmar tu cuenta de Google. En modo invitado, usa «Eliminar todos los datos». También puedes <a href="eliminacion-datos.html">solicitar la eliminación por correo electrónico</a>; nuestra <a href="privacidad.html">política de privacidad</a> explica qué se guarda.</p></div>
+    <div class="note"><p class="lbl">Atención</p><p>Si has iniciado sesión, eliminar requiere conexión a internet. Para eliminar tu cuenta, Apple te pide que confirmes que eres tú si iniciaste sesión con Apple; si iniciaste sesión con Google, puede que tengas que volver a confirmar tu cuenta de Google; si iniciaste sesión con correo electrónico, zoevo siempre te pide la contraseña (<b class="ui">Confirma con tu contraseña</b>). En modo invitado, usa «Eliminar todos los datos». También puedes <a href="eliminacion-datos.html">solicitar la eliminación por correo electrónico</a>; nuestra <a href="privacidad.html">política de privacidad</a> explica qué se guarda.</p></div>
   </section>
 
   <p class="part-end"><a href="#top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-arrow-back"/></svg>Volver arriba</a></p>
@@ -1895,7 +1904,7 @@
     <h3 id="faq-account-t"><i class="dot d-purple"></i>Cuenta, zoevo+ y datos</h3>
     <details class="qa">
       <summary>¿Necesito una cuenta?</summary>
-      <div class="qa-body"><p>No. El modo invitado está completo, pero no se sincroniza: tus datos se quedan en el dispositivo a menos que exportes un archivo de copia de seguridad, lo que requiere zoevo+. Iniciar sesión con Apple o Google añade la copia de seguridad automática y la sincronización. En Android, para comprar zoevo+, canjear códigos y restaurar compras hay que iniciar sesión; en el iPhone y el iPad puedes comprar y restaurar sin hacerlo. La prueba gratuita nunca lo requiere.</p></div>
+      <div class="qa-body"><p>No. El modo invitado está completo, pero no se sincroniza: tus datos se quedan en el dispositivo a menos que exportes un archivo de copia de seguridad, lo que requiere zoevo+. Iniciar sesión con Apple, Google o correo electrónico añade la copia de seguridad automática y la sincronización. En Android, para comprar zoevo+, canjear códigos y restaurar compras hay que iniciar sesión; en el iPhone y el iPad puedes comprar y restaurar sin hacerlo. La prueba gratuita nunca lo requiere.</p></div>
     </details>
     <details class="qa">
       <summary>Mis datos de invitado han desaparecido al iniciar sesión.</summary>

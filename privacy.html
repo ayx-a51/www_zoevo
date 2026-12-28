@@ -69,7 +69,7 @@
   <div class="wrap">
     <p class="kicker"><i class="dot d-green"></i><span class="n">Legal</span>zoevo for Android, iPhone and iPad</p>
     <h1 id="page-title">Privacy policy</h1>
-    <p class="updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
+    <p class="updated">Last updated <time datetime="2026-12-28">28 December 2026</time></p>
     <p class="lead">zoevo is a habit, focus and routine tracker. It works without an account, carries no ads, doesn&rsquo;t measure how you use it, and keeps what you track to itself. This page sets out exactly what is stored, where, and how to delete it.</p>
     <ul class="glance" role="list">
       <li><span class="chip-tile c-teal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg></span><span><b>Works without an account</b><span class="t">As a guest, nothing you track is sent to us.</span></span></li>
@@ -87,7 +87,7 @@
     <ol role="list">
       <li><a href="#who">Who we are</a></li>
       <li><a href="#guest">Without an account</a></li>
-      <li><a href="#account">With an Apple or Google account</a></li>
+      <li><a href="#account">With an account</a></li>
       <li><a href="#plus">zoevo+ and purchases</a></li>
       <li><a href="#backup">Backup files</a></li>
       <li><a href="#services">Services we use</a></li>
@@ -126,15 +126,19 @@
     </section>
 
     <section aria-labelledby="account">
-      <h2 id="account">Signing in with Apple or Google</h2>
-      <p>Signing in is optional. It backs up your data and keeps it in sync across your devices. On iPhone and iPad you can sign in with Apple or Google. On Android you sign in with Google and, from version 1.1.0, with Apple too.</p>
+      <h2 id="account">Signing in with Apple, Google or email</h2>
+      <p>Signing in is optional. It backs up your data and keeps it in sync across your devices. On iPhone and iPad you can sign in with Apple or Google. On Android you sign in with Google and, from version 1.1.0, with Apple too. From version 1.5.0 you can also sign in with an email address and a password, on Android, iPhone and iPad alike.</p>
 
       <h3>What your Google account shares</h3>
       <p>zoevo uses Google Sign-In with Firebase Authentication. Google passes on your <strong>email address</strong>, your <strong>name</strong>, a <strong>link to your profile picture</strong> and your Google account ID. Firebase keeps them with a random zoevo user ID and the dates the account was created and last signed in. The app shows your name and email in its settings and keeps a small copy of your profile picture on the device, so it still appears offline; that copy is removed when you sign out. We never see your Google password.</p>
 
       <h3>What your Apple Account shares</h3>
       <p>zoevo uses Sign in with Apple through Firebase Authentication. The first time you sign in, Apple asks what to share: your <strong>name</strong>, and your <strong>email address</strong> or, if you choose Hide My Email, a <strong>private relay address</strong> that Apple forwards to your own. Apple passes on what you choose, together with the account ID it uses for you in zoevo. Firebase keeps them with a random zoevo user ID and the dates the account was created and last signed in. Apple shares no profile picture, and we never see your Apple Account password.</p>
-      <p>If you sign in with Apple and with Google under the same email address, zoevo can link both to one account, so either one opens it.</p>
+
+      <h3 id="email-sign-in">Signing in with email</h3>
+      <p>zoevo uses Firebase Authentication&rsquo;s Email/Password sign-in. Firebase keeps your <strong>email address</strong>, your <strong>password</strong> as a salted hash (never the password itself), whether you have <strong>confirmed the address</strong>, a random zoevo user ID and the dates the account was created and last signed in. zoevo doesn&rsquo;t store the password, and we never see it. Such an account has no name and no profile picture.</p>
+      <p>For an email account, Firebase sends emails for zoevo: right after you create the account (and again if you ask for it in Settings), a link to confirm your address, and, when you tap <span class="ui">Forgot password?</span>, a link to choose a new password. They come from noreply@zoevo-a51.firebaseapp.com in the app&rsquo;s language, and their links open Firebase&rsquo;s own page on zoevo-a51.firebaseapp.com. zoevo itself sends no emails and has no pages of its own for this. Confirming the address is optional: everything works while it is unconfirmed, including sync, zoevo+ and purchases.</p>
+      <p>If you sign in with Apple or Google and your email address already has a zoevo account, zoevo asks you to open that account the way you made it: with Apple, Google or its password. The way you just tried is then added to it, so both open the same account. Firebase may also link Apple or Google to an email account by itself when the address matches. A new email account can&rsquo;t be created for an address that already has a zoevo account. With Hide My Email, Apple gives zoevo a different address, so that account stays separate.</p>
 
       <h3>What your account stores</h3>
       <p>While you are signed in, your data is saved in Google Cloud Firestore under your user ID instead of only on the device:</p>
@@ -157,7 +161,7 @@
           </thead>
           <tbody role="rowgroup">
             <tr role="row"><th scope="row" role="rowheader">Sources, goals, routines, history, settings</th><td role="cell" data-label="As a guest">On your device, and in your device backup if that&rsquo;s on</td><td role="cell" data-label="Signed in">In your account, with a copy on your device</td></tr>
-            <tr role="row"><th scope="row" role="rowheader">Email, name, profile picture link</th><td role="cell" data-label="As a guest">Not collected</td><td role="cell" data-label="Signed in">Firebase Authentication; a Google profile picture is also cached on your device</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Email, name, profile picture link</th><td role="cell" data-label="As a guest">Not collected</td><td role="cell" data-label="Signed in">Firebase Authentication (for an email account, only the email address, plus the password as a salted hash); a Google profile picture is also cached on your device</td></tr>
             <tr role="row"><th scope="row" role="rowheader">zoevo+ status</th><td role="cell" data-label="As a guest">Trial dates on your device; for an App Store purchase, a record on our server that names no account</td><td role="cell" data-label="Signed in">In your account</td></tr>
           </tbody>
         </table>
@@ -194,7 +198,7 @@
       <h2 id="backup">Backup files</h2>
       <p>Under <span class="ui">Settings</span> &rsaquo; <span class="ui">Offline backup</span> you can save all your zoevo data to a single file (with zoevo+) and import such a file again later, on the same device or another one, Android, iPhone or iPad (free for everyone).</p>
       <ul>
-        <li><strong>What&rsquo;s in it:</strong> your sources, goals, routines, their history and your week-planning settings, as described in <a href="#guest">Using zoevo without an account</a> and <a href="#account">Signing in with Apple or Google</a>. It doesn&rsquo;t contain your email, name or profile picture, your zoevo+ status, the trial record, promo codes or the device&rsquo;s display settings.</li>
+        <li><strong>What&rsquo;s in it:</strong> your sources, goals, routines, their history and your week-planning settings, as described in <a href="#guest">Using zoevo without an account</a> and <a href="#account">Signing in with Apple, Google or email</a>. It doesn&rsquo;t contain your email, name or profile picture, your zoevo+ status, the trial record, promo codes or the device&rsquo;s display settings.</li>
         <li><strong>Where it goes:</strong> wherever you choose: in Android&rsquo;s own save dialog, for example your phone&rsquo;s storage or a cloud drive, or on iPhone and iPad in the Files dialog, for example On My iPhone or iCloud Drive. zoevo writes the file only there and never sends it to us. The file isn&rsquo;t encrypted, so anyone who can open it can read your data: keep it somewhere private.</li>
         <li><strong>Importing</strong> replaces all the data currently in zoevo, on the device or, if you&rsquo;re signed in, in your account, with the contents of the file you pick in Android&rsquo;s file dialog or the Files dialog. zoevo reads only that one file.</li>
       </ul>
@@ -203,7 +207,7 @@
     <section aria-labelledby="services">
       <h2 id="services">Services we rely on</h2>
       <ul>
-        <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore and Cloud Functions): sign-in and your synced data once you sign in, and the server that checks zoevo+ purchases and promo codes and receives Apple&rsquo;s notices about App Store subscriptions. The server runs in Google&rsquo;s Zurich region (europe-west6).</li>
+        <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore and Cloud Functions): sign-in and your synced data once you sign in, and the server that checks zoevo+ purchases and promo codes and receives Apple&rsquo;s notices about App Store subscriptions. The server runs in Google&rsquo;s Zurich region (europe-west6). For an email account, Firebase Authentication also sends the emails that confirm its address and reset its password (see <a href="#email-sign-in">Signing in with email</a>).</li>
         <li><strong>Firebase App Check</strong>, with Google Play Integrity on Android (from version 1.1.0) and Apple&rsquo;s App Attest on iPhone and iPad: Google Play or Apple vouches that the app is a genuine copy of zoevo, so our server and database can check where requests come from. It runs when zoevo starts, also without an account, and sends nothing you track.</li>
         <li><strong>Google Sign-In</strong>: signing in with your Google account.</li>
         <li><strong>Sign in with Apple</strong> (Apple): signing in with your Apple Account, on iPhone and iPad and, from version 1.1.0, on Android.</li>
@@ -244,7 +248,7 @@
 
     <section aria-labelledby="security">
       <h2 id="security">Security</h2>
-      <p>Synced data is encrypted on its way to Google (HTTPS), and Google stores it encrypted. The database rules let a signed-in user read and write only their own records. Guest data lives in the app&rsquo;s private storage, which other apps can&rsquo;t read.</p>
+      <p>Synced data is encrypted on its way to Google (HTTPS), and Google stores it encrypted. Firebase Authentication keeps passwords only as salted hashes. The database rules let a signed-in user read and write only their own records. Guest data lives in the app&rsquo;s private storage, which other apps can&rsquo;t read.</p>
     </section>
 
     <section aria-labelledby="retention">
@@ -254,7 +258,7 @@
       <div class="note">
         <p><strong>Delete account</strong> removes your synced data and your sign-in. It doesn&rsquo;t cancel zoevo+: cancel a Google Play subscription in the Play Store under Payments &amp; subscriptions, and an App Store subscription in your Apple Account settings (in the Settings app, tap your name, then Subscriptions).</p>
       </div>
-      <p>If you signed in with Apple, Apple asks you to confirm the deletion, and once you have, zoevo revokes the tokens Apple issued to it for your account.</p>
+      <p>If you signed in with Apple, Apple asks you to confirm the deletion, and once you have, zoevo revokes the tokens Apple issued to it for your account. If you signed in with email, zoevo always asks for your password before it deletes the account.</p>
       <p>When an account is deleted, in the app or by us at your request, our server deletes its zoevo+ data with it: the account&rsquo;s zoevo+ status, the start of its trial, the promo codes it redeemed and the counts of its recent purchase and code checks. Only the purchase records stay, without the account. For each Google Play purchase and App Store subscription the account held, they keep the purchase token or the transaction IDs Apple issues, the plan, its status and dates, and the day the account was deleted. The account&rsquo;s user ID is taken out of them, and so is the code worked out from it, though Apple&rsquo;s notices about an App Store subscription that still renews bring that code back. They stay because the subscription goes on until you cancel it in Google Play or the App Store: its renewals and refunds still reach our server, one purchase still unlocks only one account, and if you ask us, we can move the subscription to a new account. They hold no name, no email address and nothing you tracked.</p>
       <p>Requests by email are completed within <strong>5 business days</strong>. Our own server backups may be kept securely for up to <strong>365 days</strong> for operational reasons.</p>
     </section>

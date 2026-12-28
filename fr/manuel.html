@@ -1040,13 +1040,21 @@
     <h3 id="concept-account-t">Compte, mode invité et synchronisation<a class="hash" href="#concept-account" aria-hidden="true" tabindex="-1">#</a></h3>
     <div class="cards">
       <div><h4>Invité</h4><p class="how">Par défaut</p><p>Tout fonctionne hors ligne sur cet appareil. La carte du compte indique <b class="ui">Invité</b>&nbsp;: <q>Non synchronisé — connectez-vous pour sauvegarder vos données</q>.</p></div>
-      <div><h4>Connecté avec Apple ou Google</h4><p class="how">Facultatif</p><p>Vos données sont sauvegardées et synchronisées entre vos appareils Android, iPhone et iPad, et tout continue de fonctionner hors ligne. Supprimer des données, supprimer votre compte, exporter ou importer une sauvegarde et acheter nécessitent une connexion.</p></div>
+      <div><h4>Connecté avec Apple, avec Google ou par e-mail</h4><p class="how">Facultatif</p><p>Vos données sont sauvegardées et synchronisées entre vos appareils Android, iPhone et iPad, et tout continue de fonctionner hors ligne. Supprimer des données, supprimer votre compte, exporter ou importer une sauvegarde et acheter nécessitent une connexion.</p></div>
     </div>
-    <h4>Apple ou Google</h4>
+    <h4>Apple, Google ou e-mail</h4>
     <ul>
-      <li><b class="ui">Se connecter</b> propose les deux&nbsp;: Apple en premier sur iPhone et iPad, Google en premier sur Android. Sur Android, la connexion avec Apple nécessite zoevo 1.1.0 ou une version ultérieure.</li>
-      <li>Imaginons que vous vous connectiez avec Apple et que votre adresse e-mail soit déjà liée à un compte zoevo qui se connecte avec Google. zoevo affiche <b class="ui">Vous avez déjà un compte</b>. Appuyez sur <b class="ui">Continuer avec Google</b>&nbsp;: Apple est ajouté à ce compte, et dès lors les deux l’ouvrent, avec toutes vos données et zoevo+. Cela fonctionne de la même façon dans l’autre sens. Sur Android, il faut pour cela zoevo 1.1.0 ou une version ultérieure.</li>
-      <li>Avec <b class="ui">Masquer mon adresse e-mail</b> d’Apple, Apple donne à zoevo une adresse privée&nbsp;: zoevo crée donc un compte distinct, qui ne peut pas être associé à un compte Google existant.</li>
+      <li><b class="ui">Se connecter</b> propose Apple et Google, Apple en premier sur iPhone et iPad, Google en premier sur Android, et, à partir de la version 1.5.0, <b class="ui">Se connecter par e-mail</b> en dessous. Sur Android, la connexion avec Apple nécessite zoevo 1.1.0 ou une version ultérieure.</li>
+      <li>Imaginons que vous vous connectiez avec Apple et que votre adresse e-mail soit déjà liée à un compte zoevo. zoevo affiche <b class="ui">Vous avez déjà un compte</b> et propose les autres façons de l’ouvrir&nbsp;: <b class="ui">Continuer avec Google</b> et, à partir de la version 1.5.0, <b class="ui">Continuer avec une adresse e-mail</b>. Ouvrez-le comme vous l’avez créé&nbsp;: une fois connecté, Apple est ajouté à ce compte, et dès lors les deux l’ouvrent, avec toutes vos données et zoevo+. Cela fonctionne de la même façon si vous vous connectez avec Google. Sur Android, il faut pour cela zoevo 1.1.0 ou une version ultérieure.</li>
+      <li>Avec <b class="ui">Masquer mon adresse e-mail</b> d’Apple, Apple donne à zoevo une adresse privée&nbsp;: zoevo crée donc un compte distinct, qui ne peut pas être associé à un compte existant avec votre vraie adresse.</li>
+    </ul>
+    <h4>E-mail et mot de passe</h4>
+    <ul>
+      <li><b class="ui">Se connecter par e-mail</b> ouvre un écran avec <b class="ui">Se connecter</b>, pour un compte que vous avez déjà, et <b class="ui">Créer un compte</b>, pour en créer un avec votre adresse e-mail et un mot de passe de votre choix. <b class="ui">Mot de passe oublié&nbsp;?</b> vous envoie par e-mail un lien pour choisir un nouveau mot de passe.</li>
+      <li>Un nouveau compte reçoit un e-mail avec un lien pour confirmer l’adresse. La confirmation est facultative&nbsp;: la synchronisation, zoevo+ et les achats fonctionnent en attendant. Tant que vous n’avez pas confirmé, les Paramètres affichent sous <b class="ui">COMPTE</b> la carte <b class="ui">Confirmez votre adresse e-mail</b>, avec <b class="ui">Renvoyer</b> et <b class="ui">C’est fait</b>.</li>
+      <li><b class="ui">Changer le mot de passe</b>, également sous <b class="ui">COMPTE</b>, demande d’abord votre mot de passe actuel.</li>
+      <li>Si votre adresse a déjà un compte zoevo, <b class="ui">Créer un compte</b> vous le signale&nbsp;: appuyez sur <b class="ui">Se connecter plutôt</b> et utilisez le mot de passe de ce compte, ou connectez-vous avec Google ou Apple si vous l’avez créé ainsi.</li>
+      <li>Les deux e-mails proviennent de noreply@zoevo-a51.firebaseapp.com, dans la langue de l’app, et leurs liens ouvrent une page sur zoevo-a51.firebaseapp.com. Si l’un d’eux n’arrive pas, regardez dans vos courriers indésirables.</li>
     </ul>
     <h4>Lors de votre première connexion</h4>
     <ul>
@@ -1206,10 +1214,11 @@
     <ol class="steps-ol">
       <li>Appuyez sur l’icône en forme de personne en haut à droite pour ouvrir les Paramètres. Dans une petite fenêtre, passez par <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-more-vert"/></svg> › <b class="ui">Compte</b>.</li>
       <li>Sous <b class="ui">COMPTE</b>, appuyez sur <b class="ui">Se connecter</b>, choisissez <b class="ui">Se connecter avec Apple</b> ou <b class="ui">Se connecter avec Google</b>, puis terminez sur l’écran d’Apple ou de Google. Sur Android, les versions de zoevo antérieures à 1.1.0 passent directement par Google.</li>
+      <li>À partir de la version 1.5.0, vous pouvez choisir à la place <b class="ui">Se connecter par e-mail</b>&nbsp;: saisissez votre adresse e-mail et votre mot de passe, puis appuyez sur <b class="ui">Se connecter</b>, ou passez à <b class="ui">Créer un compte</b> pour en créer un nouveau. Un nouveau compte reçoit un e-mail avec un lien pour confirmer l’adresse&nbsp;; en attendant, tout fonctionne.</li>
       <li>Vous revenez sur l’écran principal avec «&nbsp;Connexion réussie&nbsp;» et votre nom ou votre adresse e-mail.</li>
-      <li>Sur un autre appareil, qu’il soit Android, iPhone ou iPad, installez zoevo et connectez-vous avec le même compte Apple ou Google.</li>
+      <li>Sur un autre appareil, qu’il soit Android, iPhone ou iPad, installez zoevo et connectez-vous de la même façon&nbsp;: avec le même compte Apple ou Google, ou avec la même adresse e-mail et le même mot de passe.</li>
     </ol>
-    <div class="note"><p class="lbl">Attention</p><p>Si ce compte contient déjà des données zoevo, ce sont elles que vous verrez, et non vos données d’invité. Les données d’invité restent sur cet appareil et réapparaissent quand vous appuyez sur <b class="ui">Se déconnecter</b>. Le mode d’affichage, l’apparence et la langue se règlent par appareil&nbsp;: réglez-les sur chacun. Avec <b class="ui">Masquer mon adresse e-mail</b> d’Apple, zoevo ne reçoit qu’une adresse privée et crée donc un compte distinct&nbsp;; se connecter avec Google n’ouvrira pas celui-ci.</p></div>
+    <div class="note"><p class="lbl">Attention</p><p>Si ce compte contient déjà des données zoevo, ce sont elles que vous verrez, et non vos données d’invité. Les données d’invité restent sur cet appareil et réapparaissent quand vous appuyez sur <b class="ui">Se déconnecter</b>. Le mode d’affichage, l’apparence et la langue se règlent par appareil&nbsp;: réglez-les sur chacun. Avec <b class="ui">Masquer mon adresse e-mail</b> d’Apple, zoevo ne reçoit qu’une adresse privée et crée donc un compte distinct&nbsp;; se connecter avec Google ou avec votre adresse e-mail n’ouvrira pas celui-ci. Mot de passe oublié&nbsp;? Sur l’écran de connexion par e-mail, appuyez sur <b class="ui">Mot de passe oublié&nbsp;?</b> pour recevoir un lien qui permet d’en choisir un nouveau.</p></div>
   </section>
 
   <section class="topic tx" id="howto-create-daily" aria-labelledby="howto-create-daily-t">
@@ -1691,7 +1700,7 @@
       <div>
         <h4>S’abonner sur Android</h4>
         <ol>
-          <li>Sur l’écran zoevo+, sous <b class="ui">Connexion requise</b>, appuyez sur <b class="ui">Se connecter avec Google</b> (ou, à partir de zoevo 1.1.0, <b class="ui">Se connecter avec Apple</b>).</li>
+          <li>Sur l’écran zoevo+, sous <b class="ui">Connexion requise</b>, appuyez sur <b class="ui">Se connecter avec Google</b> (ou, à partir de zoevo 1.1.0, <b class="ui">Se connecter avec Apple</b>&nbsp;; à partir de zoevo 1.5.0, <b class="ui">Se connecter par e-mail</b>).</li>
           <li>Sous <b class="ui">Choisissez une formule</b>, choisissez <b class="ui">Mensuel</b> ou <b class="ui">Annuel</b> et finalisez l’achat dans Google Play.</li>
         </ol>
       </div>
@@ -1750,7 +1759,7 @@
       <li>Saisissez <b class="ui">SUPPRIMER</b> pour activer le bouton, puis appuyez sur <b class="ui">Supprimer</b>.</li>
       <li>zoevo affiche <q>Chronologie supprimée.</q>, <q>Toutes les données ont été supprimées.</q> ou <q>Compte supprimé.</q> Si quelque chose ne peut pas être supprimé, une erreur s’affiche à la place et la suppression s’arrête là. Ce qui n’a pas été supprimé reste en place, votre compte aussi&nbsp;: vous pouvez donc réessayer.</li>
     </ol>
-    <div class="note"><p class="lbl">Attention</p><p>Si vous êtes connecté à un compte, la suppression nécessite une connexion Internet. Pour supprimer votre compte, Apple vous demande de confirmer votre identité si vous vous êtes connecté avec Apple&nbsp;; si vous vous êtes connecté avec Google, il peut vous être demandé de confirmer à nouveau votre compte Google. En mode invité, utilisez Supprimer toutes les données. Vous pouvez aussi <a href="suppression-donnees.html">demander la suppression par e-mail</a>&nbsp;; notre <a href="confidentialite.html">politique de confidentialité</a> explique ce qui est stocké.</p></div>
+    <div class="note"><p class="lbl">Attention</p><p>Si vous êtes connecté à un compte, la suppression nécessite une connexion Internet. Pour supprimer votre compte, Apple vous demande de confirmer votre identité si vous vous êtes connecté avec Apple&nbsp;; si vous vous êtes connecté avec Google, il peut vous être demandé de confirmer à nouveau votre compte Google&nbsp;; si vous vous êtes connecté par e-mail, zoevo vous demande toujours votre mot de passe (<b class="ui">Confirmez avec votre mot de passe</b>). En mode invité, utilisez Supprimer toutes les données. Vous pouvez aussi <a href="suppression-donnees.html">demander la suppression par e-mail</a>&nbsp;; notre <a href="confidentialite.html">politique de confidentialité</a> explique ce qui est stocké.</p></div>
   </section>
 
   <p class="part-end"><a href="#top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="../img/icons.svg#i-arrow-back"/></svg>Retour en haut</a></p>
@@ -1895,7 +1904,7 @@
     <h3 id="faq-account-t"><i class="dot d-purple"></i>Compte, zoevo+ et données</h3>
     <details class="qa">
       <summary>Ai-je besoin d’un compte&nbsp;?</summary>
-      <div class="qa-body"><p>Non. Le mode invité est complet, mais n’est pas synchronisé&nbsp;: vos données restent sur l’appareil, sauf si vous exportez un fichier de sauvegarde, ce qui nécessite zoevo+. Se connecter avec Apple ou Google ajoute la sauvegarde et la synchronisation automatiques. Sur Android, il faut être connecté à un compte pour acheter zoevo+, utiliser des codes et restaurer des achats&nbsp;; sur iPhone et iPad, vous pouvez acheter et restaurer sans compte. L’essai gratuit n’en demande jamais.</p></div>
+      <div class="qa-body"><p>Non. Le mode invité est complet, mais n’est pas synchronisé&nbsp;: vos données restent sur l’appareil, sauf si vous exportez un fichier de sauvegarde, ce qui nécessite zoevo+. Se connecter avec Apple, avec Google ou par e-mail ajoute la sauvegarde et la synchronisation automatiques. Sur Android, il faut être connecté à un compte pour acheter zoevo+, utiliser des codes et restaurer des achats&nbsp;; sur iPhone et iPad, vous pouvez acheter et restaurer sans compte. L’essai gratuit n’en demande jamais.</p></div>
     </details>
     <details class="qa">
       <summary>Mes données d’invité ont disparu après ma connexion.</summary>

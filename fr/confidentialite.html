@@ -69,7 +69,7 @@
   <div class="wrap">
     <p class="kicker"><i class="dot d-green"></i><span class="n">Informations légales</span>zoevo pour Android, iPhone et iPad</p>
     <h1 id="page-title">Politique de confidentialité</h1>
-    <p class="updated">Dernière mise à jour&nbsp;: <time datetime="2026-12-19">19 décembre 2026</time></p>
+    <p class="updated">Dernière mise à jour&nbsp;: <time datetime="2026-12-28">28 décembre 2026</time></p>
     <p class="lead">zoevo est une app de suivi d’habitudes, de concentration et de routines. Elle fonctionne sans compte, n’affiche aucune publicité, ne mesure pas la façon dont vous l’utilisez et garde pour elle ce que vous y suivez. Cette page indique précisément ce qui est stocké, où, et comment le supprimer.</p>
     <ul class="glance" role="list">
       <li><span class="chip-tile c-teal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg></span><span><b>Fonctionne sans compte</b><span class="t">En mode invité, rien de ce que vous suivez ne nous est envoyé.</span></span></li>
@@ -87,7 +87,7 @@
     <ol role="list">
       <li><a href="#who">Qui sommes-nous&nbsp;?</a></li>
       <li><a href="#guest">Sans compte</a></li>
-      <li><a href="#account">Avec un compte Apple ou Google</a></li>
+      <li><a href="#account">Avec un compte</a></li>
       <li><a href="#plus">zoevo+ et achats</a></li>
       <li><a href="#backup">Fichiers de sauvegarde</a></li>
       <li><a href="#services">Services utilisés</a></li>
@@ -126,15 +126,19 @@
     </section>
 
     <section aria-labelledby="account">
-      <h2 id="account">Connexion avec Apple ou Google</h2>
-      <p>La connexion est facultative. Elle sauvegarde vos données et les garde synchronisées entre vos appareils. Sur iPhone et iPad, vous pouvez vous connecter avec Apple ou avec Google. Sur Android, vous vous connectez avec Google et, à partir de la version 1.1.0, aussi avec Apple.</p>
+      <h2 id="account">Connexion avec Apple, avec Google ou par e-mail</h2>
+      <p>La connexion est facultative. Elle sauvegarde vos données et les garde synchronisées entre vos appareils. Sur iPhone et iPad, vous pouvez vous connecter avec Apple ou avec Google. Sur Android, vous vous connectez avec Google et, à partir de la version 1.1.0, aussi avec Apple. À partir de la version 1.5.0, vous pouvez aussi vous connecter avec une adresse e-mail et un mot de passe, sur Android comme sur iPhone et iPad.</p>
 
       <h3>Ce que transmet votre compte Google</h3>
       <p>zoevo utilise Google Sign-In avec Firebase Authentication. Google transmet votre <strong>adresse e-mail</strong>, votre <strong>nom</strong>, un <strong>lien vers votre photo de profil</strong> et l’identifiant de votre compte Google. Firebase les conserve avec un identifiant utilisateur zoevo aléatoire et les dates de création du compte et de dernière connexion. L’app affiche votre nom et votre adresse e-mail dans ses paramètres et conserve une petite copie de votre photo de profil sur l’appareil, pour qu’elle s’affiche aussi hors ligne&nbsp;; cette copie est supprimée lorsque vous vous déconnectez. Nous ne voyons jamais votre mot de passe Google.</p>
 
       <h3>Ce que transmet votre compte Apple</h3>
       <p>zoevo utilise «&nbsp;Se connecter avec Apple&nbsp;» via Firebase Authentication. Lors de votre première connexion, Apple vous demande ce que vous souhaitez partager&nbsp;: votre <strong>nom</strong>, et votre <strong>adresse e-mail</strong> ou, si vous choisissez «&nbsp;Masquer mon adresse e-mail&nbsp;», une <strong>adresse de relais privée</strong> qu’Apple fait suivre vers la vôtre. Apple transmet ce que vous avez choisi, avec l’identifiant de compte qu’Apple utilise pour vous dans zoevo. Firebase les conserve avec un identifiant utilisateur zoevo aléatoire et les dates de création du compte et de dernière connexion. Apple ne transmet aucune photo de profil, et nous ne voyons jamais le mot de passe de votre compte Apple.</p>
-      <p>Si vous vous connectez avec Apple et avec Google sous la même adresse e-mail, zoevo peut associer les deux à un seul compte, que l’un comme l’autre permet alors d’ouvrir.</p>
+
+      <h3 id="email-sign-in">Connexion par e-mail</h3>
+      <p>zoevo utilise pour cela la connexion par adresse e-mail et mot de passe de Firebase Authentication. Firebase conserve votre <strong>adresse e-mail</strong>, votre <strong>mot de passe</strong> sous forme de hachage salé (jamais le mot de passe lui-même), le fait que vous ayez <strong>confirmé l’adresse</strong> ou non, un identifiant utilisateur zoevo aléatoire et les dates de création du compte et de dernière connexion. zoevo n’enregistre pas le mot de passe, et nous ne le voyons jamais. Un tel compte n’a ni nom ni photo de profil.</p>
+      <p>Pour un compte avec mot de passe, Firebase envoie des e-mails pour zoevo&nbsp;: juste après la création du compte (et de nouveau si vous le demandez dans les Paramètres), un lien pour confirmer votre adresse, et, lorsque vous appuyez sur <span class="ui">Mot de passe oublié&nbsp;?</span>, un lien pour choisir un nouveau mot de passe. Ils proviennent de noreply@zoevo-a51.firebaseapp.com, dans la langue de l’app, et leurs liens ouvrent une page propre à Firebase, sur zoevo-a51.firebaseapp.com. zoevo n’envoie aucun e-mail de son côté et n’a pas de pages propres pour cela. La confirmation de l’adresse est facultative&nbsp;: tout fonctionne tant qu’elle n’est pas confirmée, y compris la synchronisation, zoevo+ et les achats.</p>
+      <p>Si vous vous connectez avec Apple ou Google et que votre adresse e-mail a déjà un compte zoevo, zoevo vous demande d’ouvrir ce compte comme vous l’avez créé&nbsp;: avec Apple, avec Google ou avec son mot de passe. La méthode que vous venez d’essayer y est ensuite ajoutée, et les deux ouvrent le même compte. Firebase peut aussi associer de lui-même Apple ou Google à un compte avec mot de passe lorsque l’adresse correspond. Un nouveau compte avec mot de passe ne peut pas être créé pour une adresse qui a déjà un compte zoevo. Avec «&nbsp;Masquer mon adresse e-mail&nbsp;», Apple donne à zoevo une autre adresse&nbsp;: ce compte reste donc distinct.</p>
 
       <h3>Ce que votre compte stocke</h3>
       <p>Tant que vous êtes connecté, vos données sont enregistrées dans Google Cloud Firestore sous votre identifiant utilisateur, et non plus seulement sur l’appareil&nbsp;:</p>
@@ -157,7 +161,7 @@
           </thead>
           <tbody role="rowgroup">
             <tr role="row"><th scope="row" role="rowheader">Sources, objectifs, routines, historique, paramètres</th><td role="cell" data-label="En mode invité">Sur votre appareil, et dans la sauvegarde de votre appareil si elle est activée</td><td role="cell" data-label="Connecté">Dans votre compte, avec une copie sur votre appareil</td></tr>
-            <tr role="row"><th scope="row" role="rowheader">Adresse e-mail, nom, lien vers la photo de profil</th><td role="cell" data-label="En mode invité">Non collectés</td><td role="cell" data-label="Connecté">Firebase Authentication&nbsp;; une photo de profil Google est aussi mise en cache sur votre appareil</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Adresse e-mail, nom, lien vers la photo de profil</th><td role="cell" data-label="En mode invité">Non collectés</td><td role="cell" data-label="Connecté">Firebase Authentication (pour un compte avec mot de passe, uniquement l’adresse e-mail, plus le mot de passe sous forme de hachage salé)&nbsp;; une photo de profil Google est aussi mise en cache sur votre appareil</td></tr>
             <tr role="row"><th scope="row" role="rowheader">Statut zoevo+</th><td role="cell" data-label="En mode invité">Dates de l’essai sur votre appareil&nbsp;; pour un achat sur l’App Store, un enregistrement sur notre serveur qui ne mentionne aucun compte</td><td role="cell" data-label="Connecté">Dans votre compte</td></tr>
           </tbody>
         </table>
@@ -194,7 +198,7 @@
       <h2 id="backup">Fichiers de sauvegarde</h2>
       <p>Dans <span class="ui">Paramètres</span> &rsaquo; <span class="ui">Sauvegarde hors ligne</span>, vous pouvez enregistrer toutes vos données zoevo dans un seul fichier (avec zoevo+) et importer plus tard un tel fichier, sur le même appareil ou sur un autre, Android, iPhone ou iPad (gratuit pour tous).</p>
       <ul>
-        <li><strong>Ce qu’il contient&nbsp;:</strong> vos sources, objectifs et routines, leur historique et vos paramètres de planification de la semaine, tels que décrits sous <a href="#guest">Utiliser zoevo sans compte</a> et <a href="#account">Connexion avec Apple ou Google</a>. Il ne contient ni votre adresse e-mail, ni votre nom, ni votre photo de profil, ni votre statut zoevo+, ni l’enregistrement de l’essai, ni les codes promo, ni les paramètres d’affichage de l’appareil.</li>
+        <li><strong>Ce qu’il contient&nbsp;:</strong> vos sources, objectifs et routines, leur historique et vos paramètres de planification de la semaine, tels que décrits sous <a href="#guest">Utiliser zoevo sans compte</a> et <a href="#account">Connexion avec Apple, avec Google ou par e-mail</a>. Il ne contient ni votre adresse e-mail, ni votre nom, ni votre photo de profil, ni votre statut zoevo+, ni l’enregistrement de l’essai, ni les codes promo, ni les paramètres d’affichage de l’appareil.</li>
         <li><strong>Où il est enregistré&nbsp;:</strong> là où vous le décidez, dans la boîte de dialogue d’enregistrement d’Android, par exemple dans la mémoire de votre téléphone ou sur un espace de stockage en ligne, ou, sur iPhone et iPad, dans la boîte de dialogue Fichiers, par exemple Sur mon iPhone ou iCloud Drive. zoevo écrit le fichier uniquement à cet endroit et ne nous l’envoie jamais. Le fichier n’est pas chiffré, donc toute personne qui peut l’ouvrir peut lire vos données&nbsp;: gardez-le dans un endroit privé.</li>
         <li><strong>L’importation</strong> remplace toutes les données actuellement présentes dans zoevo, sur l’appareil ou, si vous êtes connecté, dans votre compte, par le contenu du fichier que vous choisissez dans la boîte de dialogue de fichiers d’Android ou dans la boîte de dialogue Fichiers. zoevo lit uniquement ce fichier-là.</li>
       </ul>
@@ -203,7 +207,7 @@
     <section aria-labelledby="services">
       <h2 id="services">Les services sur lesquels nous nous appuyons</h2>
       <ul>
-        <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore et Cloud Functions)&nbsp;: la connexion et vos données synchronisées une fois que vous êtes connecté, ainsi que le serveur qui vérifie les achats zoevo+ et les codes promo et reçoit les notifications d’Apple concernant les abonnements App Store. Le serveur fonctionne dans la région Zurich de Google (europe-west6).</li>
+        <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore et Cloud Functions)&nbsp;: la connexion et vos données synchronisées une fois que vous êtes connecté, ainsi que le serveur qui vérifie les achats zoevo+ et les codes promo et reçoit les notifications d’Apple concernant les abonnements App Store. Le serveur fonctionne dans la région Zurich de Google (europe-west6). Pour un compte avec mot de passe, Firebase Authentication envoie aussi les e-mails qui permettent d’en confirmer l’adresse et d’en réinitialiser le mot de passe (voir <a href="#email-sign-in">Connexion par e-mail</a>).</li>
         <li><strong>Firebase App Check</strong>, avec Google Play Integrity sur Android (à partir de la version 1.1.0) et App Attest d’Apple sur iPhone et iPad&nbsp;: Google Play ou Apple atteste que l’app est une copie authentique de zoevo, afin que notre serveur et notre base de données puissent vérifier d’où viennent les requêtes. App Check s’exécute au démarrage de zoevo, même sans compte, et n’envoie rien de ce que vous suivez.</li>
         <li><strong>Google Sign-In</strong>&nbsp;: la connexion avec votre compte Google.</li>
         <li><strong>Se connecter avec Apple</strong> (Apple)&nbsp;: la connexion avec votre compte Apple, sur iPhone et iPad et, à partir de la version 1.1.0, sur Android.</li>
@@ -244,7 +248,7 @@
 
     <section aria-labelledby="security">
       <h2 id="security">Sécurité</h2>
-      <p>Les données synchronisées sont chiffrées pendant leur transfert vers Google (HTTPS), et Google les stocke sous forme chiffrée. Les règles de la base de données ne permettent à un utilisateur connecté de lire et d’écrire que ses propres enregistrements. Les données en mode invité se trouvent dans le stockage privé de l’app, que les autres apps ne peuvent pas lire.</p>
+      <p>Les données synchronisées sont chiffrées pendant leur transfert vers Google (HTTPS), et Google les stocke sous forme chiffrée. Firebase Authentication ne conserve les mots de passe que sous forme de hachages salés. Les règles de la base de données ne permettent à un utilisateur connecté de lire et d’écrire que ses propres enregistrements. Les données en mode invité se trouvent dans le stockage privé de l’app, que les autres apps ne peuvent pas lire.</p>
     </section>
 
     <section aria-labelledby="retention">
@@ -254,7 +258,7 @@
       <div class="note">
         <p><strong>Supprimer le compte</strong> supprime vos données synchronisées et votre compte de connexion. Cela ne résilie pas zoevo+&nbsp;: résiliez un abonnement Google Play dans le Play Store, sous Paiements et abonnements, et un abonnement App Store dans les réglages de votre compte Apple (dans l’app Réglages, appuyez sur votre nom, puis sur Abonnements).</p>
       </div>
-      <p>Si vous vous êtes connecté avec Apple, Apple vous demande de confirmer la suppression et, une fois que vous l’avez fait, zoevo révoque les jetons qu’Apple lui a délivrés pour votre compte.</p>
+      <p>Si vous vous êtes connecté avec Apple, Apple vous demande de confirmer la suppression et, une fois que vous l’avez fait, zoevo révoque les jetons qu’Apple lui a délivrés pour votre compte. Si vous vous êtes connecté par e-mail, zoevo vous demande toujours votre mot de passe avant de supprimer le compte.</p>
       <p>Lorsqu’un compte est supprimé, dans l’app ou par nous à votre demande, notre serveur supprime aussi ses données zoevo+&nbsp;: le statut zoevo+ du compte, la date de début de son essai, les codes promo qu’il a utilisés et le nombre de ses vérifications récentes d’achats et de codes. Seuls les enregistrements d’achat restent, sans le compte. Pour chaque achat Google Play et chaque abonnement App Store du compte, ils conservent le jeton d’achat ou les identifiants de transaction émis par Apple, la formule, son statut et ses dates, ainsi que le jour de la suppression du compte. L’identifiant utilisateur du compte en est retiré, de même que le code calculé à partir de celui-ci&nbsp;; les notifications d’Apple concernant un abonnement App Store qui continue de se renouveler rapportent toutefois ce code. Ils restent parce que l’abonnement continue jusqu’à ce que vous le résiliiez sur Google Play ou dans l’App Store&nbsp;: ses renouvellements et ses remboursements parviennent toujours à notre serveur, un achat ne débloque toujours qu’un seul compte, et si vous nous le demandez, nous pouvons transférer l’abonnement vers un nouveau compte. Ils ne contiennent ni nom, ni adresse e-mail, ni rien de ce que vous avez suivi.</p>
       <p>Les demandes par e-mail sont traitées dans un délai de <strong>5&nbsp;jours ouvrés</strong>. Nos propres sauvegardes de serveur peuvent être conservées de façon sécurisée jusqu’à <strong>365&nbsp;jours</strong> pour des raisons opérationnelles.</p>
     </section>
