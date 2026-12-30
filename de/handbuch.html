@@ -674,6 +674,7 @@
             </tbody>
           </table>
         </div>
+        <p>Ein Tagesziel kann beim Tippen auf seine Kachel auch eine App öffnen: siehe <a href="#howto-focus-app">Mit einem Tagesziel eine App öffnen</a>.</p>
         <p>Archivierte Elemente sind im Ausführungsmodus ausgeblendet. Ist noch nichts aktiv, lässt dich zoevo im Bearbeitungsmodus, und der Button ist deaktiviert.</p>
       </div>
       <div class="media">
@@ -1323,16 +1324,27 @@
         <ul>
           <li>Bearbeite das Tagesziel und tippe auf den Button nach <b class="ui">App öffnen:</b>. Auf Android wählst du aus den Apps auf deinem Handy.</li>
           <li>Auf iPhone und iPad wählst du aus der Liste bekannter Apps von zoevo, nach Bereichen geordnet oder über <b class="ui">Suchen</b>. iOS verrät zoevo nicht, welche Apps du hast. Deshalb öffnet der Pfeil am Ende einer Zeile (<b class="ui">Testen</b>) die App sofort, damit du siehst, ob es klappt; ein Tippen auf die Zeile wählt sie aus.</li>
-          <li>Für eine App, die nicht auf der Liste steht, tippe auf <b class="ui">Kurzbefehl …</b> und gib den Namen eines Kurzbefehls ein, den du in der App „Kurzbefehle“ mit der Aktion <q>App öffnen</q> angelegt hast. Oder tippe auf <b class="ui">Anderer Link …</b> und gib einen Link ein, der die App öffnet: Kopiere einen in dieser App (Teilen, dann Link kopieren) und tippe auf <b class="ui">Einfügen</b>; damit steht er im Feld. Das Ziel öffnet die App dann genau auf dieser Seite. Beide bieten ebenfalls <b class="ui">Testen</b>.</li>
+          <li>Für eine App, die nicht auf der Liste steht, tippe auf <b class="ui">Kurzbefehl …</b> und folge <a href="#howto-focus-shortcut">den Schritten weiter unten</a>. Oder tippe auf <b class="ui">Anderer Link …</b> und gib einen Link ein, der die App öffnet: Kopiere einen in dieser App (Teilen, dann Link kopieren) und tippe auf <b class="ui">Einfügen</b>; damit steht er im Feld. Das Ziel öffnet die App dann genau auf dieser Seite. Beide bieten ebenfalls <b class="ui">Testen</b>.</li>
           <li><strong>Fokus:</strong> Starte die Session über die Kachel des Ziels, in zoevo oder auf einem Widget. Die App öffnet sich von selbst, und die Session läuft in zoevo weiter. Zurück in zoevo findest du auf dem Timer-Bildschirm einen Button <b class="ui">… öffnen</b> mit dem Namen der App, um wieder dorthin zu wechseln.</li>
           <li><strong>Zähler:</strong> Ein Tippen auf die Kachel des Ziels, in zoevo oder auf einem Widget, öffnet die App, statt 1 dazuzuzählen. Zurück in zoevo wirst du gefragt, ob du es gemacht hast: <b class="ui">Ja</b> zählt 1 dazu, für den Tag des Tippens, <b class="ui">Noch nicht</b> zählt nichts. Das gilt für jedes Tippen. Hat dein Handy zoevo in der Zwischenzeit geschlossen, kommt die Frage, wenn du zoevo das nächste Mal öffnest.</li>
           <li>Bei einem Maximum-Ziel zählt das Tippen sofort 1 dazu und öffnet die App, ohne zu fragen. Das <b class="ui">+1</b> einer Erinnerung und der Kurzbefehl <b class="ui">Tally um 1 erhöhen</b> zählen sofort 1 dazu und öffnen nichts.</li>
           <li><strong>Stoppuhr:</strong> Startest du sie über die Kachel des Ziels, in zoevo oder auf einem Widget, oder mit <b class="ui">Start</b> in einer Erinnerung, öffnet sich die App. Beim Stoppen öffnet sich nichts.</li>
-          <li>Lässt sich die App nicht öffnen, sagt zoevo das. Ein Zähler fragt dann sofort; eine Stoppuhr läuft weiter.</li>
+          <li>Lässt sich die App nicht öffnen, sagt zoevo das. Ein Zähler fragt dann sofort; eine Stoppuhr läuft weiter. Hast du die App auf einem anderen Handy gewählt und fehlt sie auf diesem, sagt zoevo beim Start nichts; der Button <b class="ui">… öffnen</b> meldet es trotzdem.</li>
           <li>In einer Routine öffnet sich nichts von selbst: Ein Fokus-, Zähler- oder Stoppuhr-Schritt zeigt den Button <b class="ui">… öffnen</b>. Das <b class="ui">+ 1</b> eines Zähler-Schritts zählt sofort.</li>
           <li>Die Kachel eines Wochenziels, ein Widget oder Steuerelement für die Quelle selbst und <b class="ui">Start</b> in einer Erinnerung öffnen die App, die die Tagesziele dieser Quelle angeben, sofern sie zusammen nur eine angeben.</li>
-          <li>Android und iPhone merken sich je ihre eigene App für ein Ziel: Nutzt du ein Ziel auf beiden, wählst du die App auf jedem davon.</li>
+          <li>Ab Version 1.4.4 öffnet ein Ziel auf allen deinen Handys und Tablets dieselbe App, ob Android, iPhone oder iPad: Wähle sie auf einem Gerät, und die anderen mit demselben Konto ziehen mit. Das × nach dem Namen der App entfernt sie überall.</li>
+          <li>Das klappt mit Apps, die zoevo auf beiden Systemen kennt. Jede andere App wählst du einmal auf Android und einmal auf iPhone oder iPad. Das gilt auch für Apps, die sich auf dem iPhone nur über einen Kurzbefehl öffnen: Der muss dort erst angelegt werden.</li>
         </ul>
+        <h4 id="howto-focus-shortcut">Eine App, die nicht auf der Liste steht (iPhone und iPad)</h4>
+        <p>iOS lässt zoevo jede App über einen Kurzbefehl öffnen, den du einmal in Apples App „Kurzbefehle“ anlegst. Ab Version 1.4.5 zeigt dir zoevo diese Schritte, wenn du auf <b class="ui">Kurzbefehl …</b> tippst, und unter <b class="ui">So geht’s</b>, wenn eine Suche nichts auf der Liste findet.</p>
+        <ol class="steps-ol">
+          <li>Tippe auf <b class="ui">Kurzbefehle öffnen</b>. Die App „Kurzbefehle“ öffnet sich mit einem neuen Kurzbefehl.</li>
+          <li>Füge die Aktion <q>App öffnen</q> hinzu und wähle die App.</li>
+          <li>Gib dem Kurzbefehl einen Namen und tippe auf „Fertig“. Nennen die Schritte in zoevo einen Namen, nimm genau diesen.</li>
+          <li>Zurück in zoevo muss im Namensfeld genau dieser Name stehen. Tippe auf <b class="ui">Testen</b>: Die App öffnet sich. Fragt iOS vorher um Erlaubnis, tippe auf <q>Immer erlauben</q>.</li>
+          <li>Tippe auf das Häkchen, um die App zu wählen, und speichere dann das Ziel.</li>
+        </ol>
+        <p>Manche Apps öffnen sich nur über einen Kurzbefehl, und zoevo führt sie erst auf der Liste, wenn er angelegt ist. Suche die App nach Namen, tippe auf <b class="ui">So geht’s</b> und folge den Schritten. Sobald das Ziel gespeichert ist, steht die App auch für deine anderen Ziele auf der Liste, mit dem Hinweis <b class="ui">Öffnet über einen Kurzbefehl</b>.</p>
         <h4 id="howto-focus-dnd">„Bitte nicht stören“ während einer Session (Android)</h4>
         <p>Ab Version 1.4.0 kann eine Fokus-Quelle auf Android ihre Sessions mit „Bitte nicht stören“ starten. Seit Version 1.4.3 braucht das Android 10 oder neuer: Unter Android 7 bis 9 gibt es den Schalter nicht, und eine Session läuft ohne „Bitte nicht stören“.</p>
         <ul>

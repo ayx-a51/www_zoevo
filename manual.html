@@ -674,6 +674,7 @@
             </tbody>
           </table>
         </div>
+        <p>A daily goal can also open an app when you tap its tile: see <a href="#howto-focus-app">Open an app from a daily goal</a>.</p>
         <p>Archived items are hidden in run mode. If nothing is active yet, zoevo keeps you in edit mode and the button is disabled.</p>
       </div>
       <div class="media">
@@ -1323,16 +1324,27 @@
         <ul>
           <li>Edit the daily goal and tap the button after <b class="ui">Open app:</b>. On Android you choose from the apps on your phone.</li>
           <li>On iPhone and iPad you choose from zoevo’s list of well-known apps, by section or with <b class="ui">Search</b>. iOS doesn’t tell zoevo which apps you have, so the arrow at the end of a row (<b class="ui">Try it</b>) opens the app right away to show whether it works; a tap on the row chooses it.</li>
-          <li>For an app that isn’t on the list, tap <b class="ui">Shortcut…</b> and enter the name of a shortcut you made in the Shortcuts app with the action <q>Open App</q>. Or tap <b class="ui">Other link…</b> and enter a link that opens the app: copy one in that app (Share, then Copy Link) and tap <b class="ui">Paste</b>, which puts it in the field. The goal then opens the app at that page. Both have <b class="ui">Try it</b> too.</li>
+          <li>For an app that isn’t on the list, tap <b class="ui">Shortcut…</b> and follow <a href="#howto-focus-shortcut">the steps below</a>. Or tap <b class="ui">Other link…</b> and enter a link that opens the app: copy one in that app (Share, then Copy Link) and tap <b class="ui">Paste</b>, which puts it in the field. The goal then opens the app at that page. Both have <b class="ui">Try it</b> too.</li>
           <li><strong>Focus:</strong> start the session from the goal’s tile, in zoevo or on a widget. The app opens by itself, and the session keeps running in zoevo. Back in zoevo, the timer screen has an <b class="ui">Open …</b> button with the app’s name to go there again.</li>
           <li><strong>Tally:</strong> a tap on the goal’s tile, in zoevo or on a widget, opens the app instead of adding 1. Back in zoevo, you’re asked whether you did it: <b class="ui">Yes</b> adds 1 for the day of the tap, <b class="ui">Not yet</b> adds nothing. Every tap works this way. If your phone closed zoevo in the meantime, the question comes the next time you open zoevo.</li>
           <li>On a Maximum goal the tap adds 1 at once and opens the app, without asking. A reminder’s <b class="ui">+1</b> and the shortcut <b class="ui">Add one to a tally</b> add 1 at once and open nothing.</li>
           <li><strong>Stopwatch:</strong> starting it from the goal’s tile, in zoevo or on a widget, or with a reminder’s <b class="ui">Start</b>, opens the app. Stopping it opens nothing.</li>
-          <li>If the app can’t be opened, zoevo says so. A tally then asks at once; a stopwatch keeps running.</li>
+          <li>If the app can’t be opened, zoevo says so. A tally then asks at once; a stopwatch keeps running. If you chose the app on another phone and it isn’t on this one, nothing is said at the start; the <b class="ui">Open …</b> button still tells you.</li>
           <li>In a routine nothing opens by itself: a Focus, Tally or Timer step shows the <b class="ui">Open …</b> button. A Tally step’s <b class="ui">+ 1</b> adds 1 at once.</li>
           <li>A weekly goal’s tile, a widget or control set to the source itself, and a reminder’s <b class="ui">Start</b> open the app that the source’s daily goals name, as long as they name only one between them.</li>
-          <li>Android and iPhone each keep their own app for a goal, so a goal you use on both needs the app chosen on each.</li>
+          <li>From version 1.4.4, a goal opens the same app on all your phones and tablets, Android, iPhone and iPad: choose it on one, and the others signed in to the same account follow. The × after the app’s name takes it off everywhere.</li>
+          <li>That works for apps zoevo knows on both systems. For any other app, choose it once on Android and once on iPhone or iPad. The same goes for apps an iPhone opens only through a shortcut: the shortcut has to be made there first.</li>
         </ul>
+        <h4 id="howto-focus-shortcut">An app that isn’t on the list (iPhone and iPad)</h4>
+        <p>iOS lets zoevo open any app through a shortcut that you make once in Apple’s Shortcuts app. From version 1.4.5, zoevo shows these steps when you tap <b class="ui">Shortcut…</b>, and under <b class="ui">How it works</b> when a search finds nothing on the list.</p>
+        <ol class="steps-ol">
+          <li>Tap <b class="ui">Open Shortcuts</b>. The Shortcuts app opens with a new shortcut.</li>
+          <li>Add the action <q>Open App</q> and choose the app.</li>
+          <li>Give the shortcut a name and tap Done. If zoevo’s steps give a name, use exactly that one.</li>
+          <li>Back in zoevo, the name field must show exactly that name. Tap <b class="ui">Try it</b>: the app opens. If iOS asks for permission first, tap <q>Always Allow</q>.</li>
+          <li>Tap the check to choose it, then save the goal.</li>
+        </ol>
+        <p>Some apps open only through a shortcut, and zoevo lists them only once theirs is made. Search for the app by name, tap <b class="ui">How it works</b> and follow the steps. Once the goal is saved, the app is on the list for your other goals too, marked <b class="ui">Opens through a Shortcut</b>.</p>
         <h4 id="howto-focus-dnd">Do Not Disturb during a session (Android)</h4>
         <p>From version 1.4.0 on Android, a focus source can start its sessions with Do Not Disturb. Since version 1.4.3 this takes Android 10 or later: on Android 7 to 9 there is no such switch, and a session runs without Do Not Disturb.</p>
         <ul>
